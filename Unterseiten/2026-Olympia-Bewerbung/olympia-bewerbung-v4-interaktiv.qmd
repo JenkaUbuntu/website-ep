@@ -994,10 +994,14 @@ ArgumentationsAgentur | [zur Gliederung](#gliederung) | [zum Blog](./olympia-bew
 # [Schritt 3: Diskussion der Argumente]{#schritt-3:-diskussion-der-argumente style="color:#d95f0e"}
 
 ::: footer
-ArgumentationsAgentur | [zur **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#unentscheidbare-argumente)  
+ArgumentationsAgentur | [zur **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#schritt-3:-diskussion-der-argumente)  
 :::
 
 # [3.1: Unentscheidbare Argumente]{#3.1:-unentscheidbare-argumente style="color:#d95f0e"}
+
+::: footer
+ArgumentationsAgentur | [zur **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#unentscheidbare-argumente)  
+:::
 
 ## [Abwägungs-Argumente A1 und A4 sind unentscheidbar]{#abwägungs-argumente-a1-und-a4-sind-unentscheidbar}
 
