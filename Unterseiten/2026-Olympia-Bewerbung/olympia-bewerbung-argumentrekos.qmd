@@ -67,7 +67,16 @@ format:
 
 # [Schritt 2.1: Rekonstruktion von Pro-Argumenten]{#schritt-2.1:-rekonstruktion-von-pro-argumenten style="color:#d95f0e"}
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) 
+:::
+
+
 # [Rekonstruktion von A1: Abwägung für die Ausrichtung]{#rekonstruktion-von-a1:-abwägung-für-die-ausrichtung style="color:#d95f0e"}
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) 
+:::
 
 ## Pro-Argument: argumentative Lücke{auto-animate="true"}
 
@@ -89,6 +98,10 @@ aus den beiden Prämissen folgt die Konklusion nicht
 </div>
 
 :::
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) 
 :::
 
 ## A1 Pro-Abwägung: argumentative Lücke{auto-animate="true" visibility="uncounted"}
@@ -115,6 +128,10 @@ Welche Prämissen müssen ergänzt werden, damit die Pro-Konklusion folgt?
 :::
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) 
+:::
+
 ## A1 Pro-Abwägung: Prämissenergänzung {auto-animate="true"}
 
 ::: {.columns}
@@ -130,6 +147,10 @@ Welche Prämissen müssen ergänzt werden, damit die Pro-Konklusion folgt?
 ::: {.column width="15%"}
 
 :::
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) 
 :::
 
 ## A1 Pro-Abwägung: Abwägungsprinzip {auto-animate="true" visibility="uncounted" style="font-size: 0.8em;"}
@@ -157,6 +178,10 @@ Nun müssen zwei weitere Prämissen ergänzt werden, die die beiden Bedingungen 
 :::
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) 
+:::
+
 ## A1 Pro-Abwägung: ergänzte Prämissen {auto-animate="true" visibility="uncounted" style="font-size: 0.8em;"}
 
 ::: {.columns}
@@ -175,6 +200,9 @@ Nun müssen zwei weitere Prämissen ergänzt werden, die die beiden Bedingungen 
 :::
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) 
+:::
 
 ## A1 Pro-Abwägung: ergänzte Prämissen {auto-animate="true" visibility="uncounted" style="font-size: 0.8em;"}
 
@@ -198,6 +226,10 @@ Wie können die beiden Prämissen [Abwägung-1] und [Optimalität] begründet we
 :::
 </div>
 :::
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) 
 :::
 
 ## A1 Pro-Abwägung: Begründung ergänzter Prämissen{#a1-pro-abwägung:-begründung-ergänzter-prämissen auto-animate="true" style="font-size: 0.8em;"}
@@ -224,7 +256,7 @@ Wie können die beiden Prämissen [Abwägung-1] und [Optimalität] begründet we
 
 6. [\[Konklusion Pro-Olympia\]]{.text-primary-emphasis} 
 
-### Dialektik als ArgDown-Graphik
+### Dialektik als Graphik
 
 ```{=html}
 <iframe src="./arg-rekos/a1-pro-dialektik.html" width="100%" height="550px">
@@ -233,7 +265,15 @@ Wie können die beiden Prämissen [Abwägung-1] und [Optimalität] begründet we
 :::
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) 
+:::
+
 # [Rekonstruktion von A2: Argument der Chancen-Ergreifung]{#rekonstruktion-von-a2:-argument-der-chancen-ergreifung style="color:#d95f0e"}
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) 
+:::
 
 ## A2: Pro-Argument unter Ungewissheit {auto-animate="true"  style="font-size: 0.8em;"}
 
@@ -257,6 +297,10 @@ Wie kann die Konklusion begründet werden, wenn die Vorteile und Nachteile der D
 </div>
 
 :::
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) 
 :::
 
 ## A2: Prinzip der Chancen-Ergreifung {auto-animate="true"  style="font-size: 0.8em"}
@@ -296,6 +340,9 @@ Nun müssen vier weitere Prämissen ergänzt werden, die die Bedingungen im Ents
 :::
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) 
+:::
 
 ## A2: Argument der Chancen-Ergreifung {#a2:-argument-der-chancen-ergreifung auto-animate="true" style="font-size: 0.8em"}
 
@@ -343,7 +390,15 @@ Dieses Argument begründet die Kernthese (Pro-Olympia-Bewerbung)  unter der Anna
 :::
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) 
+:::
+
 # [Rekonstruktion von A3: Zurückweisung der Nachteile]{#rekonstruktion-von-a3:-zurückweisung-der-nachteile style="color:#d95f0e"}
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) 
+:::
 
 ## A3: Nachteile-Zurückweisung {auto-animate="true" style="font-size: 0.8em;"}
 
@@ -377,6 +432,10 @@ Diese Abwägungsbehaup\-tung dürfte unkontrovers sein (im Gegensatz zu \[Abwäg
 </div>
 
 :::
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) 
 :::
 
 
@@ -421,8 +480,9 @@ Befürworter*innen dieser Behauptung müssen folgende Argumente vorbringen:
 ```
 :::
 
-
-
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) 
+:::
 
 ## Graphik der Dialektik der Pro-Argumente
 
@@ -430,10 +490,21 @@ Befürworter*innen dieser Behauptung müssen folgende Argumente vorbringen:
 <iframe src="./arg-rekos/dialektik-pro-argumentation.html" width="100%" height="400px">
 </iframe>
 ```
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) 
+:::
 
 # [Schritt 2.2: Rekonstruktion von Contra-Argumenten]{#schritt-2.2:-rekonstruktion-von-contra-argumenten style="color:#d95f0e"}
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) 
+:::
+
 # [A4 Abwägungsargument gegen die Ausrichtung der Olympischen Spiele]{#a4-abwägungsargument-gegen-die-ausrichtung-der-olympischen-spiele style="color:#d95f0e"}
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) 
+:::
 
 ## A4 Contra-Abwägung: unkontroverse Prämissen {#a4:-contra-abwägung:-unkontroverse-prämissen auto-animate="true"}
 
@@ -457,6 +528,9 @@ aus den beiden Prämissen folgt die Konklusion nicht
 :::
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) 
+:::
 
 ## A4 Contra-Abwägung: Ergänzung eines Entscheidungsprinzips {auto-animate="true" style="font-size: 0.8em;"}
 
@@ -484,6 +558,10 @@ Damit die `[Konklusion Gegen-Olympia]` folgt, muss gelten, dass die Bedingung (i
 :::
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) 
+:::
+
 ## A4 Contra-Abwägung {auto-animate="true" style="font-size: 0.8em;"}
 
 ::: {.columns}
@@ -497,6 +575,10 @@ Damit die `[Konklusion Gegen-Olympia]` folgt, muss gelten, dass die Bedingung (i
 
 5. [\[Konklusion Gegen-Olympia\]]{.text-info-emphasis}: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.
 :::
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) 
 :::
 
 ## A4 Contra-Abwägung und Stützargument {#a4-contra-abwägung-und-stützargument auto-animate="true" style="font-size: 0.8em;" visibility="uncounted"}
@@ -527,7 +609,15 @@ Damit die `[Konklusion Gegen-Olympia]` folgt, muss gelten, dass die Bedingung (i
 
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) 
+:::
+
 # [A5 Argument der besseren Alternativen]{#a5-argument-der-besseren-alternativen style="color:#d95f0e"}
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) 
+:::
 
 ## A5: Bessere Alternative zu Olympia{#a5:-bessere-alternative-zu-olympia auto-animate="true" style="font-size: 0.8em;"}
 
@@ -546,6 +636,10 @@ Damit die `[Konklusion Gegen-Olympia]` folgt, muss gelten, dass die Bedingung (i
 :::
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) 
+:::
+
 ## A5: Bessere Alternative zu Olympia {auto-animate="true" visibility="uncounted" style="font-size: 0.8em;"}
 
 ::: {.columns}
@@ -562,6 +656,10 @@ Damit die `[Konklusion Gegen-Olympia]` folgt, muss gelten, dass die Bedingung (i
 
 5. [\[Konklusion Gegen-Olympia\]]{.text-info-emphasis}: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.
 :::
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) 
 :::
 
 ## A5: Bessere Alternative zu Olympia {auto-animate="true" style="font-size: 0.8em;" visibility="uncounted"}
@@ -597,7 +695,15 @@ Damit die `[Konklusion Gegen-Olympia]` folgt, muss gelten, dass die Bedingung (i
 
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) 
+:::
+
 # [A6 Argument der Vermeidung unkalkulierbarer Risiken]{#a5-argument-der-vermeidung-unkalkulierbarer-risiken style="color:#d95f0e"}
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) 
+:::
 
 ## A6: Vermeidung unkalkulierbarer Risiken{#a6:-vermeidung-unkalkulierbarer-risiken auto-animate="true" style="font-size: 0.8em;"} 
 
@@ -625,7 +731,9 @@ Wie kann die Konklusion begründet werden, wenn die Vorteile und Nachteile der D
 :::
 :::
 
-
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) 
+:::
 
 ## A6: das Vorsorgeprinzip {auto-animate="true" visibility="uncounted" style="font-size: 0.8em;"} 
 
@@ -663,6 +771,9 @@ Nun müssen drei weitere Prämissen ergänzt werden, die die Bedingungen im Vors
 :::
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) 
+:::
 
 ## A6: das Vorsorgeprinzip {#a6:-das-vorsorgeprinzip auto-animate="true" visibility="uncounted" style="font-size: 0.8em;"} 
 
@@ -708,13 +819,19 @@ Dieses Argument begründet die Kernthese (Contra-Olympia-Bewerbung) unter der An
 :::
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) 
+:::
+
 ## Graphik der Dialektik der Contra-Argumente
 
 ```{=html}
 <iframe src="./arg-rekos/dialektik-contra-argumentation.html" width="100%" height="400px">
 </iframe>
 ```
-
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) 
+:::
 
 # Anhang: Rekonstruktionen von Stützargumenten
 
@@ -762,32 +879,6 @@ Das Argument greift auf ein bekanntes Prinzip für die Bewertung von Handlungsop
 ----
 
 3. `[Abwägung-1 Pro-Olympia]`: Trotz der Nachteile und Risiken aus der Ausrichtung der Olympischen Spiele ist es ingesamt besser sie auszurichten, um ihre Vorteile zu realisieren. 
-
-<!--
-#### Priorisierende Abwägung
-
-2. `[Priorisierende Aggregation von Werten]`: Es ist besser, eine Maßnahme M zu realisieren als dies zu unterlassen, wenn ihre Konsequenzen für die Gruppe G positiv
-von den positiven Konsequenzen 
-die Summe des erwarteten Werts aller ihrer positiven Konsequenzen höher ist als die Summe des (erwarteten) Wert aller ihrer negativer Konsequenzen. 
-
-1. Der Wert aller positiven Konsequenzen, die aus 
-    * der Realisierung vno Infrastrukturprojekten in der Stadt München, die erst durch die finanziellen Zuschüsse zur Ausrichtung der Olympischen Spiele ermöglicht werden sowie
-    * finanzielle Gewinne der lokalen Wirtschaft sowie
-    * den Erlebnissen der Stadtbewohner\*innen bei den Olympischen Spielen
-
-  resultieren, überwiegen den Wert der negativen Konsequenzen, die aus der Ausrichtung der Olympischen Spiele resultieren können:
-
-    * zusätzliche Verschuldung des Stadthaushalts wegen unerwarteter Mehrkosten
-    * Kosten für etwaige Anpassungen an die Interessen des IOC
-   
----
-
-3. `[Konklusion: Abwägung Pro-Olympia]`: Trotz der benötigten Investitionen für die Ausrichtung der Olympischen Spiele, der damit verbundenen Finanzrisiken und der Risiken der Einflussnahme durch das IOC bringen die einzigartigen Erlebnisse, die mittel- bis langfristigen Vorteile des Ausbaus der städtischen Infrastruktur einschließlich der Barrierefreiheit sowie die zusätzlichen Gewinne für die lokale Wirtschaft insgesamt höhere Vorteile für die Stadt und ihre Bewohner\*innen.
--->
-
-<!--
-### Graphik in ArgDown
--->
 :::
 
 :::

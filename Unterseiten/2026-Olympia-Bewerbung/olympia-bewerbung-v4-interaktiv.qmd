@@ -252,7 +252,7 @@ Mit Olympia komme oft die Gentrifizierung: Menschen mit niedrigem Einkommen käm
 :::
 
  
-## Tatsächliche Gründe für die Spiele {#tatsächliche-gründe-für-die-spiele}
+## [Tatsächliche Gründe für die Spiele]{#tatsächliche-gründe-für-die-spiele}
 
 <div style="position: relative; margin-top: 5%;">
 
@@ -331,7 +331,7 @@ Ausbau von Sportstätten; Förderung von Sport
 ArgumentationsAgentur | [zurück zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [**Hintergrund**: warum manche der angeführten **Pro-Gesichtspunkte keine Gründe** sind](./olympia-bewerbung-schritt1-details.qmd#sortierung-der-pro-gesichtspunkte-zu-pro-gründen) 
 :::
 
-## Tatsächliche Gründe gegen die Spiele {#tatsächliche-gründe-gegen-die-spiele}
+## [Tatsächliche Gründe gegen die Spiele]{#tatsächliche-gründe-gegen-die-spiele}
 
 <div style="position: relative; margin-top: 5%;">
 

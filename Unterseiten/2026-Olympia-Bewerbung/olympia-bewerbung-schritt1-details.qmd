@@ -186,6 +186,10 @@ Mit Olympia komme oft die Gentrifizierung: Menschen mit niedrigem Einkommen käm
 
 # [Sortierung der Pro-Gesichtspunkte zu Pro-Gründen]{#sortierung-der-pro-gesichtspunkte-zu-pro-gründen style="color:#d95f0e"}
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-für-die-spiele) 
+:::
+
 ## [Sortierung der Pro-Gesichtspunkte]{#sortierung-der-pro-gesichtspunkte auto-animate="true"} 
 
 #### Begründung des Stadtrats
@@ -198,6 +202,10 @@ Mit Olympia komme oft die Gentrifizierung: Menschen mit niedrigem Einkommen käm
 ::: {style="position: absolute; top: 100px; left: 52%; width: 460px; font-size: 0.9em" .fragment .nonincremental}
 * Die Art, wie das Bewerbungskonzept gestaltet ist, stellt keinen Grund für die Bewerbung um die Olympischen Spiele. 
 * Es dürfte sich vermutlich um eine Zusammenfassung dessen handeln, an welchen Zielen sich die Ersteller des Bewerbungskonzepts orientiert haben. Diese Ziele liefern bestenfalls Gründe für die Entscheidung darüber, wie das Konzept einer Bewerbung ausgestaltet, nicht jedoch für die Entscheidung darüber, ob die Bewerbung überhaupt eingereicht werden soll. 
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-für-die-spiele) 
 :::
 
 ## Sortierung der Pro-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
@@ -213,6 +221,10 @@ Mit Olympia komme oft die Gentrifizierung: Menschen mit niedrigem Einkommen käm
 * Dieser Punkt spielt eine andere argumentative Rolle: er soll einen möglichen Einwand gegen die Ausrichtung der Olympischen Spiele entkräften, nämlich den, dass durch die Ausrichtung die Umwelt geschädigt oder Ressourcen verschwendet würden. 
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-für-die-spiele) 
+:::
+
 ## Sortierung der Pro-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
 
 #### Begründung des Stadtrats
@@ -224,6 +236,10 @@ Mit Olympia komme oft die Gentrifizierung: Menschen mit niedrigem Einkommen käm
 
 ::: {style="position: absolute; top: 90px; left: 52%; width: 460px; font-size: 0.9em"}
 * **Finanzielle Zuschüsse vom Bund und Land**: Durch eine Olympia-Bewerbung werden zusätzliche Finanzmittel fließen, die sonst nicht verfügbar wären. Diese Gelder sollen die Stadtentwicklung beschleunigen und die Kommunalfinanzen entlasten.
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-für-die-spiele) 
 :::
 
 ## Sortierung der Pro-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
@@ -243,6 +259,10 @@ Wichtige Projekte für die Stadtentwicklung kommen schneller voran.
 * **Finanzielle Zuschüsse vom Bund und Land für Sportanlagen**: Die zusätzlichen Finanzmittel werden für den Ausbau von Sportanlagen verwendet, wodurch die Infrastruktur für sportliche Aktivitäten verbessert wird. 
 * **Finanzielle Zuschüsse vom Bund und Land für Barrierefreiheit**: Die zusätzlichen Finanzmittel werden für den Ausbau der Barrierefreiheit in der Stadt verwendet. 
 * **Anreize zu Sport durch die Wettkämpfe**
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-für-die-spiele) 
 :::
 
 ## Sortierung der Pro-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
@@ -280,6 +300,10 @@ Durch die konsequente Umsetzung von Barrierefreiheit im Olympischen Dorf, bei Sp
 * **Sozialer Zusammenhalt**: Die Vorbereitung der Spiele schafft einen Schulterschluss in der Gesellschaft und erzeugt ein Miteinander. Viele rücken zusammen. 
 
 * **Einzigartige Erlebnisse**: Die Spiele selbst schaffen einzigartige emotionale Erlebnisse in der ganzen Stadt.
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-für-die-spiele) 
 :::
 
 ## Sortierung der Pro-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
@@ -335,6 +359,10 @@ Die Spiele selbst schaffen einzigartige emotionale Erlebnisse in der ganzen Stad
 Olympische und Paralympische Spiele sind ein Motor für die lokale Wirtschaft.
 :::
 :::
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-für-die-spiele) 
 :::
 
 ## Sortierung der Pro-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
@@ -414,6 +442,10 @@ Olympische und Paralympische Spiele sind ein Motor für die lokale Wirtschaft.
 * **Einzigartige Erlebnisse**: Die Spiele selbst schaffen einzigartige emotionale Erlebnisse in der ganzen Stadt – so wie es zuletzt die European Championships 2022 und Paris 2024 gezeigt haben.
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-für-die-spiele) 
+:::
+
 ## Sortierung der Pro-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
 
 ::: {.columns}
@@ -489,6 +521,11 @@ Neuer Wohnraum
 * **Einzigartige Erlebnisse**: Die Spiele selbst schaffen einzigartige emotionale Erlebnisse in der ganzen Stadt – so wie es zuletzt die European Championships 2022 und Paris 2024 gezeigt haben.
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-für-die-spiele) 
+:::
+
+
 ## Sortierung der Pro-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
 
 ::: {.columns}
@@ -562,6 +599,11 @@ Neuer Wohnraum; ÖPNV-Ausbau;
 * **Einzigartige Erlebnisse**: Die Spiele selbst schaffen einzigartige emotionale Erlebnisse in der ganzen Stadt – so wie es zuletzt die European Championships 2022 und Paris 2024 gezeigt haben.
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-für-die-spiele) 
+:::
+
+
 ## Sortierung der Pro-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
 
 ::: {.columns}
@@ -631,6 +673,9 @@ Neuer Wohnraum; ÖPNV-Ausbau; Nachhaltige Mobilität; Erweiterung Grünflächen
 * **Einzigartige Erlebnisse**: Die Spiele selbst schaffen einzigartige emotionale Erlebnisse in der ganzen Stadt – so wie es zuletzt die European Championships 2022 und Paris 2024 gezeigt haben.
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-für-die-spiele) 
+:::
 
 ## Sortierung der Pro-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
 
@@ -696,6 +741,11 @@ Sanierung Sportstätten; Erweiterung Olympiapark; Förderung von Breiten- und in
 * **Einzigartige Erlebnisse**: Die Spiele selbst schaffen einzigartige emotionale Erlebnisse in der ganzen Stadt – so wie es zuletzt die European Championships 2022 und Paris 2024 gezeigt haben.
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-für-die-spiele) 
+:::
+
+
 ## Sortierung der Pro-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
 
 ::: {.columns}
@@ -756,6 +806,11 @@ Schub für die lokale Wirtschaft
 
 * **Einzigartige Erlebnisse**: Die Spiele selbst schaffen einzigartige emotionale Erlebnisse in der ganzen Stadt – so wie es zuletzt die European Championships 2022 und Paris 2024 gezeigt haben.
 :::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-für-die-spiele) 
+:::
+
 
 ## Sortierung der Pro-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
 
@@ -832,6 +887,11 @@ Schub für die lokale Wirtschaft
 
 * **Einzigartige Erlebnisse**: Die Spiele selbst schaffen einzigartige emotionale Erlebnisse in der ganzen Stadt – so wie es zuletzt die European Championships 2022 und Paris 2024 gezeigt haben.
 :::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-für-die-spiele) 
+:::
+
 
 ## Sortierung der Pro-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
 
@@ -903,6 +963,10 @@ Schub für die lokale Wirtschaft
 ::: {.column width="32%"}
 
 :::
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-für-die-spiele) 
 :::
 
 ## [Faktencheck der Pro-Gesichtspunkte]{#faktencheck-der-pro-gesichtspunkte auto-animate="true"}
@@ -1144,7 +1208,15 @@ Sportstätten; Förderung von Sport
 
 </div>
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-für-die-spiele) 
+:::
+
 # [Sortierung der Contra-Gesichtspunkte zu Contra-Gründen]{#sortierung-der-contra-gesichtspunkte-zu-contra-gründen style="color:#d95f0e"}
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-gegen-die-spiele) 
+:::
 
 ## Sortierung der Contra-Gesichtspunkte {auto-animate="true"}
 
@@ -1164,6 +1236,9 @@ Sportstätten; Förderung von Sport
 :::
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-gegen-die-spiele) 
+:::
 
 ## Sortierung der Contra-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
 
@@ -1179,6 +1254,10 @@ Sportstätten; Förderung von Sport
 
 ::: {style="width: 60%" .fragment .nonincremental}
 * **Das IOC ist kein fairer Partner**: Städte, die Olympische Spiele ausrichten, müssen Verträge unterzeichnen, die dem IOC umfassende Rechte einräumen -- etwa bei der Nutzung öffentlicher Flächen, der Werbung oder der Sicherheit. Diese Verträge können die Stadt daran hindern, die Spiele so auszurichten, wie sie sie ursprünglich geplant haben. 
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-gegen-die-spiele) 
 :::
 
 ## Sortierung der Contra-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
@@ -1200,6 +1279,10 @@ Sportstätten; Förderung von Sport
 Städte, die Olympische Spiele ausrichten, müssen Verträge unterzeichnen, die dem IOC umfassende Rechte einräumen -- etwa bei der Nutzung öffentlicher Flächen, der Werbung oder der Sicherheit. Diese Verträge können die Stadt daran hindern, die Spiele so auszurichten, wie sie sie ursprünglich geplant haben. 
 :::
 :::
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-gegen-die-spiele) 
 :::
 
 ## Sortierung der Contra-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
@@ -1240,6 +1323,10 @@ Städte, die Olympische Spiele ausrichten, müssen Verträge unterzeichnen, die 
 :::
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-gegen-die-spiele) 
+:::
+
 ## Sortierung der Contra-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
 
 ::: {.columns}
@@ -1276,6 +1363,10 @@ Städte, die Olympische Spiele ausrichten, müssen Verträge unterzeichnen, die 
 :::
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-gegen-die-spiele) 
+:::
+
 ## Sortierung der Contra-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
 
 ::: {.columns}
@@ -1308,6 +1399,10 @@ Städte, die Olympische Spiele ausrichten, müssen Verträge unterzeichnen, die 
 * Die stellt keinen direkten Einwand dar:
   * Vielmehr ist es ein Gegeneinwand gegen eine Behauptung der Befürworter*innen, gemäß der die Erfahrungen aus European Championships seien vergleichbar mit den erwarteten Erfahrungen aus den Olympischen Spielen.
 :::
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-gegen-die-spiele) 
 :::
 
 ## Sortierung der Contra-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
@@ -1345,6 +1440,10 @@ Städte, die Olympische Spiele ausrichten, müssen Verträge unterzeichnen, die 
 :::
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-gegen-die-spiele) 
+:::
+
 ## Sortierung der Contra-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
 
 ::: {.columns}
@@ -1371,6 +1470,10 @@ Städte, die Olympische Spiele ausrichten, müssen Verträge unterzeichnen, die 
 ::: {.column width="49%" .fragment .nonincremental}
 * **Nachhaltigkeit bleibt ein leeres Versprechen**: München müsste neu bauen, da viele Anlagen nicht mehr den IOC-Standards entsprechen.
 :::
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-gegen-die-spiele) 
 :::
 
 ## Sortierung der Contra-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
@@ -1405,6 +1508,10 @@ Ausrichtung der Spiele würde erfordern, dass temporäre Sportstätten gebaut we
 * **Verdrängung durch Gentrifizierung**: 
 Mit Olympia komme oft die Gentrifizierung: Internationale Investoren drängen auf den Wohnungsmarkt und erschwinglicher Wohnraum verschwände. Soziale Ungleichheit könnte sich verschärfen.
 :::
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-gegen-die-spiele) 
 :::
 
 ## Sortierung der Contra-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
@@ -1451,6 +1558,11 @@ Durch die Ausrichtung der Spiele in München werden die Mietpreise für Wohnunge
 :::
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-gegen-die-spiele) 
+:::
+
+
 ## Sortierung der Contra-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
 
 ::: {.columns}
@@ -1489,6 +1601,11 @@ Durch die Ausrichtung der Spiele in München werden die Mietpreise für Wohnunge
 :::
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-gegen-die-spiele) 
+:::
+
+
 ## Sortierung der Contra-Gesichtspunkte {auto-animate="true" visibility="uncounted"}
 
 ::: {.columns}
@@ -1521,6 +1638,11 @@ Durch die Ausrichtung der Spiele in München werden die Mietpreise für Wohnunge
 :::
 :::
 :::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-gegen-die-spiele) 
+:::
+
 
 ## [Faktencheck: Contra-Gesichtspunkte]{#faktencheck:-contra-gesichtspunkte auto-animate="true"}
 
@@ -1689,3 +1811,8 @@ Durch die Ausrichtung der Spiele in München werden die Mietpreise für Wohnunge
 :::
 
 </div>
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#tatsächliche-gründe-gegen-die-spiele) 
+:::
+

@@ -13,7 +13,7 @@ format:
         embed-resources: true
         theme: simple
         slide-number: c/t
-        footer: "ArgumentationsAgentur | <a href=\"#/gliederung\">zurück zu <b> Gliederung</b></a> | <a href=\"./olympia-bewerb-blogbeitrag-v2.qmd#schritt-2-rekonstruierte-argumente\">zurück zum <b>Blogartikel</b></a>" 
+        footer: "ArgumentationsAgentur | <a href=\"#/gliederung\">zur <b> Gliederung</b></a> | <a href=\"./olympia-bewerb-blogbeitrag-v2.qmd#schritt-2-rekonstruierte-argumente\">zum <b>Blogartikel</b></a>" 
         logo: ./graphiken/logoAA.svg
         reference-location: document
 ---
@@ -21,45 +21,31 @@ format:
 ## Gliederung{#gliederung .smaller}
 
 ::: {.nonincremental}
-::: {.columns}
 
-::: {.column width="49%"}
 ::: {.callout-note icon="false"}
-### [Schritt 2.1: Rekonstruktion von Pro-Argumenten](#schritt-2.1:-rekonstruktion-von-pro-argumenten)
+### [Karte Schritt 1 Pro- und Kontra-Gründe](#karte-schritt-1-pro--und-kontra-gründe)
 
-* [A1: Abwägung für die Ausrichtung](#rekonstruktion-von-a1-abwägung-für-die-ausrichtung)
-  * [Ergebnis: das rekonstruierte A1]()
-* [A2: Argument der Chancen-Ergreifung](#rekonstruktion-von-a2-argument-der-chancen-ergreifung)
-  * [Ergebnis: das rekonstruierte A2]()
-* [A3: Zurückweisung der Nachteile](#rekonstruktion-von-a3-zurückweisung-der-nachteile)
-  * [Ergebnis: das rekonstruierte A3]()
-:::
 :::
 
-::: {.column width="2%"}
-:::
-
-::: {.column width="49%"}
 ::: {.callout-note icon="false"}
-### [Schritt 2.2: Rekonstruktion von Contra-Argumenten](#schritt-2.2:-rekonstruktion-von-contra-argumenten)
+### [Karten Schritt 2 Rekonstruktion von Argumenten](#karten-schritt-2-rekonstruktion-von-argumenten)
 
-* [A4: Abwägung gegen die Ausrichtung](#a4-abwägungsargument-gegen-die-ausrichtung-der-olympischen-spiele)
-  * [Ergebnis: das rekonstruierte A4]()
-
-* [A5: Argument der besseren Alternativen](#a5-argument-der-besseren-alternativen)
-  * [Ergebnis: das rekonstruierte A5]()
-
-* [A6: Argument der Vermeidung unkalkulierbarer Risiken](#a6-argument-der-vermeidung-unkalkulierbarer-risiken)
-  * [Ergebnis: das rekonstruierte A6]()
-:::
-:::
+* [2.1: Karten von Pro-Argumenten](#2.1:-karten-von-pro-argumenten)
+  
+* [2.2: Karten von Kontra-Argumenten](#2.2:-karten-von-kontra-argumenten)
 :::
 
+::: {.callout-note icon="false"}
+### [Karten Schritt 3 Diskussion der Argumente](#karten-schritt-3-diskussion-der-argumente)
 
+* [Karten Unentscheidbare Argumente](#karten-unentscheidbare-argumente)
+  
+* [Karten Konstruktives Weiterdiskutieren](#karten-konstruktives-weiterdiskutieren)
+:::
 
 :::
 
-# [Karte Schritt 1 Pro- und Kontra-Gründe]{#karten-schritt-1-pro--und-kontra-gründe style="color:#d95f0e"}
+# [Karte Schritt 1 Pro- und Kontra-Gründe]{#karte-schritt-1-pro--und-kontra-gründe style="color:#d95f0e"}
 
 
 ```{=html}

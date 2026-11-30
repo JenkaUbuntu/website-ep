@@ -521,10 +521,6 @@ Die zusätzliche Belastung des Stadthaushalts für die Realisierung der Infrastr
 :::
 :::
 
-::: {.column-margin}
-[Hintergrund: Dialektik als Graphik](./olympia-bewerbung-argkarten.qmd#weiterdiskutieren-über-alternativen-zu-olympia){.btn .btn-outline-secondary target="_blank"}
-:::
-
 **Wege zum Weiterdiskutieren**
 
 Diese Kontroverse resultiert aus unterschiedlichen Einschätzungen der Befürworter\*innen und Gegner\*innen der Konsequenzen aus einer Kooperation mit dem Internationalen Olympischen Komitee (IOC): 
@@ -539,34 +535,29 @@ Diese Kontroverse kann sinnvoll weitergeführt werden, indem folgenden Fragen na
 * Gab es in der Vergangenheit Fälle, in denen das IOC derart massiv in die lokalen Planungen eingegriffen hat?
 * Lässt sich vielleicht ausschließen, dass IOC-Eingriffe in die städtischen Planungen zu hohen Kostensteigerungen oder anderen unerwünschten Effekten führen? -- wäre das der Fall, hätten die Befürworter\*innen einen Grund für ihre Position vorgebracht.
 
+::: {.column-margin}
+[Hintergrund: Dialektik als Graphik](./olympia-bewerbung-argkarten.qmd#weiterdiskutieren-über-alternativen-zu-olympia){.btn .btn-outline-secondary target="_blank"}
 :::
 
-
-
-
-
-
+:::
 
 ## Fazit und Lehren aus der Rekonstruktion
 
-Beim Zwischenfazit haben wir bereits gesehen, dass die Befürworter\*innen und die Gegner\*innen der Olympischen Spiele in München sich im Wesentlichen über die Bewertung der erwarteten Vor- und Nachteile aus ihrer Durchführung uneinig sind. Die Rekonstruktion der Argumente, mit denen die jeweiligen Bewertungen begründet werden, offenbaren nun:
+Die Befürworter\*innen und die Gegner\*innen der Olympischen Spiele in München sind sich im Wesentlichen über die Bewertung der erwarteten Vor- und Nachteile uneinig. Die Rekonstruktion der Argumente, mit denen die jeweiligen Bewertungen begründet werden, verdeutlichen:
 
-* Die Bewertung der Gegner\*innen resultiert insbesondere aus der Befürchtung, eine Kooperation mit dem IOC würde signifikante Nachteile mit sich bringen. Sie können zwei Argumente vorbringen:
-  * Ein Argument basiert darauf, dass eine Bewertung der Vor- und Nachteile erst möglich ist, nachdem die Kooperationsvereinbarung mit dem IOC ausgehandelt worden ist. 
-  * Ein anderes Argument enthält die Behauptung, dass die Nachteile aus einer Kooperation mit dem IOC derart gravierend seien, dass sie die Vorteile aus finanziellen Zuschüssen für Infrastrukturprojekte der Stadt überwiegen würden.
+* Die Bewertung der Gegner\*innen resultiert insbesondere aus der Befürchtung, eine Kooperation mit dem IOC würde signifikante Nachteile mit sich bringen. 
 
 * Die Bewertung der Befürworter\*innen resultiert insbesondere aus einer anderen Bewertung der Nachteile aus einer Kooperation mit dem IOC und der Vorteile der finanziellen Zuschüsse für die Weiterentwicklung der städtischen Infrastruktur
 
 ### Lehren aus der Rekonstruktion
 
-Für eine überzeugende Kommunikation ihrer jeweiligen Positionen müssten die Befürworter\*innen und die Gegner\*innen folgende Behauptungen stärken:
+Diese Kontroverse kann konstruktiv weitergeführt werden, wenn:
 
-* **Gegner\*innen**: Sie müssen möglichst transparent und nachvollziehbar erläutern, worin sie die Nachteile aus einer Kooperation mit dem IOC sehen und warum sie derart gravierend sind, dass sie die Vorteile aus den finanziellen Zuschüssen für Infrastrukturprojekte überwiegen. 
+* die **Gegner\*innen** möglichst transparent und nachvollziehbar erläutern, worin sie die Nachteile aus einer Kooperation mit dem IOC sehen und warum sie derart gravierend sind, dass sie die Vorteile aus den finanziellen Zuschüssen für Infrastrukturprojekte überwiegen. 
 
-* **Befürworter\*innen**: Ihre These, dass die Finanzzuschüsse unabdingbar für München seien, kann transparenter und nachvollziehbar werden, wenn sie detaillierter auflisten, 
-  * wie viele Mittel auf Infrastrukturprojekte entfallen, die die Stadt unabhängig von Olympischen Spielen benötigt, 
-  * und wie viele Mittel für Maßnahmen benötigt werden, die nur für die Olympischen Spiele realisiert werden.  
+* die **Befürworter\*innen** aufzeigen, wie sie unabsehbare Mehrkosten bzw. andere Benachteiligungen, die sich aus der Kooperation mit dem IOC ergeben können, fair aufteilen.  
 
 Die Argumentrekonstruktion zeigt aber auch, dass es einen Weg gibt, dem zentralen Einwand der Gegner\*innen durch **einen anders gestalteten politischen Prozess** vorzubeugen: 
+
   * Die beiden rekonstruierten Einwände basieren auf der Unsicherheit über die Einflussmöglichkeit des IOC. Sobald die Verhandlungen mit dem IOC erfolgt sind, verschwindet diese Unsicherheit: dann ist festgelegt, welchen Einfluss das IOC ausgeübt hat und ob die Stadt all das tatsächlich realisieren kann, was sie sich vorgenommen hat. 
   * Also könnte eine **Bürger\*innen-Abstimmung über die Olympischen Spiele nach der Aushandlung eines Konzepts für die Spiele zwischen der Stadt und dem IOC** erfolgen. 
