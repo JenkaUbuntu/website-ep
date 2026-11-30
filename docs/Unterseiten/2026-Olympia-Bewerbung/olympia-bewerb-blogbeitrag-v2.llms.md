@@ -250,7 +250,7 @@ Aus der [Argumentrekonstruktion](#hintergrund:-rekonstruktion-von-argumenten) er
 >
 > [Hintergrund: Dialektik als Graphik](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.llms.md#weiterdiskutieren-über-alternativen-zu-olympia)
 
-## Fazit und Lehren aus der Rekonstruktion
+## Fazit
 
 Die Befürworter\*innen und die Gegner\*innen der Olympischen Spiele in München sind sich im Wesentlichen über die Bewertung der erwarteten Vor- und Nachteile uneinig. Die Rekonstruktion der Argumente, mit denen die jeweiligen Bewertungen begründet werden, verdeutlichen:
 
