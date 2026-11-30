@@ -1110,6 +1110,10 @@ window.addEventListener("load", function () {
 :::
 </div>
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#unentscheidbare-argumente)  
+:::
+
 ## [A3: Zurückweisung der Nachteile ist unbegründbar]{#a3:-zurückweisung-der-nachteile-ist-unbegründbar}
 
 ::: {.nonincremental}
@@ -1172,7 +1176,15 @@ Das Argument erfordert Festlegungen auf Behauptungen, die nicht begründet werde
 
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#unentscheidbare-argumente)  
+:::
+
 # [Möglichkeit einer konstruktiven Fortführung der Kontroverse]{#möglichkeit-einer-konstruktiven-fortführung-der-kontroverse style="color:#d95f0e"}
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#konstruktive-weiterführung-der-debatte)  
+:::
 
 ## Kontroversen angesichts von Unsicherheiten {auto-animate="true"}
 
@@ -1209,7 +1221,6 @@ Das Argument erfordert Festlegungen auf Behauptungen, die nicht begründet werde
 :::
 :::
 :::
-
 
 ::: {.nonincremental .fragment}
 <div style="position: relative; margin-top: 5%;">
@@ -1386,6 +1397,10 @@ window.addEventListener("load", function () {
 
 :::
 
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#konstruktive-weiterführung-der-debatte)  
+:::
+
 ## [1. Kontroverse: Verluste]{#1.-kontroverse:-verluste auto-animate="true"}
 
 ::: {.nonincremental}
@@ -1536,6 +1551,10 @@ Gegner\*innen:
 :::
 :::
 
+:::
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#konstruktive-weiterführung-der-debatte)  
 :::
 
 ## [2. Kontroverse: Alternativen]{#2.-kontroverse:-alternativen auto-animate="true" style="font-size: 0.8em;"}
@@ -1703,5 +1722,9 @@ window.addEventListener("load", function () {
   draw();
 });
 </script>
+
+::: footer
+ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#konstruktive-weiterführung-der-debatte)  
+:::
 
 ## [Fazit]{#fazit style="color:#d95f0e"}

@@ -338,9 +338,9 @@ Angesichts dieser Gründe für und gegen eine Bewerbung ergibt sich eine **kontr
 :::
 :::
 
-## Schritt 3: Diskussion der Argumente
+## [Schritt 3: Diskussion der Argumente]{#schritt3:-diskussion-der-argumente}
 
-### Unentscheidbare Argumente
+### [Unentscheidbare Argumente]{#unentscheidbare-argumente}
 
 Eine Rekonstruktion der identifizierten [Pro- und Kontra-Argumente](#schritt-2:-rekonstruierte-argumente) verdeutlicht, dass einige der vorgebrachten Argumente nicht entscheidbar sind: sie basieren auf Behauptungen, bei denen wir nicht wissen -- und aller Voraussicht nach in der nächsten Zukunft nicht wissen werden, ob sie wahr oder falsch sind. 
 
@@ -404,7 +404,7 @@ Es kann durchaus sein, das Anführen solcher Argumente in öffentlichen Debatten
 
 Allerdings: Vorbringen von Argumenten, die auf unbegründeten Prämissen basieren, widerspricht dem Ideal selbstbestimmter (autonomer) Lebensführung. Dieses Ideal enthält das Ziel, soweit es möglich ist, am besten gerechtfertigte Überzeugungen anzunehmen und auf ihrer Basis zu handeln. Alle, die am Ideal eines selbstbestimmten Lebens festhalten, sollten es unterlassen, unentscheidbare Argumente vorzubringen. 
 
-### Konstruktive Weiterführung der Debatte
+### [Konstruktive Weiterführung der Debatte]{#konstrukitive-weiterführung-der-debatte}
 
 Aus der [Argumentrekonstruktion](#hintergrund:-rekonstruktion-von-argumenten) ergeben sich aber auch Hinweise, wie die Kontroverse konstruktiv weitergeführt werden kann.
 
