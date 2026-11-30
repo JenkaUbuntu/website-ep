@@ -988,10 +988,14 @@ Idee des Arguments:
 
 
 ::: footer
-ArgumentationsAgentur | [zurück zu Gliederung](#gliederung) | [zum Blog](./olympia-bewerb-blogbeitrag-v2.qmd) | [**Hintergrund**: Detailrekonstruktion der Kontra-Argumente](./olympia-bewerbung-argumentrekos.qmd#schritt-2.2:-rekonstruktion-von-contra-argumenten) 
+ArgumentationsAgentur | [zur Gliederung](#gliederung) | [zum Blog](./olympia-bewerb-blogbeitrag-v2.qmd) | [**Hintergrund**: Detailrekonstruktion der Kontra-Argumente](./olympia-bewerbung-argumentrekos.qmd#schritt-2.2:-rekonstruktion-von-contra-argumenten) 
 :::
 
 # [Schritt 3: Diskussion der Argumente]{#schritt-3:-diskussion-der-argumente style="color:#d95f0e"}
+
+::: footer
+ArgumentationsAgentur | [zur **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#unentscheidbare-argumente)  
+:::
 
 # [3.1: Unentscheidbare Argumente]{#3.1:-unentscheidbare-argumente style="color:#d95f0e"}
 
@@ -1111,7 +1115,7 @@ window.addEventListener("load", function () {
 </div>
 
 ::: footer
-ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#unentscheidbare-argumente)  
+ArgumentationsAgentur | [zur **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#unentscheidbare-argumente)  
 :::
 
 ## [A3: Zurückweisung der Nachteile ist unbegründbar]{#a3:-zurückweisung-der-nachteile-ist-unbegründbar}
