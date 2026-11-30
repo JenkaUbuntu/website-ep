@@ -443,7 +443,7 @@ diese Behauptung ist in [A6: Vermeidung unkalkulierbarer Risiken](./olympia-bewe
 :::
 :::
 
-::: {style="text-align:center;"}
+::: {.column-margin}
 [Hinterdrund: Dialektik als Graphik](./olympia-bewerbung-argkarten.qmd#weiterdiskutieren-über-die-verteilung-der-risiken){.btn .btn-outline-secondary target="_blank"}
 :::
 
@@ -521,7 +521,7 @@ Die zusätzliche Belastung des Stadthaushalts für die Realisierung der Infrastr
 :::
 :::
 
-::: {style="text-align:center;"}
+::: {.column-margin}
 [Hintergrund: Dialektik als Graphik](./olympia-bewerbung-argkarten.qmd#weiterdiskutieren-über-alternativen-zu-olympia){.btn .btn-outline-secondary target="_blank"}
 :::
 
