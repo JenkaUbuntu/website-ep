@@ -151,7 +151,7 @@ Eine Rekonstruktion der identifizierten [Pro- und Kontra-Argumente](#schritt-2:-
 >   - sie gibt keine Wahrscheinlichkeitswerte an, die erforderlich sind, um Erwartungswerte zu bestimmen;
 > - ich vermute, dass es nicht möglich ist, hinreichend präzise Schätzungen des Erwartungswertes zu erhalten.
 >
-> [Hintergrund: Karte der Dialektik Abwägungsargumente]()
+> [Hintergrund: Karte der Dialektik Abwägungsargumente](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.llms.md#abwägungsargumente-a1-und-a4)
 
 > **CAUTION:**
 >
@@ -168,7 +168,7 @@ Eine Rekonstruktion der identifizierten [Pro- und Kontra-Argumente](#schritt-2:-
 >
 > - Keine Risiken aus der Kooperation mit dem IOC: Es ist nicht zu erwarten, dass das IOC auf eine untragbare Weise das Ausrichtungskonzept der Stadt München beeinflusst.
 >
-> [Hintergrund: Karte der Dialektik von A3]()
+> [Hintergrund: Karte der Dialektik von A3](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.llms.md#zurückweisung-der-nachteile-a3)
 
 #### Was ist von unentscheidbaren Argumenten zu halten?
 
@@ -195,6 +195,8 @@ Aus der [Argumentrekonstruktion](#hintergrund:-rekonstruktion-von-argumenten) er
 > Maximale Verluste aus der Durchführung Olympischer Spiele sind nicht fair tragbar
 >
 > diese Behauptung ist in [A6: Vermeidung unkalkulierbarer Risiken](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente) enthalten
+>
+> [Hinterdrund: Dialektik als Graphik](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.llms.md#weiterdiskutieren-über-die-verteilung-der-risiken)
 >
 > **Wege zum Weiterdiskutieren**
 >
@@ -231,6 +233,8 @@ Aus der [Argumentrekonstruktion](#hintergrund:-rekonstruktion-von-argumenten) er
 > Risiken der IOC-Kooperation schlimmer als Verzicht auf finanzielle Zuschüsse
 >
 > Die zusätzliche Belastung des Stadthaushalts für die Realisierung der Infrastrukturvorhaben ist insgesamt leichter zu bewältigen als das Tragen der Risiken aus der Kooperation mit dem IOC.
+>
+> [Hintergrund: Dialektik als Graphik](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.llms.md#weiterdiskutieren-über-alternativen-zu-olympia)
 >
 > **Wege zum Weiterdiskutieren**
 >

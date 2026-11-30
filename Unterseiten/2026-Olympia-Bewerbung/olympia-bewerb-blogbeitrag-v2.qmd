@@ -370,7 +370,7 @@ Zwischen den beiden Abwägungsargumenten für (A1) und gegen (A4) die Ausrichtun
 * ich vermute, dass es nicht möglich ist, hinreichend präzise Schätzungen des Erwartungswertes zu erhalten.
   
 ::: {.column-margin}
-[Hintergrund: Karte der Dialektik Abwägungsargumente](){.btn .btn-outline-secondary role="button"}
+[Hintergrund: Karte der Dialektik Abwägungsargumente](./olympia-bewerbung-argkarten.qmd#abwägungsargumente-a1-und-a4){.btn .btn-outline-secondary role="button"}
 :::
 :::
 
@@ -393,7 +393,7 @@ Bringt man dieses Argument vor, legt man sich auf Behauptungen fest, deren Wahrh
 * Keine Risiken aus der Kooperation mit dem IOC: Es ist nicht zu erwarten, dass das IOC auf eine untragbare Weise das Ausrichtungskonzept der Stadt München beeinflusst.
 
 ::: {.column-margin}
-[Hintergrund: Karte der Dialektik von A3](){.btn .btn-outline-secondary role="button"}
+[Hintergrund: Karte der Dialektik von A3](./olympia-bewerbung-argkarten.qmd#zurückweisung-der-nachteile-a3){.btn .btn-outline-secondary role="button"}
 :::
 
 :::
@@ -441,6 +441,10 @@ diese Behauptung ist in [A2: Argument der Chancen-Ergreifung](./olympia-bewerbun
 
 diese Behauptung ist in [A6: Vermeidung unkalkulierbarer Risiken](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) enthalten
 :::
+:::
+
+::: {style="text-align:center;"}
+[Hinterdrund: Dialektik als Graphik](./olympia-bewerbung-argkarten.qmd#weiterdiskutieren-über-die-verteilung-der-risiken){.btn .btn-outline-secondary target="_blank"}
 :::
 
 **Wege zum Weiterdiskutieren**
@@ -515,6 +519,10 @@ Risiken der IOC-Kooperation schlimmer als Verzicht auf finanzielle Zuschüsse
 Die zusätzliche Belastung des Stadthaushalts für die Realisierung der Infrastrukturvorhaben ist insgesamt leichter zu bewältigen als das Tragen der Risiken aus der Kooperation mit dem IOC.
 :::
 :::
+:::
+
+::: {style="text-align:center;"}
+[Hintergrund: Dialektik als Graphik](./olympia-bewerbung-argkarten.qmd#weiterdiskutieren-über-alternativen-zu-olympia){.btn .btn-outline-secondary target="_blank"}
 :::
 
 **Wege zum Weiterdiskutieren**

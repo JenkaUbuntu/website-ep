@@ -13,7 +13,7 @@ format:
         embed-resources: true
         theme: simple
         slide-number: c/t
-        footer: "ArgumentationsAgentur | <a href=\"#/gliederung\">zurück zu <b> Gliederung</b></a> | <a href=\"./olympia-bewerb-blogbeitrag-v2.qmd#schritt-2-rekonstruierte-argumente\">zurück zum <b>Blogartikel</b></a>" 
+        footer: "ArgumentationsAgentur | <a href=\"#/gliederung\">zur <b> Gliederung</b></a> | <a href=\"./olympia-bewerb-blogbeitrag-v2.qmd#schritt-2-rekonstruierte-argumente\">zum <b>Blogartikel</b></a>" 
         logo: ./graphiken/logoAA.svg
         reference-location: document
 ---
@@ -200,12 +200,12 @@ Wie können die beiden Prämissen [Abwägung-1] und [Optimalität] begründet we
 :::
 :::
 
-## A1 Pro-Abwägung: Begründung ergänzter Prämissen {auto-animate="true" style="font-size: 0.8em;"}
+## A1 Pro-Abwägung: Begründung ergänzter Prämissen{#a1-pro-abwägung:-begründung-ergänzter-prämissen auto-animate="true" style="font-size: 0.8em;"}
 
 ::: {.nonincremental}
 
 ::: {.panel-tabset}
-### Argumente für [Abwägung] und [Optimalität]
+### Stützargumente für [Abwägung] und [Optimalität]
 
 1. [\[Pro-Gesichtspunkte\]]{.text-primary-emphasis}: [Die Ausrichtung der Olympischen Spiele in München würde folgende Vorteile bringen: [...]]{style="font-size: 0.8em; color: #969696;"}
 2. [\[Kontra-Gesichtspunkte\]]{.text-primary-emphasis}: [Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: [...]]{style="font-size: 0.8em; color: #969696;"}
@@ -297,7 +297,7 @@ Nun müssen vier weitere Prämissen ergänzt werden, die die Bedingungen im Ents
 :::
 
 
-## A2: Argument der Chancen-Ergreifung {auto-animate="true" style="font-size: 0.8em"}
+## A2: Argument der Chancen-Ergreifung {#a2:-argument-der-chancen-ergreifung auto-animate="true" style="font-size: 0.8em"}
 
 ::: {.nonincremental}
 ::: {.panel-tabset}
@@ -499,7 +499,7 @@ Damit die `[Konklusion Gegen-Olympia]` folgt, muss gelten, dass die Bedingung (i
 :::
 :::
 
-## A4 Contra-Abwägung {auto-animate="true" style="font-size: 0.8em;" visibility="uncounted"}
+## A4 Contra-Abwägung und Stützargument {#a4-contra-abwägung-und-stützargument auto-animate="true" style="font-size: 0.8em;" visibility="uncounted"}
 
 ::: {.panel-tabset}
 ### Argumentrekonstruktion
@@ -664,7 +664,7 @@ Nun müssen drei weitere Prämissen ergänzt werden, die die Bedingungen im Vors
 :::
 
 
-## A6: das Vorsorgeprinzip {auto-animate="true" visibility="uncounted" style="font-size: 0.8em;"} 
+## A6: das Vorsorgeprinzip {#a6:-das-vorsorgeprinzip auto-animate="true" visibility="uncounted" style="font-size: 0.8em;"} 
 
 ::: {.nonincremental}
 ::: {.panel-tabset}

@@ -136,14 +136,14 @@ format:
 
 # [Karten Unentscheidbare Argumente]{#karten-unentscheidbare-argumente style="color:#d95f0e"}
 
-## Abwägungsargumente A1 und A4
+## [Abwägungsargumente A1 und A4]{#abwägungsargumente-a1-und-a4}
 
 ```{=html}
 <iframe class="r-stretch" src="./arg-rekos/kontroverse-erwartungswert-a1-a4.html">
 </iframe>
 ```
 
-## Zurückweisung der Nachteile A2
+## [Zurückweisung der Nachteile A3]{#zurückweisung-der-nachteile-a3}
 
 ```{=html}
 <iframe class="r-stretch" src="./arg-rekos/bewertung-a3-debunking.html">
@@ -151,14 +151,14 @@ format:
 ```
 # [Karten Konstruktives Weiterdiskutieren]{#karten-konstruktives-weiterdiskutieren style="color:#d95f0e"}
 
-## Weiterdiskutieren über die Verteilung der Risiken
+## Weiterdiskutieren über die Verteilung der Risiken{#weiterdiskutieren-über-die-verteilung-der-risiken}
 
 ```{=html}
 <iframe class="r-stretch" src="./arg-rekos/kontroverse-unsicherheit-max-verluste.html">
 </iframe> 
 ```
 
-## Weiterdiskutieren über Alternativen zu Olympia
+## Weiterdiskutieren über Alternativen zu Olympia{#weiterdiskutieren-über-alternativen-zu-olympia}
 
 ```{=html}
 <iframe class="r-stretch" src="./arg-rekos/kontroverse-unsicherheit-altern.html">

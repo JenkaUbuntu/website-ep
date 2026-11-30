@@ -13,7 +13,7 @@ format:
         embed-resources: true
         from: markdown+emoji
         slide-number: c/t
-        footer: "ArgumentationsAgentur | <a href=\"#/gliederung\">zurück zu Gliederung</a> | <a href=\"./olympia-bewerb-blogbeitrag-v2.qmd\">zum <b>Blogartikel</b></a>"
+        footer: "ArgumentationsAgentur | <a href=\"#/gliederung\">zur Gliederung</a> | <a href=\"./olympia-bewerb-blogbeitrag-v2.qmd\">zum <b>Blogartikel</b></a>"
         reference-location: document
         logo: ./graphiken/logoAA.svg
 ---
@@ -328,7 +328,7 @@ Ausbau von Sportstätten; Förderung von Sport
 :::
 
 ::: footer
-ArgumentationsAgentur | [zurück zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [**Hintergrund**: warum manche der angeführten **Pro-Gesichtspunkte keine Gründe** sind]() 
+ArgumentationsAgentur | [zurück zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [**Hintergrund**: warum manche der angeführten **Pro-Gesichtspunkte keine Gründe** sind](./olympia-bewerbung-schritt1-details.qmd#sortierung-der-pro-gesichtspunkte-zu-pro-gründen) 
 :::
 
 ## Tatsächliche Gründe gegen die Spiele {#tatsächliche-gründe-gegen-die-spiele}
@@ -431,7 +431,7 @@ ArgumentationsAgentur | [zurück zu **Gliederung**](#gliederung) | [zum **Blogar
 :::
 
 ::: footer
-ArgumentationsAgentur | [zurück zu Gliederung](#gliederung) | [zum Blogbeitrag](./olympia-bewerb-blogbeitrag-v2.qmd) | [**Hintergrund**: warum manche der angeführten **Contra-Gesichtspunkte keine Gründe** sind]() 
+ArgumentationsAgentur | [zurück zu Gliederung](#gliederung) | [zum Blogbeitrag](./olympia-bewerb-blogbeitrag-v2.qmd) | [**Hintergrund**: warum manche der angeführten **Contra-Gesichtspunkte keine Gründe** sind](./olympia-bewerbung-schritt1-details.qmd#sortierung-der-contra-gesichtspunkte-zu-contra-gründen) 
 :::
 
 ## Dialektik angesichts von Pro- und Kontra-Gründen {#dialektik-angesichts-von-pro--und-kontra-gründen auto-animate="true"}
@@ -894,7 +894,7 @@ Idee des Arguments:
 :::
 
 ::: {style="text-align:center;"}
-[Datailrekonstruktion A1](./olympia-bewerbung-argumentrekos.qmd#a1-pro-abwägung-abwägungsprinzip){.btn-rev .btn-rev-outline-secondary target="_blank"}
+[Datailrekonstruktion A1](./olympia-bewerbung-argumentrekos.qmd#rekonstruktion-von-a1-abwägung-für-die-ausrichtung){.btn-rev .btn-rev-outline-secondary target="_blank"}
 :::
 :::
 
@@ -910,7 +910,7 @@ Idee des Arguments:
 :::
 
 ::: {style="text-align:center;"}
-[Datailrekonstruktion A2](./olympia-bewerbung-argumentrekos.qmd#a2-argument-der-chancen-ergreifung){.btn-rev .btn-rev-outline-secondary target="_blank"}
+[Datailrekonstruktion A2](./olympia-bewerbung-argumentrekos.qmd#rekonstruktion-von-a2-argument-der-chancen-ergreifung){.btn-rev .btn-rev-outline-secondary target="_blank"}
 :::
 :::
 
@@ -924,7 +924,7 @@ Idee des Arguments:
 :::
 
 ::: {style="text-align:center;"}
-[Datailrekonstruktion A3](./olympia-bewerbung-argumentrekos.qmd#a3-nachteile-zurückweisung){.btn-rev .btn-rev-outline-secondary target="_blank"}
+[Datailrekonstruktion A3](./olympia-bewerbung-argumentrekos.qmd#rekonstruktion-von-a3-zurückweisung-der-nachteile){.btn-rev .btn-rev-outline-secondary target="_blank"}
 :::
 :::
 
@@ -932,7 +932,7 @@ Idee des Arguments:
 :::
 
 ::: footer
-ArgumentationsAgentur | [zurück zu Gliederung](#gliederung) | [zum Blog](./olympia-bewerb-blogbeitrag-v2.qmd) | [**Hintergrund**: Detailrekonstruktion der Pro-Argumente](./olympia-bewerbung-argumentrekos.qmd#schritt-2.1-rekonstruktion-von-pro-argumenten) 
+ArgumentationsAgentur | [zurück zu Gliederung](#gliederung) | [zum Blog](./olympia-bewerb-blogbeitrag-v2.qmd) | [**Hintergrund**: Detailrekonstruktion der Pro-Argumente](./olympia-bewerbung-argumentrekos.qmd#schritt-2.1:-rekonstruktion-von-pro-argumenten) 
 :::
 
 
@@ -988,7 +988,7 @@ Idee des Arguments:
 
 
 ::: footer
-ArgumentationsAgentur | [zurück zu Gliederung](#gliederung) | [zum Blog](./olympia-bewerb-blogbeitrag-v2.qmd) | [**Hintergrund**: Detailrekonstruktion der Kontra-Argumente](./olympia-bewerbung-argumentrekos.qmd#schritt-2.2-rekonstruktion-von-contra-argumenten) 
+ArgumentationsAgentur | [zurück zu Gliederung](#gliederung) | [zum Blog](./olympia-bewerb-blogbeitrag-v2.qmd) | [**Hintergrund**: Detailrekonstruktion der Kontra-Argumente](./olympia-bewerbung-argumentrekos.qmd#schritt-2.2:-rekonstruktion-von-contra-argumenten) 
 :::
 
 # [Schritt 3: Diskussion der Argumente]{#schritt-3:-diskussion-der-argumente style="color:#d95f0e"}
@@ -999,26 +999,29 @@ ArgumentationsAgentur | [zurück zu Gliederung](#gliederung) | [zum Blog](./olym
 
 ::: {.columns}
 
-::: {.column width="1%"}
-:::
-
-::: {.column width="42%"}
+::: {.column width="43%"}
 ::: {.callout-tip icon="false"}
 ### Pro-Abwägung (A1)
-Die gesamten erwarteten Vorteile, die eine Ausrichtung der Olympischen Spiele mit sich bringt, überwiegen die gesamten erwarteten Nachteile aus ihrer Ausrichtung.
+[\[Abwägung-1 Pro-Olympia\]]{.text-primary-emphasis}: Die gesamten erwarteten Vorteile, die eine Ausrichtung der Olympischen Spiele mit sich bringt, überwiegen die gesamten erwarteten Nachteile aus ihrer Ausrichtung.
+
+::: {style="text-align:center;"}
+[Rekonstruiertes A1](./olympia-bewerbung-argumentrekos.qmd#a1-pro-abwägung:-begründung-ergänzter-prämissen){.btn-rev .btn-rev-outline-secondary target="_blank"}
+:::
 :::
 :::
 
 ::: {.column width="14%"}
 :::
 
-::: {.column width="42%"}
+::: {.column width="43%"}
 ::: {.callout-important icon="false"}
 ### Kontra-Abwägung (A4)
-Die gesamten erwarteten Nachteile, die eine Ausrichtung der Olympischen Spiele mit sich bringt, überwiegen die gesamten erwarteten Vorteile aus ihrer Ausrichtung.
+[\[Abwägung Kontra-Olympia\]]{.text-info-emphasis}: Die gesamten erwarteten Nachteile, die eine Ausrichtung der Olympischen Spiele mit sich bringt, überwiegen die gesamten erwarteten Vorteile aus ihrer Ausrichtung.
+
+::: {style="text-align:center;"}
+[Rekonstruiertes A4](./olympia-bewerbung-argumentrekos.qmd#a4-contra-abwägung-und-stützargument){.btn-rev .btn-rev-outline-secondary target="_blank"}
 :::
 :::
-::: {.column width="1%"}
 :::
 :::
 
@@ -1074,7 +1077,7 @@ window.addEventListener("load", function () {
 });
 </script>
 
-<div style="position: relative; margin-top: 4%;">
+<div style="position: relative; margin-top: 1%;">
 ::: {.columns .fragment}
 
 ::: {.nonincremental}
@@ -1093,6 +1096,10 @@ window.addEventListener("load", function () {
 
   * ich vermute, dass es nicht möglich ist, hinreichend präzise Schätzungen des Erwartungswertes zu erhalten.
   * In diesem Fall sollten diese Argumente nicht verwendet werden.
+
+::: {style="text-align:center;"}
+[Hintergrund: Karte der Dialektik Abwägungsargumente](./olympia-bewerbung-argkarten.qmd#abwägungsargumente-a1-und-a4){.btn-rev .btn-rev-outline-secondary target="_blank"}
+:::
 :::
 :::
 
@@ -1107,7 +1114,9 @@ window.addEventListener("load", function () {
 
 ::: {.nonincremental}
 
-* Das Argument erfordert Festlegungen auf Behauptungen, die nicht begründet werden können:
+::: {style="text-align:center;"}
+Das Argument erfordert Festlegungen auf Behauptungen, die nicht begründet werden können:
+:::
 
 ::: {.columns}
 ::: {.column width="30%"}
@@ -1155,8 +1164,12 @@ window.addEventListener("load", function () {
 :x:
 </div>
 :::
-
 :::
+
+::: {style="text-align:center;"}
+[Hintergrund: Karte der Dialektik von A3](./olympia-bewerbung-argkarten.qmd#zurückweisung-der-nachteile-a3){.btn-rev .btn-rev-outline-secondary target="_blank"}
+:::
+
 :::
 
 # [Möglichkeit einer konstruktiven Fortführung der Kontroverse]{#möglichkeit-einer-konstruktiven-fortführung-der-kontroverse style="color:#d95f0e"}
@@ -1173,6 +1186,10 @@ window.addEventListener("load", function () {
 
 * Ausrichtung der Spiele bietet der Stadt bedeutsame Entwicklungschancen. 
 * Die Risiken können schlimmstenfalls fair aufgeteilt werden. 
+
+::: {style="text-align:center;"}
+[Rekonstruiertes A2](./olympia-bewerbung-argumentrekos.qmd#a2:-argument-der-chancen-ergreifung){.btn-rev .btn-rev-outline-secondary target="_blank"}
+:::
 :::
 :::
 
@@ -1184,6 +1201,10 @@ window.addEventListener("load", function () {
 ### Vermeidung unkalkulierbarer Risiken (A6)
 
 * Schlimmstenfalls können die Verluste aus der Ausrichtung der Spiele nicht fair aufgefangen werden. 
+
+::: {style="text-align:center;"}
+[Rekonstruiertes A6](./olympia-bewerbung-argumentrekos.qmd#a6:-das-vorsorgeprinzip){.btn-rev .btn-rev-outline-secondary target="_blank"}
+:::
 :::
 :::
 :::
@@ -1509,6 +1530,10 @@ Gegner\*innen:
 * Aufzeigen, wie hoch die ungeplanten finanziellen und ökologischen Belastungen ausfallen können und wer sie jeweils tragen müsste.
 :::
 :::
+
+::: {style="text-align:center;"}
+[Hinterdrund: Dialektik als Graphik](./olympia-bewerbung-argkarten.qmd#weiterdiskutieren-über-die-verteilung-der-risiken){.btn-rev .btn-rev-outline-secondary target="_blank"}
+:::
 :::
 
 :::
@@ -1602,25 +1627,32 @@ Die zusätzliche Belastung des Stadthaushalts für die Realisierung der Infrastr
 
 ::: {.columns}
 ::: {.column width="49%"}
-<div style="text-align: center;">
+<div style="text-align: center; font-size: 0.8em; color: green;">
 Befürworter\*innen:
 </div>
 
+<div style="font-size: 0.8em;">
 * Aufzeigen, dass mögliche IOC-Eingriffe keine Kostensteigerungen oder andere Nachteile (ökologische Eingriffe) induzieren können, die die Vorteile der Spiele überwiegen.
+</div>
 :::
 
 ::: {.column width="2%"}
 :::
 
 ::: {.column width="49%"}
-<div style="text-align: center;">
+<div style="text-align: center; font-size: 0.8em; color: red;">
 Gegner\*innen:
 </div>
 
+<div style="font-size: 0.8em;">
 * Aufzeigen, wie hoch die ungeplanten finanziellen und ökologischen Belastungen durch mögliche Eingriffe des IOC ausfallen können.
+</div>
 :::
 :::
 
+::: {style="text-align:center;"}
+[Hintergrund: Dialektik als Graphik](./olympia-bewerbung-argkarten.qmd#weiterdiskutieren-über-alternativen-zu-olympia){.btn-rev .btn-rev-outline-secondary target="_blank"}
+:::
 :::
 
 <script>

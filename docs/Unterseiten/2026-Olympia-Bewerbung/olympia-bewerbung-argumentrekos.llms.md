@@ -110,7 +110,7 @@ Wie können die beiden Prämissen \[Abwägung-1\] und \[Optimalität\] begründe
 
 ## A1 Pro-Abwägung: Begründung ergänzter Prämissen
 
-## Argumente für \[Abwägung\] und \[Optimalität\]
+## Stützargumente für \[Abwägung\] und \[Optimalität\]
 
 1.  \[Pro-Gesichtspunkte\]: Die Ausrichtung der Olympischen Spiele in München würde folgende Vorteile bringen: \[…\]
 
@@ -303,7 +303,7 @@ Damit die `[Konklusion Gegen-Olympia]` folgt, muss gelten, dass die Bedingung (i
 
 5.  \[Konklusion Gegen-Olympia\]: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.
 
-## A4 Contra-Abwägung
+## A4 Contra-Abwägung und Stützargument
 
 ## Argumentrekonstruktion
 

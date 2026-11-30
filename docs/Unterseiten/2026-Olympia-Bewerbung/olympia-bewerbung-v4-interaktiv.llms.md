@@ -162,7 +162,7 @@ Veröffentlichungsdatum
 >
 > Beim Zuschlag für die Ausrichtung der Spiele werden Bund und Land zusätzliche Finanzmittel bereitstellen, die die Stadtentwicklung beschleunigen und die Kommunalfinanzen entlasten.
 
-ArgumentationsAgentur \| [zurück zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [**Hintergrund**: warum manche der angeführten **Pro-Gesichtspunkte keine Gründe** sind]()
+ArgumentationsAgentur \| [zurück zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [**Hintergrund**: warum manche der angeführten **Pro-Gesichtspunkte keine Gründe** sind](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-schritt1-details.llms.md#sortierung-der-pro-gesichtspunkte-zu-pro-gründen)
 
 ## Tatsächliche Gründe gegen die Spiele
 
@@ -184,7 +184,7 @@ ArgumentationsAgentur \| [zurück zu **Gliederung**](#gliederung) \| [zum **Blog
 
 > **IMPORTANT:**
 
-ArgumentationsAgentur \| [zurück zu Gliederung](#gliederung) \| [zum Blogbeitrag](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md) \| [**Hintergrund**: warum manche der angeführten **Contra-Gesichtspunkte keine Gründe** sind]()
+ArgumentationsAgentur \| [zurück zu Gliederung](#gliederung) \| [zum Blogbeitrag](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md) \| [**Hintergrund**: warum manche der angeführten **Contra-Gesichtspunkte keine Gründe** sind](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-schritt1-details.llms.md#sortierung-der-contra-gesichtspunkte-zu-contra-gründen)
 
 ## Dialektik angesichts von Pro- und Kontra-Gründen
 
@@ -264,7 +264,7 @@ ArgumentationsAgentur \| [zurück zu Gliederung](#gliederung) \| [zum Blogbeitra
 >
 > - Die gesamten erwarteten Vorteile, die eine Ausrichtung der Olympischen Spiele mit sich bringt, überwiegen die gesamten erwarteten Nachteile aus ihrer Ausrichtung.
 
-[Datailrekonstruktion A1](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a1-pro-abwägung-abwägungsprinzip)
+[Datailrekonstruktion A1](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#rekonstruktion-von-a1-abwägung-für-die-ausrichtung)
 
 > **TIP:**
 >
@@ -275,7 +275,7 @@ ArgumentationsAgentur \| [zurück zu Gliederung](#gliederung) \| [zum Blogbeitra
 >   - die Chancen sind für die Stadt und ihre Bewohner\*innen sehr bedeutsam;
 >   - die Risiken sind fair aufteilbar: schlimmstenfalls können die Nachteile aus der Durchführung der Spiele so aufgeteilt werden, dass niemand von den die Verluste Tragenden gewichtig benachteiligt wird.
 
-[Datailrekonstruktion A2](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a2-argument-der-chancen-ergreifung)
+[Datailrekonstruktion A2](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#rekonstruktion-von-a2-argument-der-chancen-ergreifung)
 
 > **TIP:**
 >
@@ -284,9 +284,9 @@ ArgumentationsAgentur \| [zurück zu Gliederung](#gliederung) \| [zum Blogbeitra
 > - Die aus der Ausrichtung der Olympischen Spiele befürchteten Nachteile – Finanzrisiken, Kooperation mit dem IOC und Ausrichtungskosten – sind nicht gewichtig.
 > - Da die Ausrichtung der Spiele bedeutsame Vorteile realisieren kann und die möglichen Nachteile nicht gewichtig sind, sollte sich München um die Ausrichtung bewerben.
 
-[Datailrekonstruktion A3](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a3-nachteile-zurückweisung)
+[Datailrekonstruktion A3](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#rekonstruktion-von-a3-zurückweisung-der-nachteile)
 
-ArgumentationsAgentur \| [zurück zu Gliederung](#gliederung) \| [zum Blog](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md) \| [**Hintergrund**: Detailrekonstruktion der Pro-Argumente](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#schritt-2.1-rekonstruktion-von-pro-argumenten)
+ArgumentationsAgentur \| [zurück zu Gliederung](#gliederung) \| [zum Blog](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md) \| [**Hintergrund**: Detailrekonstruktion der Pro-Argumente](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#schritt-2.1:-rekonstruktion-von-pro-argumenten)
 
 ## Contra-Argumente
 
@@ -317,7 +317,7 @@ ArgumentationsAgentur \| [zurück zu Gliederung](#gliederung) \| [zum Blog](../.
 
 [Datailrekonstruktion A6](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a6-argument-der-vermeidung-unkalkulierbarer-risiken)
 
-ArgumentationsAgentur \| [zurück zu Gliederung](#gliederung) \| [zum Blog](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md) \| [**Hintergrund**: Detailrekonstruktion der Kontra-Argumente](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#schritt-2.2-rekonstruktion-von-contra-argumenten)
+ArgumentationsAgentur \| [zurück zu Gliederung](#gliederung) \| [zum Blog](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md) \| [**Hintergrund**: Detailrekonstruktion der Kontra-Argumente](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#schritt-2.2:-rekonstruktion-von-contra-argumenten)
 
 # Schritt 3: Diskussion der Argumente
 
@@ -327,11 +327,15 @@ ArgumentationsAgentur \| [zurück zu Gliederung](#gliederung) \| [zum Blog](../.
 
 > **TIP:**
 >
-> Die gesamten erwarteten Vorteile, die eine Ausrichtung der Olympischen Spiele mit sich bringt, überwiegen die gesamten erwarteten Nachteile aus ihrer Ausrichtung.
+> \[Abwägung-1 Pro-Olympia\]: Die gesamten erwarteten Vorteile, die eine Ausrichtung der Olympischen Spiele mit sich bringt, überwiegen die gesamten erwarteten Nachteile aus ihrer Ausrichtung.
+>
+> [Rekonstruiertes A1](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a1-pro-abwägung:-begründung-ergänzter-prämissen)
 
 > **IMPORTANT:**
 >
-> Die gesamten erwarteten Nachteile, die eine Ausrichtung der Olympischen Spiele mit sich bringt, überwiegen die gesamten erwarteten Vorteile aus ihrer Ausrichtung.
+> \[Abwägung Kontra-Olympia\]: Die gesamten erwarteten Nachteile, die eine Ausrichtung der Olympischen Spiele mit sich bringt, überwiegen die gesamten erwarteten Vorteile aus ihrer Ausrichtung.
+>
+> [Rekonstruiertes A4](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a4-contra-abwägung-und-stützargument)
 
 ![](data:image/svg+xml;base64,PHN2ZyBpZD0iYXJyb3dzMyIgc3R5bGU9InBvc2l0aW9uOmFic29sdXRlOyBsZWZ0OjA7IHRvcDowOyB3aWR0aDoxMDAlOyBoZWlnaHQ6MTAwJTsgb3ZlcmZsb3c6dmlzaWJsZTsgcG9pbnRlci1ldmVudHM6bm9uZTsgei1pbmRleDowOyI+CjxkZWZzPiA8bWFya2VyIGlkPSJoZWFkLXJlZC0zIiBtYXJrZXJ3aWR0aD0iOCIgbWFya2VyaGVpZ2h0PSI4IiByZWZ4PSI3IiByZWZ5PSI0IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+IDxwYXRoIGQ9Ik0wLDAgTDgsNCBMMCw4IHoiIGZpbGw9IiNjNjI4MjgiIC8+IDwvbWFya2VyPiA8L2RlZnM+Cjwvc3ZnPg==)
 
@@ -343,10 +347,12 @@ ArgumentationsAgentur \| [zurück zu Gliederung](#gliederung) \| [zum Blog](../.
 >
 >   - ich vermute, dass es nicht möglich ist, hinreichend präzise Schätzungen des Erwartungswertes zu erhalten.
 >   - In diesem Fall sollten diese Argumente nicht verwendet werden.
+>
+> [Hintergrund: Karte der Dialektik Abwägungsargumente](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.llms.md#abwägungsargumente-a1-und-a4)
 
 ## A3: Zurückweisung der Nachteile ist unbegründbar
 
-- Das Argument erfordert Festlegungen auf Behauptungen, die nicht begründet werden können:
+Das Argument erfordert Festlegungen auf Behauptungen, die nicht begründet werden können:
 
 > **TIP:**
 >
@@ -366,6 +372,8 @@ ArgumentationsAgentur \| [zurück zu Gliederung](#gliederung) \| [zum Blog](../.
 
 :x:
 
+[Hintergrund: Karte der Dialektik von A3](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.llms.md#zurückweisung-der-nachteile-a3)
+
 # Möglichkeit einer konstruktiven Fortführung der Kontroverse
 
 ## Kontroversen angesichts von Unsicherheiten
@@ -374,10 +382,14 @@ ArgumentationsAgentur \| [zurück zu Gliederung](#gliederung) \| [zum Blog](../.
 >
 > - Ausrichtung der Spiele bietet der Stadt bedeutsame Entwicklungschancen.
 > - Die Risiken können schlimmstenfalls fair aufgeteilt werden.
+>
+> [Rekonstruiertes A2](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a2:-argument-der-chancen-ergreifung)
 
 > **IMPORTANT:**
 >
 > - Schlimmstenfalls können die Verluste aus der Ausrichtung der Spiele nicht fair aufgefangen werden.
+>
+> [Rekonstruiertes A6](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a6:-das-vorsorgeprinzip)
 
 [1. Kontrov.](#1.-kontroverse:-verluste)
 
@@ -421,6 +433,8 @@ Gegner\*innen:
 
 - Aufzeigen, wie hoch die ungeplanten finanziellen und ökologischen Belastungen ausfallen können und wer sie jeweils tragen müsste.
 
+[Hinterdrund: Dialektik als Graphik](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.llms.md#weiterdiskutieren-über-die-verteilung-der-risiken)
+
 ## 2. Kontroverse: Alternativen
 
 > **TIP:**
@@ -458,6 +472,8 @@ Befürworter\*innen:
 Gegner\*innen:
 
 - Aufzeigen, wie hoch die ungeplanten finanziellen und ökologischen Belastungen durch mögliche Eingriffe des IOC ausfallen können.
+
+[Hintergrund: Dialektik als Graphik](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.llms.md#weiterdiskutieren-über-alternativen-zu-olympia)
 
 ## Fazit
 
