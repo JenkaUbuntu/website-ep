@@ -23,7 +23,7 @@ Zahlreiche Gesichtspunkte sprechen dafür, dass sich München um die Ausrichtung
 
 ::: {.column-margin}
 
-[**Graphische Darstellung**](./olympia-bewerbung-v4-interaktiv.qmd){.btn .btn-outline-primary role="button"}
+[**Reflexionsanleitung in Slides**](./olympia-bewerbung-v4-interaktiv.qmd){.btn .btn-outline-primary role="button"}
 :::
 
 
