@@ -484,7 +484,7 @@ Es gibt keine alternativen Wege, die Vorteile zu realisieren, die die Ausrichtun
 ::: {.text-danger style="text-align:center;"}
 Bessere Alternative:
 
-Wenn die Stadt München die Infrastrukturvorhaben, die sie im Zuge der Olympia-Ausrichtung realisieren will, vollständig selbst finanziert, hat sie insgesamt geringere Nachteile zu tragen als mittels Olympia-Ausrichtung.^[Prämisse 4 in [A5: Bessere Alternativen zu Olympia](./olympia-bewerbung-argumentrekos.qmd#a5:-bessere-alternative-zu-olympia)]
+Wenn die Stadt München die Infrastrukturvorhaben, die sie im Zuge der Olympia-Ausrichtung realisieren will, vollständig selbst finanziert, hat sie insgesamt geringere Nachteile zu tragen als mittels Olympia-Ausrichtung.^[Prämisse 4 in [A5: Bessere Alternativen zu Olympia](./olympia-bewerbung-argumentrekos.qmd#a5:-bessere-alternative-zu-olympia-1)]
 :::
 :::
 :::
