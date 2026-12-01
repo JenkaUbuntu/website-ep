@@ -66,7 +66,7 @@ format:
 
 ::: {.column width="49%"}
 ::: {.callout-note icon="false"}
-### [[**Fazit: Lehre aus der Argumentanalyse**]{style="color:#d95f0e"}](#fa)
+### [[**Fazit: Lehre aus der Argumentanalyse**]{style="color:#d95f0e"}](./olympia-bewerb-blogbeitrag-v2.qmd#fazit)
   
 
 :::
@@ -1735,4 +1735,5 @@ window.addEventListener("load", function () {
 ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#konstruktive-weiterführung-der-debatte)  
 :::
 
+<!--
 ## [Fazit]{#fazit style="color:#d95f0e"}

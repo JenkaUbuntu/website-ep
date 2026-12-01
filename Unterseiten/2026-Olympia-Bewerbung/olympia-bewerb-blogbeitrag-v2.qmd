@@ -539,7 +539,7 @@ Diese Kontroverse kann sinnvoll weitergeführt werden, indem folgenden Fragen na
 
 :::
 
-## Fazit
+## [Fazit]{#fazit}
 
 Die Befürworter\*innen und die Gegner\*innen der Olympischen Spiele in München sind sich im Wesentlichen über die Bewertung der erwarteten Vor- und Nachteile uneinig. Die Rekonstruktion der Argumente, mit denen die jeweiligen Bewertungen begründet werden, verdeutlichen:
 
