@@ -879,7 +879,7 @@ window.addEventListener("load", function () {
 
 # [Schritt 2: Rekonstruierte Argumente]{#schritt-2:-rekonstruierte-argumente style="color:#d95f0e"}
 
-## Pro-Argumente {#pro-argumente}
+## [Pro-Argumente]{#pro-argumente}
 
 ::: {.nonincremental}
 
@@ -936,7 +936,7 @@ ArgumentationsAgentur | [zurück zu Gliederung](#gliederung) | [zum Blog](./olym
 :::
 
 
-## Contra-Argumente {#contra-argumente}
+## [Contra-Argumente]{#contra-argumente}
 
 ::: {.nonincremental}
 

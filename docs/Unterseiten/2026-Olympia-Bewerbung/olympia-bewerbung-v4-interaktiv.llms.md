@@ -317,11 +317,15 @@ ArgumentationsAgentur \| [zurück zu Gliederung](#gliederung) \| [zum Blog](../.
 
 [Datailrekonstruktion A6](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a6-argument-der-vermeidung-unkalkulierbarer-risiken)
 
-ArgumentationsAgentur \| [zurück zu Gliederung](#gliederung) \| [zum Blog](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md) \| [**Hintergrund**: Detailrekonstruktion der Kontra-Argumente](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#schritt-2.2:-rekonstruktion-von-contra-argumenten)
+ArgumentationsAgentur \| [zur Gliederung](#gliederung) \| [zum Blog](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md) \| [**Hintergrund**: Detailrekonstruktion der Kontra-Argumente](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#schritt-2.2:-rekonstruktion-von-contra-argumenten)
 
 # Schritt 3: Diskussion der Argumente
 
+ArgumentationsAgentur \| [zur **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#schritt-3:-diskussion-der-argumente)
+
 # 3.1: Unentscheidbare Argumente
+
+ArgumentationsAgentur \| [zur **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#unentscheidbare-argumente)
 
 ## Abwägungs-Argumente A1 und A4 sind unentscheidbar
 
@@ -350,6 +354,8 @@ ArgumentationsAgentur \| [zurück zu Gliederung](#gliederung) \| [zum Blog](../.
 >
 > [Hintergrund: Karte der Dialektik Abwägungsargumente](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.llms.md#abwägungsargumente-a1-und-a4)
 
+ArgumentationsAgentur \| [zur **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#unentscheidbare-argumente)
+
 ## A3: Zurückweisung der Nachteile ist unbegründbar
 
 Das Argument erfordert Festlegungen auf Behauptungen, die nicht begründet werden können:
@@ -374,7 +380,11 @@ Das Argument erfordert Festlegungen auf Behauptungen, die nicht begründet werde
 
 [Hintergrund: Karte der Dialektik von A3](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.llms.md#zurückweisung-der-nachteile-a3)
 
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#unentscheidbare-argumente)
+
 # Möglichkeit einer konstruktiven Fortführung der Kontroverse
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#konstruktive-weiterführung-der-debatte)
 
 ## Kontroversen angesichts von Unsicherheiten
 
@@ -407,6 +417,8 @@ Einander widersprechende Prämissen in den Argumenten A2 und A6
 
 ![](data:image/svg+xml;base64,PHN2ZyBpZD0iYXJyb3dzNCIgc3R5bGU9InBvc2l0aW9uOmFic29sdXRlOyBsZWZ0OjA7IHRvcDowOyB3aWR0aDoxMDAlOyBoZWlnaHQ6MTAwJTsgb3ZlcmZsb3c6dmlzaWJsZTsgcG9pbnRlci1ldmVudHM6bm9uZTsgei1pbmRleDowOyI+CjxkZWZzPiA8bWFya2VyIGlkPSJoZWFkLWdyZWVuLTQiIG1hcmtlcndpZHRoPSI4IiBtYXJrZXJoZWlnaHQ9IjgiIHJlZng9IjciIHJlZnk9IjQiIG9yaWVudD0iYXV0byI+IDxwYXRoIGQ9Ik0wLDAgTDgsNCBMMCw4IHoiIGZpbGw9IiMyZTdkMzIiIC8+IDwvbWFya2VyPiA8bWFya2VyIGlkPSJoZWFkLXJlZC00IiBtYXJrZXJ3aWR0aD0iOCIgbWFya2VyaGVpZ2h0PSI4IiByZWZ4PSI3IiByZWZ5PSI0IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+IDxwYXRoIGQ9Ik0wLDAgTDgsNCBMMCw4IHoiIGZpbGw9IiNjNjI4MjgiIC8+IDwvbWFya2VyPiA8L2RlZnM+Cjwvc3ZnPg==)
 
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#konstruktive-weiterführung-der-debatte)
+
 ## 1. Kontroverse: Verluste
 
 > **TIP:**
@@ -434,6 +446,8 @@ Gegner\*innen:
 - Aufzeigen, wie hoch die ungeplanten finanziellen und ökologischen Belastungen ausfallen können und wer sie jeweils tragen müsste.
 
 [Hinterdrund: Dialektik als Graphik](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.llms.md#weiterdiskutieren-über-die-verteilung-der-risiken)
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#konstruktive-weiterführung-der-debatte)
 
 ## 2. Kontroverse: Alternativen
 
@@ -474,6 +488,8 @@ Gegner\*innen:
 - Aufzeigen, wie hoch die ungeplanten finanziellen und ökologischen Belastungen durch mögliche Eingriffe des IOC ausfallen können.
 
 [Hintergrund: Dialektik als Graphik](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.llms.md#weiterdiskutieren-über-alternativen-zu-olympia)
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#konstruktive-weiterführung-der-debatte)
 
 ## Fazit
 

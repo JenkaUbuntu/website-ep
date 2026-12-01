@@ -188,13 +188,9 @@ Aus der [Argumentrekonstruktion](#hintergrund:-rekonstruktion-von-argumenten) er
 >
 > [Verteilung der Risiken](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#1.-kontroverse:-verluste)
 >
-> Mögliche Verluste aus der Durchführung Olympischer Spiele sind fair tragbar
+> Mögliche Verluste aus der Durchführung Olympischer Spiele sind fair tragbar[^2]
 >
-> diese Behauptung ist in [A2: Argument der Chancen-Ergreifung](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente) enthalten;
->
-> Maximale Verluste aus der Durchführung Olympischer Spiele sind nicht fair tragbar
->
-> diese Behauptung ist in [A6: Vermeidung unkalkulierbarer Risiken](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente) enthalten
+> Maximale Verluste aus der Durchführung Olympischer Spiele sind nicht fair tragbar[^3]
 >
 > [Hinterdrund: Dialektik als Graphik](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.llms.md#weiterdiskutieren-über-die-verteilung-der-risiken)
 >
@@ -208,17 +204,17 @@ Aus der [Argumentrekonstruktion](#hintergrund:-rekonstruktion-von-argumenten) er
 
 > **TIP:**
 >
-> Argumente der Befürworter\*innen der Olympischen Spiele, insbesondere das [A2: Argument der Chancenergreifung](), enthalten die Prämisse “Keine besseren Alternativen zu Olympia”. Die Gegner\*innen behaupten hingegen im Argument [A5: Bessere Alternativen zu Olympia]() die Gegenthese.
+> Argumente der Befürworter\*innen der Olympischen Spiele, insbesondere das [A2: Argument der Chancenergreifung](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente), enthalten die Prämisse “Keine besseren Alternativen zu Olympia”. Die Gegner\*innen behaupten hingegen im Argument [A5: Bessere Alternativen zu Olympia](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente) die Gegenthese.
 >
 > [Verfügbarkeit von Alternativen](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#2.-kontroverse:-alternativen)
 >
 > Keine Alternativen zu Olympia:
 >
-> Es gibt keine alternativen Wege, die Vorteile zu realisieren, die die Ausrichtung der Olympischen Spiele der Stadt München bringen würde.
+> Es gibt keine alternativen Wege, die Vorteile zu realisieren, die die Ausrichtung der Olympischen Spiele der Stadt München bringen würde.[^4]
 >
 > Bessere Alternative:
 >
-> Wenn die Stadt München die Infrastrukturvorhaben, die sie im Zuge der Olympia-Ausrichtung realisieren will, vollständig selbst finanziert, hat sie insgesamt geringere Nachteile zu tragen als mittels Olympia-Ausrichtung.
+> Wenn die Stadt München die Infrastrukturvorhaben, die sie im Zuge der Olympia-Ausrichtung realisieren will, vollständig selbst finanziert, hat sie insgesamt geringere Nachteile zu tragen als mittels Olympia-Ausrichtung.[^5]
 >
 > Die Befürworter\*innen sehen keine Alternativen zu Olympia-Ausrichtung, weil letztere finanzielle Zuschüsse vom Freistaat Bayern und dem Bund garantiert, mit denen wichtige Infrastrukturvorhaben für die Stadt günstiger realisiert werden können. Ohne diese Zuschüsse würden manche Vorhaben gar nicht realisiert werden können, andere viel später, alle würden höhere Mittel aus dem Stadthaushalt benötigen.
 >
@@ -280,3 +276,11 @@ Back to top
     - auf der [Webseite der Münchner Olympiabewerbung](https://www.olympiabewerbung-muenchen.com/#fuer-olympia) werden 14 vermeintliche Gründe für die Bewerbung genannt;
     - [Merkur](https://www.merkur.de/lokales/muenchen/muenchen-olympija-oder-nolympia-pro-contra-buergerentscheid-olympia-in-93981355.html) hat einen Überblick über 10 Pro- und 10-Contra Gesichtspunkte veröffentlicht;
     - [Radiogong](https://www.radiogong.de/olympia-bewerbung-muenchen-sommer-spiele-pro-und-kontra-olympiaparkt2025-2036-2040-2044) hat eine weitere Übersicht über Pro- und Contra-Gesichtspunkte erstellt.
+
+[^2]: Prämisse 6 in [A2: Argument der Chancen-Ergreifung](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a2:-argument-der-chancen-ergreifung)
+
+[^3]: Prämisse 6 in [A6: Vermeidung unkalkulierbarer Risiken](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a6:-das-vorsorgeprinzip)
+
+[^4]: Prämisse 7 in [A2: Argument der Chancen-Ergreifung](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a2:-argument-der-chancen-ergreifung)
+
+[^5]: Prämisse 4 in [A5: Bessere Alternativen zu Olympia](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a5:-bessere-alternative-zu-olympia)

@@ -427,19 +427,17 @@ Das Pro-Argument [A2: Argument der Chancen-Ergreifung](./olympia-bewerbung-v4-in
 ::: {.column width="49%"}
 
 <div style="text-align:center;">
-[Mögliche Verluste aus der Durchführung Olympischer Spiele sind fair tragbar]{.text-success}
+[Mögliche Verluste aus der Durchführung Olympischer Spiele sind fair tragbar]{.text-success}^[Prämisse 6 in [A2: Argument der Chancen-Ergreifung](./olympia-bewerbung-argumentrekos.qmd#a2:-argument-der-chancen-ergreifung)]
 </div>
 
-diese Behauptung ist in [A2: Argument der Chancen-Ergreifung](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente) enthalten;
 :::
 ::: {.column width="2%"}
 :::
 ::: {.column width="49%"}
 <div style="text-align:center;">
-[Maximale Verluste aus der Durchführung Olympischer Spiele sind nicht fair tragbar]{.text-danger}
+[Maximale Verluste aus der Durchführung Olympischer Spiele sind nicht fair tragbar]{.text-danger}^[Prämisse 6 in [A6: Vermeidung unkalkulierbarer Risiken](./olympia-bewerbung-argumentrekos.qmd#a6:-das-vorsorgeprinzip)]
 </div>
 
-diese Behauptung ist in [A6: Vermeidung unkalkulierbarer Risiken](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) enthalten
 :::
 :::
 
@@ -462,7 +460,7 @@ Diese Kontroverse richtet sich auf die Frage, wie mögliche Nachteile aus der Au
 
 #### Kontroverse über Alternativen zu Olympischen Spielen
 
-Argumente der Befürworter\*innen der Olympischen Spiele, insbesondere das [A2: Argument der Chancenergreifung](), enthalten die Prämisse "Keine besseren Alternativen zu Olympia". Die Gegner\*innen behaupten hingegen im Argument [A5: Bessere Alternativen zu Olympia]() die Gegenthese.
+Argumente der Befürworter\*innen der Olympischen Spiele, insbesondere das [A2: Argument der Chancenergreifung](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente), enthalten die Prämisse "Keine besseren Alternativen zu Olympia". Die Gegner\*innen behaupten hingegen im Argument [A5: Bessere Alternativen zu Olympia](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) die Gegenthese.
 
 ::: {.column-margin}
 [Verfügbarkeit von Alternativen](./olympia-bewerbung-v4-interaktiv.qmd#2.-kontroverse:-alternativen){.btn .btn-outline-primary role="button"}
@@ -475,7 +473,7 @@ Argumente der Befürworter\*innen der Olympischen Spiele, insbesondere das [A2: 
 ::: {.text-success style="text-align:center;"}
 Keine Alternativen zu Olympia:
 
-Es gibt keine alternativen Wege, die Vorteile zu realisieren, die die Ausrichtung der Olympischen Spiele der Stadt München bringen würde. 
+Es gibt keine alternativen Wege, die Vorteile zu realisieren, die die Ausrichtung der Olympischen Spiele der Stadt München bringen würde.^[Prämisse 7 in [A2: Argument der Chancen-Ergreifung](./olympia-bewerbung-argumentrekos.qmd#a2:-argument-der-chancen-ergreifung)] 
 :::
 
 :::
@@ -486,7 +484,7 @@ Es gibt keine alternativen Wege, die Vorteile zu realisieren, die die Ausrichtun
 ::: {.text-danger style="text-align:center;"}
 Bessere Alternative:
 
-Wenn die Stadt München die Infrastrukturvorhaben, die sie im Zuge der Olympia-Ausrichtung realisieren will, vollständig selbst finanziert, hat sie insgesamt geringere Nachteile zu tragen als mittels Olympia-Ausrichtung.
+Wenn die Stadt München die Infrastrukturvorhaben, die sie im Zuge der Olympia-Ausrichtung realisieren will, vollständig selbst finanziert, hat sie insgesamt geringere Nachteile zu tragen als mittels Olympia-Ausrichtung.^[Prämisse 4 in [A5: Bessere Alternativen zu Olympia](./olympia-bewerbung-argumentrekos.qmd#a5:-bessere-alternative-zu-olympia)]
 :::
 :::
 :::

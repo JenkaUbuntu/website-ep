@@ -32,7 +32,11 @@ Veröffentlichungsdatum
 
 # Schritt 2.1: Rekonstruktion von Pro-Argumenten
 
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente)
+
 # Rekonstruktion von A1: Abwägung für die Ausrichtung
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente)
 
 ## Pro-Argument: argumentative Lücke
 
@@ -44,6 +48,8 @@ Veröffentlichungsdatum
 3.  `[Konklusion Pro-Olympia]:` München soll sich um die Ausrichtung bewerben.
 
 aus den beiden Prämissen folgt die Konklusion nicht
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente)
 
 ## A1 Pro-Abwägung: argumentative Lücke
 
@@ -58,6 +64,8 @@ aus den beiden Prämissen folgt die Konklusion nicht
 
 Welche Prämissen müssen ergänzt werden, damit die Pro-Konklusion folgt?
 
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente)
+
 ## A1 Pro-Abwägung: Prämissenergänzung
 
 1.  `[Pro-Gesichtspunkte]:` Die Ausrichtung der Olympischen Spiele in München würde folgende Vorteile bringen: \[…\]
@@ -67,6 +75,8 @@ Welche Prämissen müssen ergänzt werden, damit die Pro-Konklusion folgt?
 ------------------------------------------------------------------------
 
 4.  `[Konklusion Pro-Olympia]:` München soll sich um die Ausrichtung bewerben.
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente)
 
 ## A1 Pro-Abwägung: Abwägungsprinzip
 
@@ -82,6 +92,8 @@ Welche Prämissen müssen ergänzt werden, damit die Pro-Konklusion folgt?
 
 Nun müssen zwei weitere Prämissen ergänzt werden, die die beiden Bedingungen im Abwägungsprinzip spezifizieren.
 
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente)
+
 ## A1 Pro-Abwägung: ergänzte Prämissen
 
 1.  `[Pro-Gesichtspunkte]:` Die Ausrichtung der Olympischen Spiele in München würde folgende Vorteile bringen: \[…\]
@@ -93,6 +105,8 @@ Nun müssen zwei weitere Prämissen ergänzt werden, die die beiden Bedingungen 
 ------------------------------------------------------------------------
 
 6.  `[Konklusion Pro-Olympia]:` München soll sich um die Ausrichtung bewerben.
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente)
 
 ## A1 Pro-Abwägung: ergänzte Prämissen
 
@@ -107,6 +121,8 @@ Nun müssen zwei weitere Prämissen ergänzt werden, die die beiden Bedingungen 
 6.  `[Konklusion Pro-Olympia]:` München soll sich um die Ausrichtung bewerben.
 
 Wie können die beiden Prämissen \[Abwägung-1\] und \[Optimalität\] begründet werden?
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente)
 
 ## A1 Pro-Abwägung: Begründung ergänzter Prämissen
 
@@ -130,9 +146,13 @@ Wie können die beiden Prämissen \[Abwägung-1\] und \[Optimalität\] begründe
 
 6.  \[Konklusion Pro-Olympia\]
 
-## Dialektik als ArgDown-Graphik
+## Dialektik als Graphik
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente)
 
 # Rekonstruktion von A2: Argument der Chancen-Ergreifung
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente)
 
 ## A2: Pro-Argument unter Ungewissheit
 
@@ -147,6 +167,8 @@ Wie können die beiden Prämissen \[Abwägung-1\] und \[Optimalität\] begründe
 6.  `[Konklusion Pro-Olympia]:` München soll sich um die Ausrichtung bewerben.
 
 Wie kann die Konklusion begründet werden, wenn die Vorteile und Nachteile der Durchführung ungewiss sind?
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente)
 
 ## A2: Prinzip der Chancen-Ergreifung
 
@@ -169,6 +191,8 @@ Wie kann die Konklusion begründet werden, wenn die Vorteile und Nachteile der D
 4.  `[Konklusion Pro-Olympia]:` München soll sich um die Ausrichtung bewerben.
 
 Nun müssen vier weitere Prämissen ergänzt werden, die die Bedingungen im Entscheidungsprinzip spezifizieren.
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente)
 
 ## A2: Argument der Chancen-Ergreifung
 
@@ -214,7 +238,11 @@ Dieses Argument begründet die Kernthese (Pro-Olympia-Bewerbung) unter der Annah
 
 ## Erläuterungen
 
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente)
+
 # Rekonstruktion von A3: Zurückweisung der Nachteile
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente)
 
 ## A3: Nachteile-Zurückweisung
 
@@ -232,6 +260,8 @@ Diese Abwägungsbehaup-tung dürfte unkontrovers sein (im Gegensatz zu \[Abwägu
 
 - Diese Prämisse (2) widerspricht der Prämisse \[Kontra-Gesichtspunkte\].
 - Wie lässt sie sich begründen?
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente)
 
 ## A3: Nachteile-Zurückweisung
 
@@ -261,11 +291,19 @@ Befürworter\*innen dieser Behauptung müssen folgende Argumente vorbringen:
 
 ## Dialektik als Graphik
 
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente)
+
 ## Graphik der Dialektik der Pro-Argumente
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente)
 
 # Schritt 2.2: Rekonstruktion von Contra-Argumenten
 
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente)
+
 # A4 Abwägungsargument gegen die Ausrichtung der Olympischen Spiele
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente)
 
 ## A4 Contra-Abwägung: unkontroverse Prämissen
 
@@ -277,6 +315,8 @@ Befürworter\*innen dieser Behauptung müssen folgende Argumente vorbringen:
 3.  \[Konklusion Gegen-Olympia\]: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.
 
 aus den beiden Prämissen folgt die Konklusion nicht
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente)
 
 ## A4 Contra-Abwägung: Ergänzung eines Entscheidungsprinzips
 
@@ -292,6 +332,8 @@ aus den beiden Prämissen folgt die Konklusion nicht
 
 Damit die `[Konklusion Gegen-Olympia]` folgt, muss gelten, dass die Bedingung (i) oder die Bedingung (ii) nicht erfüllt ist.
 
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente)
+
 ## A4 Contra-Abwägung
 
 1.  \[Pro-Gesichtspunkte\]: Die Ausrichtung der Olympischen Spiele in München kann folgende Vorteile bringen: \[…\]
@@ -302,6 +344,8 @@ Damit die `[Konklusion Gegen-Olympia]` folgt, muss gelten, dass die Bedingung (i
 ------------------------------------------------------------------------
 
 5.  \[Konklusion Gegen-Olympia\]: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente)
 
 ## A4 Contra-Abwägung und Stützargument
 
@@ -323,7 +367,11 @@ Damit die `[Konklusion Gegen-Olympia]` folgt, muss gelten, dass die Bedingung (i
 
 ## Dialektik als Graphik
 
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente)
+
 # A5 Argument der besseren Alternativen
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente)
 
 ## A5: Bessere Alternative zu Olympia
 
@@ -340,6 +388,8 @@ Damit die `[Konklusion Gegen-Olympia]` folgt, muss gelten, dass die Bedingung (i
 ------------------------------------------------------------------------
 
 4.  \[Konklusion Gegen-Olympia\]: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente)
 
 ## A5: Bessere Alternative zu Olympia
 
@@ -358,6 +408,8 @@ Damit die `[Konklusion Gegen-Olympia]` folgt, muss gelten, dass die Bedingung (i
 ------------------------------------------------------------------------
 
 5.  \[Konklusion Gegen-Olympia\]: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente)
 
 ## A5: Bessere Alternative zu Olympia
 
@@ -383,7 +435,11 @@ Damit die `[Konklusion Gegen-Olympia]` folgt, muss gelten, dass die Bedingung (i
 
 ## Dialektik als Graphik
 
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente)
+
 # A6 Argument der Vermeidung unkalkulierbarer Risiken
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente)
 
 ## A6: Vermeidung unkalkulierbarer Risiken
 
@@ -400,6 +456,8 @@ Damit die `[Konklusion Gegen-Olympia]` folgt, muss gelten, dass die Bedingung (i
 6.  \[Konklusion Gegen-Olympia\]: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.
 
 Wie kann die Konklusion begründet werden, wenn die Vorteile und Nachteile der Durchführung ungewiss sind, und damit die Prämissen (4) und (5) nicht begründbar?
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente)
 
 ## A6: das Vorsorgeprinzip
 
@@ -419,6 +477,8 @@ Wie kann die Konklusion begründet werden, wenn die Vorteile und Nachteile der D
 4.  \[Konklusion Gegen-Olympia\]: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.
 
 Nun müssen drei weitere Prämissen ergänzt werden, die die Bedingungen im Vorsorgeprinzip spezifizieren.
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente)
 
 ## A6: das Vorsorgeprinzip
 
@@ -460,7 +520,11 @@ Dieses Argument begründet die Kernthese (Contra-Olympia-Bewerbung) unter der An
 
 ## Erläuterungen
 
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente)
+
 ## Graphik der Dialektik der Contra-Argumente
+
+ArgumentationsAgentur \| [zu **Gliederung**](#gliederung) \| [zum **Blogartikel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerb-blogbeitrag-v2.llms.md#gründe-für-eine-bewerbung-münchens) \| [zurück zu den Slides](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente)
 
 # Anhang: Rekonstruktionen von Stützargumenten
 
