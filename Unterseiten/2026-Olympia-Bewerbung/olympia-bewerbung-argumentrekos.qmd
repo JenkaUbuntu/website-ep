@@ -619,7 +619,7 @@ ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**]
 ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) 
 :::
 
-## A5: Bessere Alternative zu Olympia{#a5:-bessere-alternative-zu-olympia auto-animate="true" style="font-size: 0.8em;"}
+## A5 Bessere Alternative zu Olympia {auto-animate="true" style="font-size: 0.8em;"}
 
 ::: {.columns}
 ::: {.column width="85%" .nonincremental}
@@ -640,7 +640,7 @@ ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**]
 ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) 
 :::
 
-## A5: Bessere Alternative zu Olympia {auto-animate="true" visibility="uncounted" style="font-size: 0.8em;"}
+## A5 Bessere Alternative zu Olympia {auto-animate="true" visibility="uncounted" style="font-size: 0.8em;"}
 
 ::: {.columns}
 ::: {.column width="85%" .nonincremental}
@@ -662,7 +662,7 @@ ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**]
 ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](./olympia-bewerb-blogbeitrag-v2.qmd#gründe-für-eine-bewerbung-münchens) | [zurück zu den Slides](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente) 
 :::
 
-## A5: Bessere Alternative zu Olympia{#a5:-bessere-alternative-zu-olympia-1 auto-animate="true" style="font-size: 0.8em;" visibility="uncounted"}
+## A5: Bessere Alternative zu Olympia {#a5:-bessere-alternative-zu-olympia auto-animate="true" visibility="uncounted" style="font-size: 0.8em;"}
 
 ::: {.panel-tabset}
 ### Rekonstruktion

@@ -283,4 +283,4 @@ Back to top
 
 [^4]: Prämisse 7 in [A2: Argument der Chancen-Ergreifung](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a2:-argument-der-chancen-ergreifung)
 
-[^5]: Prämisse 4 in [A5: Bessere Alternativen zu Olympia](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a5:-bessere-alternative-zu-olympia-1)
+[^5]: Prämisse 4 in [A5: Bessere Alternativen zu Olympia](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a5:-bessere-alternative-zu-olympia)
