@@ -998,7 +998,7 @@ ArgumentationsAgentur | [zur Gliederung](#gliederung) | [zum Blog](https://argum
 ArgumentationsAgentur | [zur **Gliederung**](#gliederung) | [zum **Blogartikel**](https://argumentationsagentur.de/posts/olympia-bewerbung-mue/)  
 :::
 
-# [3.1: Unentscheidbare Argumente]{#3.1:-unentscheidbare-argumente style="color:#d95f0e"}
+# [3.1: Unentscheidbare Argumente]{#3.1:-unentscheidbare-argumente}
 
 ::: footer
 ArgumentationsAgentur | [zur **Gliederung**](#gliederung) | [zum **Blogartikel**](https://argumentationsagentur.de/posts/olympia-bewerbung-mue/#unentscheidbare-argumente)  
@@ -1189,7 +1189,7 @@ Das Argument erfordert Festlegungen auf Behauptungen, die nicht begründet werde
 ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](https://argumentationsagentur.de/posts/olympia-bewerbung-mue/)  
 :::
 
-# [Möglichkeit einer konstruktiven Fortführung der Kontroverse]{#möglichkeit-einer-konstruktiven-fortführung-der-kontroverse style="color:#d95f0e"}
+# [Möglichkeit einer konstruktiven Fortführung der Kontroverse]{#möglichkeit-einer-konstruktiven-fortführung-der-kontroverse}
 
 ::: footer
 ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](https://argumentationsagentur.de/posts/olympia-bewerbung-mue/)  
@@ -1736,5 +1736,3 @@ window.addEventListener("load", function () {
 ArgumentationsAgentur | [zu **Gliederung**](#gliederung) | [zum **Blogartikel**](https://argumentationsagentur.de/posts/olympia-bewerbung-mue/)  
 :::
 
-<!--
-## [Fazit]{#fazit}
