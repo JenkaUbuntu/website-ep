@@ -1,0 +1,152 @@
+---
+title: Argumentkarten zum Blogbeitrag Olympia-Bewerbung Münchens
+author: Eugen Pissarskoi
+date: 2025-12-20
+lang: de
+format: 
+    revealjs: 
+        css: styles.css
+        theme: default-aa
+        controls: true
+        incremental: true
+        scrollable: true
+        smaller: true
+        embed-resources: true
+        slide-number: c/t
+        footer: "ArgumentationsAgentur | <a href=\"#/gliederung\">zur <b> Gliederung</b></a> | <a href=\"https://argumentationsagentur.de/posts/olympia-bewerbung-mue/\">zum <b>Blogartikel</b></a>" 
+        logo: ./graphiken/logoAA.svg
+        reference-location: document
+---
+
+## Gliederung{#gliederung .smaller}
+
+::: {.nonincremental}
+
+::: {.callout-note icon="false"}
+### [Karte Schritt 1 Pro- und Kontra-Gründe](#karte-schritt-1-pro--und-kontra-gründe)
+
+:::
+
+::: {.callout-note icon="false"}
+### [Karten Schritt 2 Rekonstruktion von Argumenten](#karten-schritt-2-rekonstruktion-von-argumenten)
+
+* [2.1: Karten von Pro-Argumenten](#2.1:-karten-von-pro-argumenten)
+  
+* [2.2: Karten von Kontra-Argumenten](#2.2:-karten-von-kontra-argumenten)
+:::
+
+::: {.callout-note icon="false"}
+### [Karten Schritt 3 Diskussion der Argumente](#karten-schritt-3-diskussion-der-argumente)
+
+* [Karten Unentscheidbare Argumente](#karten-unentscheidbare-argumente)
+  
+* [Karten Konstruktives Weiterdiskutieren](#karten-konstruktives-weiterdiskutieren)
+:::
+
+:::
+
+# [Karte Schritt 1 Pro- und Kontra-Gründe]{#karte-schritt-1-pro--und-kontra-gründe}
+
+
+```{=html}
+<iframe class="r-stretch" src="./arg-rekos/dialektik-pro-con-gesichtspunkte-v2.html">
+</iframe>
+```
+
+<!--
+## Unstrittige Pro- und Kontra-Gründe
+
+```{=html}
+<iframe class="r-stretch" src="./arg-rekos/dialektik-unstrittig.html">
+</iframe>
+```
+-->
+
+# [Karten Schritt 2 Rekonstruktion von Argumenten]{#karten-schritt-2-rekonstruktion-von-argumenten}
+
+# [2.1: Karten von Pro-Argumenten]{#2.1:-karten-von-pro-argumenten}
+
+## A1 Pro-Abwägung
+
+```{=html}
+<iframe class="r-stretch" src="./arg-rekos/a1-pro-dialektik.html">
+</iframe>
+```
+
+## A2 Argument der Chancen-Ergreifung
+
+```{=html}
+<iframe class="r-stretch" src="./arg-rekos/a2-pro-dialektik.html">
+</iframe>
+```
+
+## A3 Zurückweisung der Nachteile
+
+```{=html}
+<iframe class="r-stretch" src="./arg-rekos/a3-pro-dialektik.html">
+</iframe>
+```
+
+# [2.2: Karten von Kontra-Argumenten]{#2.2:-karten-von-kontra-argumenten}
+
+## A4 Kontra-Abwägung
+
+```{=html}
+<iframe class="r-stretch" src="./arg-rekos/a4-contra-abwaegung.html">
+</iframe>
+```
+
+## A5 Bessere Alternativen zu Olympia
+
+```{=html}
+<iframe class="r-stretch" src="./arg-rekos/A5-contra-alternativen.html">
+</iframe>
+```
+
+## A6 Vermeidung unkalkulierbarer Risiken
+
+```{=html}
+<iframe class="r-stretch" src="./arg-rekos/a6-contra-ungewissheit.html">
+</iframe>
+```
+
+## Karte der Kontra-Argumente
+
+```{=html}
+<iframe class="r-stretch" src="./arg-rekos/dialektik-contra-argumentation.html">
+</iframe>
+```
+
+
+# [Karten Schritt 3 Diskussion der Argumente]{#karten-schritt-3-diskussion-der-argumente}
+
+# [Karten Unentscheidbare Argumente]{#karten-unentscheidbare-argumente}
+
+## [Abwägungsargumente A1 und A4]{#abwägungsargumente-a1-und-a4}
+
+```{=html}
+<iframe class="r-stretch" src="./arg-rekos/kontroverse-erwartungswert-a1-a4.html">
+</iframe>
+```
+
+## [Zurückweisung der Nachteile A3]{#zurückweisung-der-nachteile-a3}
+
+```{=html}
+<iframe class="r-stretch" src="./arg-rekos/bewertung-a3-debunking.html">
+</iframe>
+```
+# [Karten Konstruktives Weiterdiskutieren]{#karten-konstruktives-weiterdiskutieren}
+
+## Weiterdiskutieren über die Verteilung der Risiken{#weiterdiskutieren-über-die-verteilung-der-risiken}
+
+```{=html}
+<iframe class="r-stretch" src="./arg-rekos/kontroverse-unsicherheit-max-verluste.html">
+</iframe> 
+```
+
+## Weiterdiskutieren über Alternativen zu Olympia{#weiterdiskutieren-über-alternativen-zu-olympia}
+
+```{=html}
+<iframe class="r-stretch" src="./arg-rekos/kontroverse-unsicherheit-altern.html">
+</iframe>
+```

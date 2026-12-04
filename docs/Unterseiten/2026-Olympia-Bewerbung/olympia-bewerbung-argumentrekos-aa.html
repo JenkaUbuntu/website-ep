@@ -1,0 +1,1990 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="de" xml:lang="de"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.19">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+<meta name="author" content="Eugen Pissarskoi">
+
+<title>Schritt 2 – Argumentrekonstruktionen – Eugen Pissarskoi</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="../../site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="../../site_libs/quarto-nav/headroom.min.js"></script>
+<script src="../../site_libs/clipboard/clipboard.min.js"></script>
+<script src="../../site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="../../site_libs/quarto-search/fuse.min.js"></script>
+<script src="../../site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="../../">
+<link href="../.././graphics/EugenPissarskoi_kleiner_off.jpg" rel="icon" type="image/jpeg">
+<script src="../../site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="../../site_libs/quarto-html/popper.min.js"></script>
+<script src="../../site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="../../site_libs/quarto-html/anchor.min.js"></script>
+<link href="../../site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-dark-b626d73c4c936ccc3cb08be7d45d1df6.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="../../site_libs/quarto-html/quarto-syntax-highlighting-bf27225e3a48a9273f3daa8f8e829971.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="../../site_libs/bootstrap/bootstrap-2c00d416a78be142d653f553005b343b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-dark-2868686d8105511ac3c2c50305922e92.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../../site_libs/bootstrap/bootstrap-2c00d416a78be142d653f553005b343b.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "navbar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "end",
+  "type": "overlay",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "Keine Treffer",
+    "search-matching-documents-text": "Treffer",
+    "search-copy-link-title": "Link in die Suche kopieren",
+    "search-hide-matches-text": "Zusätzliche Treffer verbergen",
+    "search-more-match-text": "weitere Treffer in diesem Dokument",
+    "search-more-matches-text": "weitere Treffer in diesem Dokument",
+    "search-clear-button-title": "Zurücksetzen",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Abbrechen",
+    "search-submit-button-title": "Abschicken",
+    "search-label": "Suchen"
+  }
+}</script>
+<!-- Privacy-friendly analytics by Plausible -->
+<script async="" src="https://plausible.io/js/pa-eeXlSrPaF18up7ypA6mJ-.js"></script>
+<script>
+  window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+  plausible.init()
+</script>
+
+
+<link rel="stylesheet" href="../../styles.css">
+<meta property="og:title" content="Schritt 2 – Argumentrekonstruktionen – Eugen Pissarskoi">
+<meta property="og:site_name" content="Eugen Pissarskoi">
+<meta name="twitter:title" content="Schritt 2 – Argumentrekonstruktionen – Eugen Pissarskoi">
+<meta name="twitter:card" content="summary">
+</head>
+
+<body class="nav-fixed quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+    <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
+      <div class="navbar-container container-fluid">
+      <div class="navbar-brand-container mx-auto">
+    <a href="../../index.html" class="navbar-brand navbar-brand-logo">
+    <img src="../.././graphics/EugenPissarskoi_kleiner_off.jpg" alt="" class="navbar-logo light-content">
+    <img src="../.././graphics/EugenPissarskoi_kleiner_off.jpg" alt="" class="navbar-logo dark-content">
+    </a>
+  </div>
+            <div id="quarto-search" class="" title="Suchen"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Navigation umschalten" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+  <span class="navbar-toggler-icon"></span>
+</button>
+          <div class="collapse navbar-collapse" id="navbarCollapse">
+            <ul class="navbar-nav navbar-nav-scroll me-auto">
+  <li class="nav-item">
+    <a class="nav-link" href="../../forschung.html"> 
+<span class="menu-text">Inhalte</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../wiss-aktivit.html"> 
+<span class="menu-text">Geschäftigkeit</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../lebenslauf.html"> 
+<span class="menu-text">Lebenslauf</span></a>
+  </li>  
+</ul>
+          </div> <!-- /navcollapse -->
+            <div class="quarto-navbar-tools">
+    <a href="mailto:mail@eugenpissarskoi.de" title="" class="quarto-navigation-tool px-1" aria-label=""><i class="bi bi-envelope-at-fill"></i></a>
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Dunkelmodus umschalten"><i class="bi"></i></a>
+</div>
+      </div> <!-- /container-fluid -->
+    </nav>
+  <div id="quarto-announcement" data-announcement-id="c0b831fa7ce0d26b380b5a2f5114401d" class="alert alert-primary hidden"><i class="bi bi-broadcast-pin quarto-announcement-icon"></i><div class="quarto-announcement-content">
+<p>aktuell – <a href="https://eugenpissarskoi.de/Unterseiten/2026-Klimavorreiter/vorreiter-kontroverse.html">Vorreiter-Rolle in der Klimapolitik</a></p>
+</div><i class="bi bi-x-lg quarto-announcement-action"></i></div>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article page-navbar">
+<!-- sidebar -->
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">Auf dieser Seite</h2>
+   
+  <ul>
+  <li><a href="#gliederung" id="toc-gliederung" class="nav-link active" data-scroll-target="#gliederung">Gliederung</a></li>
+  <li><a href="#schritt-2.1-rekonstruktion-von-pro-argumenten-1" id="toc-schritt-2.1-rekonstruktion-von-pro-argumenten-1" class="nav-link" data-scroll-target="#schritt-2.1-rekonstruktion-von-pro-argumenten-1"><span id="schritt-2.1:-rekonstruktion-von-pro-argumenten">Schritt 2.1: Rekonstruktion von Pro-Argumenten</span></a></li>
+  <li><a href="#rekonstruktion-von-a1-abwägung-für-die-ausrichtung" id="toc-rekonstruktion-von-a1-abwägung-für-die-ausrichtung" class="nav-link" data-scroll-target="#rekonstruktion-von-a1-abwägung-für-die-ausrichtung"><span id="rekonstruktion-von-a1:-abwägung-für-die-ausrichtung">Rekonstruktion von A1: Abwägung für die Ausrichtung</span></a>
+  <ul class="collapse">
+  <li><a href="#pro-argument-argumentative-lücke" id="toc-pro-argument-argumentative-lücke" class="nav-link" data-scroll-target="#pro-argument-argumentative-lücke">Pro-Argument: argumentative Lücke</a></li>
+  <li><a href="#a1-pro-abwägung-argumentative-lücke" id="toc-a1-pro-abwägung-argumentative-lücke" class="nav-link" data-scroll-target="#a1-pro-abwägung-argumentative-lücke">A1 Pro-Abwägung: argumentative Lücke</a></li>
+  <li><a href="#a1-pro-abwägung-prämissenergänzung" id="toc-a1-pro-abwägung-prämissenergänzung" class="nav-link" data-scroll-target="#a1-pro-abwägung-prämissenergänzung">A1 Pro-Abwägung: Prämissenergänzung</a></li>
+  <li><a href="#a1-pro-abwägung-abwägungsprinzip" id="toc-a1-pro-abwägung-abwägungsprinzip" class="nav-link" data-scroll-target="#a1-pro-abwägung-abwägungsprinzip">A1 Pro-Abwägung: Abwägungsprinzip</a></li>
+  <li><a href="#a1-pro-abwägung-ergänzte-prämissen" id="toc-a1-pro-abwägung-ergänzte-prämissen" class="nav-link" data-scroll-target="#a1-pro-abwägung-ergänzte-prämissen">A1 Pro-Abwägung: ergänzte Prämissen</a></li>
+  <li><a href="#a1-pro-abwägung-ergänzte-prämissen-1" id="toc-a1-pro-abwägung-ergänzte-prämissen-1" class="nav-link" data-scroll-target="#a1-pro-abwägung-ergänzte-prämissen-1">A1 Pro-Abwägung: ergänzte Prämissen</a></li>
+  <li><a href="#a1-pro-abwägung:-begründung-ergänzter-prämissen" id="toc-a1-pro-abwägung:-begründung-ergänzter-prämissen" class="nav-link" data-scroll-target="#a1-pro-abwägung\:-begründung-ergänzter-prämissen">A1 Pro-Abwägung: Begründung ergänzter Prämissen</a></li>
+  </ul></li>
+  <li><a href="#rekonstruktion-von-a2-argument-der-chancen-ergreifung" id="toc-rekonstruktion-von-a2-argument-der-chancen-ergreifung" class="nav-link" data-scroll-target="#rekonstruktion-von-a2-argument-der-chancen-ergreifung"><span id="rekonstruktion-von-a2:-argument-der-chancen-ergreifung">Rekonstruktion von A2: Argument der Chancen-Ergreifung</span></a>
+  <ul class="collapse">
+  <li><a href="#a2-pro-argument-unter-ungewissheit" id="toc-a2-pro-argument-unter-ungewissheit" class="nav-link" data-scroll-target="#a2-pro-argument-unter-ungewissheit">A2: Pro-Argument unter Ungewissheit</a></li>
+  <li><a href="#a2-prinzip-der-chancen-ergreifung" id="toc-a2-prinzip-der-chancen-ergreifung" class="nav-link" data-scroll-target="#a2-prinzip-der-chancen-ergreifung">A2: Prinzip der Chancen-Ergreifung</a></li>
+  <li><a href="#a2:-argument-der-chancen-ergreifung" id="toc-a2:-argument-der-chancen-ergreifung" class="nav-link" data-scroll-target="#a2\:-argument-der-chancen-ergreifung">A2: Argument der Chancen-Ergreifung</a></li>
+  </ul></li>
+  <li><a href="#rekonstruktion-von-a3-zurückweisung-der-nachteile" id="toc-rekonstruktion-von-a3-zurückweisung-der-nachteile" class="nav-link" data-scroll-target="#rekonstruktion-von-a3-zurückweisung-der-nachteile"><span id="rekonstruktion-von-a3:-zurückweisung-der-nachteile">Rekonstruktion von A3: Zurückweisung der Nachteile</span></a>
+  <ul class="collapse">
+  <li><a href="#a3-nachteile-zurückweisung" id="toc-a3-nachteile-zurückweisung" class="nav-link" data-scroll-target="#a3-nachteile-zurückweisung">A3: Nachteile-Zurückweisung</a></li>
+  <li><a href="#a3-nachteile-zurückweisung-1" id="toc-a3-nachteile-zurückweisung-1" class="nav-link" data-scroll-target="#a3-nachteile-zurückweisung-1">A3: Nachteile-Zurückweisung</a></li>
+  <li><a href="#graphik-der-dialektik-der-pro-argumente" id="toc-graphik-der-dialektik-der-pro-argumente" class="nav-link" data-scroll-target="#graphik-der-dialektik-der-pro-argumente">Graphik der Dialektik der Pro-Argumente</a></li>
+  </ul></li>
+  <li><a href="#schritt-2.2-rekonstruktion-von-contra-argumenten-1" id="toc-schritt-2.2-rekonstruktion-von-contra-argumenten-1" class="nav-link" data-scroll-target="#schritt-2.2-rekonstruktion-von-contra-argumenten-1"><span id="schritt-2.2:-rekonstruktion-von-contra-argumenten">Schritt 2.2: Rekonstruktion von Contra-Argumenten</span></a></li>
+  <li><a href="#a4-abwägungsargument-gegen-die-ausrichtung-der-olympischen-spiele" id="toc-a4-abwägungsargument-gegen-die-ausrichtung-der-olympischen-spiele" class="nav-link" data-scroll-target="#a4-abwägungsargument-gegen-die-ausrichtung-der-olympischen-spiele"><span id="a4-abwägungsargument-gegen-die-ausrichtung-der-olympischen-spiele">A4 Abwägungsargument gegen die Ausrichtung der Olympischen Spiele</span></a>
+  <ul class="collapse">
+  <li><a href="#a4:-contra-abwägung:-unkontroverse-prämissen" id="toc-a4:-contra-abwägung:-unkontroverse-prämissen" class="nav-link" data-scroll-target="#a4\:-contra-abwägung\:-unkontroverse-prämissen">A4 Contra-Abwägung: unkontroverse Prämissen</a></li>
+  <li><a href="#a4-contra-abwägung-ergänzung-eines-entscheidungsprinzips" id="toc-a4-contra-abwägung-ergänzung-eines-entscheidungsprinzips" class="nav-link" data-scroll-target="#a4-contra-abwägung-ergänzung-eines-entscheidungsprinzips">A4 Contra-Abwägung: Ergänzung eines Entscheidungsprinzips</a></li>
+  <li><a href="#a4-contra-abwägung" id="toc-a4-contra-abwägung" class="nav-link" data-scroll-target="#a4-contra-abwägung">A4 Contra-Abwägung</a></li>
+  <li><a href="#a4-contra-abwägung-und-stützargument" id="toc-a4-contra-abwägung-und-stützargument" class="nav-link" data-scroll-target="#a4-contra-abwägung-und-stützargument">A4 Contra-Abwägung und Stützargument</a></li>
+  </ul></li>
+  <li><a href="#a5-argument-der-besseren-alternativen" id="toc-a5-argument-der-besseren-alternativen" class="nav-link" data-scroll-target="#a5-argument-der-besseren-alternativen"><span id="a5-argument-der-besseren-alternativen">A5 Argument der besseren Alternativen</span></a>
+  <ul class="collapse">
+  <li><a href="#a5-bessere-alternative-zu-olympia" id="toc-a5-bessere-alternative-zu-olympia" class="nav-link" data-scroll-target="#a5-bessere-alternative-zu-olympia">A5 Bessere Alternative zu Olympia</a></li>
+  <li><a href="#a5-bessere-alternative-zu-olympia-1" id="toc-a5-bessere-alternative-zu-olympia-1" class="nav-link" data-scroll-target="#a5-bessere-alternative-zu-olympia-1">A5 Bessere Alternative zu Olympia</a></li>
+  <li><a href="#a5:-bessere-alternative-zu-olympia" id="toc-a5:-bessere-alternative-zu-olympia" class="nav-link" data-scroll-target="#a5\:-bessere-alternative-zu-olympia">A5: Bessere Alternative zu Olympia</a></li>
+  </ul></li>
+  <li><a href="#a6-argument-der-vermeidung-unkalkulierbarer-risiken" id="toc-a6-argument-der-vermeidung-unkalkulierbarer-risiken" class="nav-link" data-scroll-target="#a6-argument-der-vermeidung-unkalkulierbarer-risiken"><span id="a5-argument-der-vermeidung-unkalkulierbarer-risiken">A6 Argument der Vermeidung unkalkulierbarer Risiken</span></a>
+  <ul class="collapse">
+  <li><a href="#a6:-vermeidung-unkalkulierbarer-risiken" id="toc-a6:-vermeidung-unkalkulierbarer-risiken" class="nav-link" data-scroll-target="#a6\:-vermeidung-unkalkulierbarer-risiken">A6: Vermeidung unkalkulierbarer Risiken</a></li>
+  <li><a href="#a6-das-vorsorgeprinzip" id="toc-a6-das-vorsorgeprinzip" class="nav-link" data-scroll-target="#a6-das-vorsorgeprinzip">A6: das Vorsorgeprinzip</a></li>
+  <li><a href="#a6:-das-vorsorgeprinzip" id="toc-a6:-das-vorsorgeprinzip" class="nav-link" data-scroll-target="#a6\:-das-vorsorgeprinzip">A6: das Vorsorgeprinzip</a></li>
+  <li><a href="#graphik-der-dialektik-der-contra-argumente" id="toc-graphik-der-dialektik-der-contra-argumente" class="nav-link" data-scroll-target="#graphik-der-dialektik-der-contra-argumente">Graphik der Dialektik der Contra-Argumente</a></li>
+  </ul></li>
+  <li><a href="#anhang-rekonstruktionen-von-stützargumenten-1" id="toc-anhang-rekonstruktionen-von-stützargumenten-1" class="nav-link" data-scroll-target="#anhang-rekonstruktionen-von-stützargumenten-1">Anhang: Rekonstruktionen von Stützargumenten</a></li>
+  <li><a href="#argumentrekonstruktionen" id="toc-argumentrekonstruktionen" class="nav-link" data-scroll-target="#argumentrekonstruktionen">Argumentrekonstruktionen</a>
+  <ul class="collapse">
+  <li><a href="#a1.1-erwartungswert-argument" id="toc-a1.1-erwartungswert-argument" class="nav-link" data-scroll-target="#a1.1-erwartungswert-argument">A1.1: Erwartungswert-Argument</a></li>
+  <li><a href="#a1.2-finanzielle-zuschüsse" id="toc-a1.2-finanzielle-zuschüsse" class="nav-link" data-scroll-target="#a1.2-finanzielle-zuschüsse">A1.2: Finanzielle Zuschüsse</a></li>
+  <li><a href="#a3.1-3.3-nachteile-debunking-argumente" id="toc-a3.1-3.3-nachteile-debunking-argumente" class="nav-link" data-scroll-target="#a3.1-3.3-nachteile-debunking-argumente">A3.1-3.3: Nachteile-Debunking-Argumente</a></li>
+  <li><a href="#a4.1-erwartungswert-argument-gegen-olympia" id="toc-a4.1-erwartungswert-argument-gegen-olympia" class="nav-link" data-scroll-target="#a4.1-erwartungswert-argument-gegen-olympia">A4.1: Erwartungswert-Argument gegen Olympia</a></li>
+  <li><a href="#a5.1-infrastrukturausbau-unabhängig-von-olympia" id="toc-a5.1-infrastrukturausbau-unabhängig-von-olympia" class="nav-link" data-scroll-target="#a5.1-infrastrukturausbau-unabhängig-von-olympia">A5.1: Infrastrukturausbau unabhängig von Olympia</a></li>
+  <li><a href="#a5.1.1.-ohne-olympia-ausrichtung-keine-zuschüsse" id="toc-a5.1.1.-ohne-olympia-ausrichtung-keine-zuschüsse" class="nav-link" data-scroll-target="#a5.1.1.-ohne-olympia-ausrichtung-keine-zuschüsse">A5.1.1. Ohne Olympia-Ausrichtung keine Zuschüsse</a></li>
+  <li><a href="#a6.1.-risiken-aus-einer-kooperation-mit-dem-ioc" id="toc-a6.1.-risiken-aus-einer-kooperation-mit-dem-ioc" class="nav-link" data-scroll-target="#a6.1.-risiken-aus-einer-kooperation-mit-dem-ioc">A6.1. Risiken aus einer Kooperation mit dem IOC</a></li>
+  <li><a href="#a6.1.1-das-ioc-ist-ein-unfairer-kooperationspartner" id="toc-a6.1.1-das-ioc-ist-ein-unfairer-kooperationspartner" class="nav-link" data-scroll-target="#a6.1.1-das-ioc-ist-ein-unfairer-kooperationspartner">A6.1.1 Das IOC ist ein unfairer Kooperationspartner</a></li>
+  </ul></li>
+  </ul>
+<div class="quarto-alternate-formats"><h2>Andere Formate</h2><ul><li><a href="olympia-bewerbung-argumentrekos-aa.html"><i class="bi bi-file-slides"></i>RevealJS</a></li></ul></div></nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">Schritt 2 – Argumentrekonstruktionen</h1>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    <div>
+    <div class="quarto-title-meta-heading">Autor:in</div>
+    <div class="quarto-title-meta-contents">
+             <p>Eugen Pissarskoi </p>
+          </div>
+  </div>
+    
+    <div>
+    <div class="quarto-title-meta-heading">Veröffentlichungsdatum</div>
+    <div class="quarto-title-meta-contents">
+      <p class="date">20. Dezember 2025</p>
+    </div>
+  </div>
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="gliederung" class="level2 smaller">
+<h2 class="smaller anchored" data-anchor-id="gliederung">Gliederung</h2>
+<div class="nonincremental">
+<div class="columns">
+<div class="column" style="width:49%;">
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Hinweis</span><a href="#schritt-2.1:-rekonstruktion-von-pro-argumenten">Schritt 2.1: Rekonstruktion von Pro-Argumenten</a>
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><a href="#rekonstruktion-von-a1-abwägung-für-die-ausrichtung">A1: Abwägung für die Ausrichtung</a>
+<ul>
+<li><a href="">Ergebnis: das rekonstruierte A1</a></li>
+</ul></li>
+<li><a href="#rekonstruktion-von-a2-argument-der-chancen-ergreifung">A2: Argument der Chancen-Ergreifung</a>
+<ul>
+<li><a href="">Ergebnis: das rekonstruierte A2</a></li>
+</ul></li>
+<li><a href="#rekonstruktion-von-a3-zurückweisung-der-nachteile">A3: Zurückweisung der Nachteile</a>
+<ul>
+<li><a href="">Ergebnis: das rekonstruierte A3</a></li>
+</ul></li>
+</ul>
+</div>
+</div>
+</div><div class="column" style="width:2%;">
+
+</div><div class="column" style="width:49%;">
+<div class="callout callout-style-default callout-note no-icon callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Hinweis</span><a href="#schritt-2.2:-rekonstruktion-von-contra-argumenten">Schritt 2.2: Rekonstruktion von Contra-Argumenten</a>
+</div>
+</div>
+<div class="callout-body-container callout-body">
+<ul>
+<li><a href="#a4-abwägungsargument-gegen-die-ausrichtung-der-olympischen-spiele">A4: Abwägung gegen die Ausrichtung</a>
+<ul>
+<li><a href="">Ergebnis: das rekonstruierte A4</a></li>
+</ul></li>
+<li><a href="#a5-argument-der-besseren-alternativen">A5: Argument der besseren Alternativen</a>
+<ul>
+<li><a href="">Ergebnis: das rekonstruierte A5</a></li>
+</ul></li>
+<li><a href="#a6-argument-der-vermeidung-unkalkulierbarer-risiken">A6: Argument der Vermeidung unkalkulierbarer Risiken</a>
+<ul>
+<li><a href="">Ergebnis: das rekonstruierte A6</a></li>
+</ul></li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="callout callout-style-default callout-note no-icon callout-empty-content callout-titled">
+<div class="callout-header d-flex align-content-center">
+<div class="callout-icon-container">
+<i class="callout-icon no-icon"></i>
+</div>
+<div class="callout-title-container flex-fill">
+<span class="screen-reader-only">Hinweis</span>Anhang: Rekonstruktionen von Stützargumenten
+</div>
+</div>
+<div class="callout-body-container callout-body">
+
+</div>
+</div>
+</div>
+</section>
+<section id="schritt-2.1-rekonstruktion-von-pro-argumenten-1" class="level1">
+<h1><span id="schritt-2.1:-rekonstruktion-von-pro-argumenten">Schritt 2.1: Rekonstruktion von Pro-Argumenten</span></h1>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href=".https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#pro-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="rekonstruktion-von-a1-abwägung-für-die-ausrichtung" class="level1">
+<h1><span id="rekonstruktion-von-a1:-abwägung-für-die-ausrichtung">Rekonstruktion von A1: Abwägung für die Ausrichtung</span></h1>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#pro-argumente">zurück zu den Slides</a></p>
+</div>
+<section id="pro-argument-argumentative-lücke" class="level2" data-auto-animate="true">
+<h2 data-auto-animate="true" class="anchored" data-anchor-id="pro-argument-argumentative-lücke">Pro-Argument: argumentative Lücke</h2>
+<div class="columns">
+<div class="column nonincremental" style="width:85%;">
+<ol type="1">
+<li><code>[Pro-Gesichtspunkte]:</code> Die Ausrichtung der Olympischen Spiele in München würde der Stadt und ihren Bewohner*innen folgende Vorteile bringen: Einzigartige Erlebnisse; Realisierung wichtiger Stadtentwicklungsprojekte; Ausbau der Barrierefreiheit; Mehreinnahmen bei der lokalen Wirtschaft.</li>
+<li><code>[Kontra-Gesichtspunkte]:</code> Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: Kooperation mit dem IOC,einem unfairen Partner; Zusätzliche Belastungen des Stadthaushalts und Kostenrisiko.</li>
+</ol>
+<hr>
+<ol start="3" type="1">
+<li><code>[Konklusion Pro-Olympia]:</code> München soll sich um die Ausrichtung bewerben.</li>
+</ol>
+</div><div class="column" style="width:15%;">
+<div style="position: absolute; bottom: 18%; text-align: center;">
+<div class="fragment" style="font-size: 0.8em; color: red;">
+<p>aus den beiden Prämissen folgt die Konklusion nicht</p>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#pro-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="a1-pro-abwägung-argumentative-lücke" class="level2" data-auto-animate="true" data-visibility="uncounted">
+<h2 data-auto-animate="true" data-visibility="uncounted" class="anchored" data-anchor-id="a1-pro-abwägung-argumentative-lücke">A1 Pro-Abwägung: argumentative Lücke</h2>
+<div class="columns">
+<div class="column nonincremental" style="width:85%;">
+<ol type="1">
+<li><code>[Pro-Gesichtspunkte]:</code> Die Ausrichtung der Olympischen Spiele in München würde der Stadt und ihren Bewohner*innen folgende Vorteile bringen: Einzigartige Erlebnisse; Realisierung wichtiger Stadtentwicklungsprojekte; Ausbau der Barrierefreiheit; Mehreinnahmen bei der lokalen Wirtschaft.</li>
+<li><code>[Kontra-Gesichtspunkte]:</code> Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: Kooperation mit dem IOC,einem unfairen Partner; Zusätzliche Belastungen des Stadthaushalts und Kostenrisiko.</li>
+</ol>
+<p><span style="color: red;">3. ???</span></p>
+<hr>
+<ol start="4" type="1">
+<li><code>[Konklusion Pro-Olympia]:</code> München soll sich um die Ausrichtung bewerben.</li>
+</ol>
+</div><div class="column" style="width:15%;">
+<div style="position: absolute; bottom: 14%; text-align: center;">
+<div style="font-size: 0.8em; color: red;">
+<p>Welche Prämissen müssen ergänzt werden, damit die Pro-Konklusion folgt?</p>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#pro-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="a1-pro-abwägung-prämissenergänzung" class="level2" data-auto-animate="true">
+<h2 data-auto-animate="true" class="anchored" data-anchor-id="a1-pro-abwägung-prämissenergänzung">A1 Pro-Abwägung: Prämissenergänzung</h2>
+<div class="columns">
+<div class="column nonincremental" style="width:85%;">
+<ol type="1">
+<li><code>[Pro-Gesichtspunkte]:</code> <span style="font-size: 0.8em;">Die Ausrichtung der Olympischen Spiele in München würde folgende Vorteile bringen: […]</span></li>
+<li><code>[Kontra-Gesichtspunkte]:</code> <span style="font-size: 0.8em;">Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: […]</span></li>
+<li><code>[Entscheidungsprinzip: Abwägung]</code></li>
+</ol>
+<hr>
+<ol start="4" type="1">
+<li><code>[Konklusion Pro-Olympia]:</code> München soll sich um die Ausrichtung bewerben.</li>
+</ol>
+</div><div class="column" style="width:15%;">
+
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#pro-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="a1-pro-abwägung-abwägungsprinzip" class="level2" data-auto-animate="true" data-visibility="uncounted" style="font-size: 0.8em;">
+<h2 data-auto-animate="true" data-visibility="uncounted" style="font-size: 0.8em;" class="anchored" data-anchor-id="a1-pro-abwägung-abwägungsprinzip">A1 Pro-Abwägung: Abwägungsprinzip</h2>
+<div class="columns">
+<div class="column nonincremental" style="width:85%;">
+<ol type="1">
+<li><code>[Pro-Gesichtspunkte]:</code> <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München würde folgende Vorteile bringen: […]</span></li>
+<li><code>[Kontra-Gesichtspunkte]:</code> <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: […]</span></li>
+<li><code>[Abwägungsprinzip]:</code>Wenn von einer Maßnahme M zu erwarten ist, dass sie sowohl erstrebenswerten Konsequenzen EK als auch zu Nachteilen N führen wird, soll die Maßnahme M genau dann durchgeführt werden, wenn gilt:
+<ol type="i">
+<li>das Herbeiführen der erwünschten Konsequenzen EK ist insgesamt besser als das Vermeiden der erwarteten Nachteile N und</li>
+<li>es gibt keinen anderen Weg als M, die Vorteile EK mit geringeren Nachteilen als N zu realisieren.</li>
+</ol></li>
+</ol>
+<hr>
+<ol start="4" type="1">
+<li><code>[Konklusion Pro-Olympia]:</code> München soll sich um die Ausrichtung bewerben.</li>
+</ol>
+</div><div class="column" style="width:15%;">
+<div style="position: absolute; bottom: 33%; text-align: center;">
+<div class="fragment" style="font-size: 0.8em; color: red;">
+<p>Nun müssen zwei weitere Prämissen ergänzt werden, die die beiden Bedingungen im Abwägungsprinzip spezifizieren.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#pro-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="a1-pro-abwägung-ergänzte-prämissen" class="level2" data-auto-animate="true" data-visibility="uncounted" style="font-size: 0.8em;">
+<h2 data-auto-animate="true" data-visibility="uncounted" style="font-size: 0.8em;" class="anchored" data-anchor-id="a1-pro-abwägung-ergänzte-prämissen">A1 Pro-Abwägung: ergänzte Prämissen</h2>
+<div class="columns">
+<div class="column nonincremental" style="width:85%;">
+<ol type="1">
+<li><code>[Pro-Gesichtspunkte]:</code> <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München würde folgende Vorteile bringen: […]</span></li>
+<li><code>[Kontra-Gesichtspunkte]:</code> <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: […]</span></li>
+<li><code>[Abwägungsprinzip]:</code><span style="color: #969696;">[…]</span></li>
+<li><code>[Abwägung Pro-Olympia]</code></li>
+<li><code>[Optimalität der Olympia-Bewerbung]</code></li>
+</ol>
+<hr>
+<ol start="6" type="1">
+<li><code>[Konklusion Pro-Olympia]:</code> München soll sich um die Ausrichtung bewerben.</li>
+</ol>
+</div><div class="column">
+
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#pro-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="a1-pro-abwägung-ergänzte-prämissen-1" class="level2" data-auto-animate="true" data-visibility="uncounted" style="font-size: 0.8em;">
+<h2 data-auto-animate="true" data-visibility="uncounted" style="font-size: 0.8em;" class="anchored" data-anchor-id="a1-pro-abwägung-ergänzte-prämissen-1">A1 Pro-Abwägung: ergänzte Prämissen</h2>
+<div class="columns">
+<div class="column nonincremental" style="width:85%;">
+<ol type="1">
+<li><code>[Pro-Gesichtspunkte]:</code> <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München würde folgende Vorteile bringen: […]</span></li>
+<li><code>[Kontra-Gesichtspunkte]:</code> <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: […]</span></li>
+<li><code>[Abwägungsprinzip]:</code><span style="color: #969696;">[…]</span></li>
+<li><code>[Abwägung-1 Pro-Olympia]</code>: Trotz der benötigten Investitionen für die Ausrichtung der Olympischen Spiele, der damit verbundenen Finanzrisiken und der Risiken der Einflussnahme durch das IOC ist es insgesamt besser, die einzigartigen Erlebnisse, die mittel- bis langfristigen Vorteile aus dem Ausbau der städtischen Infrastruktur einschließlich der Barrierefreiheit sowie die zusätzlichen Gewinne für die lokale Wirtschaft zu realisieren.</li>
+<li><code>[Optimalität der Olympia-Bewerbung]</code>: Es gibt keinen anderen Weg, mit geringeren Nachteilen als denen, die durch eine erfolgreiche Olympia-Bewerbung entstehen können, die positiven Konsequenzen für die Stadt zu realisieren, die von der Ausrichtung der Olympischen Spiele zu erwarten sind.</li>
+</ol>
+<hr>
+<ol start="6" type="1">
+<li><code>[Konklusion Pro-Olympia]:</code> München soll sich um die Ausrichtung bewerben.</li>
+</ol>
+</div><div class="column" style="width:15%;">
+<div style="position: absolute; bottom: 20%; text-align: center;">
+<div class="fragment" style="color: red;">
+<p>Wie können die beiden Prämissen [Abwägung-1] und [Optimalität] begründet werden?</p>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#pro-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="a1-pro-abwägung:-begründung-ergänzter-prämissen" class="level2" data-auto-animate="true" style="font-size: 0.8em;">
+<h2 data-auto-animate="true" style="font-size: 0.8em;" class="anchored" data-anchor-id="a1-pro-abwägung:-begründung-ergänzter-prämissen">A1 Pro-Abwägung: Begründung ergänzter Prämissen</h2>
+<div class="nonincremental">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-1-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-1" role="tab" aria-controls="tabset-1-1" aria-selected="true" href="">Stützargumente für [Abwägung] und [Optimalität]</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-1-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-1-2" role="tab" aria-controls="tabset-1-2" aria-selected="false" href="">Dialektik als Graphik</a></li></ul>
+<div class="tab-content">
+<div id="tabset-1-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-1-1-tab">
+<ol type="1">
+<li><p><span class="text-primary-emphasis">[Pro-Gesichtspunkte]</span>: <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München würde folgende Vorteile bringen: […]</span></p></li>
+<li><p><span class="text-primary-emphasis">[Kontra-Gesichtspunkte]</span>: <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: […]</span></p></li>
+<li><p><span class="text-primary-emphasis">[Abwägungsprinzip]</span>: <span style="color: #969696;">[…]</span></p></li>
+<li><p><span class="text-primary-emphasis">[Abwägung-1 Pro-Olympia]</span>: Trotz der benötigten Investitionen für die Ausrichtung der Olympischen Spiele, der damit verbundenen Finanzrisiken und der Risiken der Einflussnahme durch das IOC ist es insgesamt besser, die einzigartigen Erlebnisse, die mittel- bis langfristigen Vorteile aus dem Ausbau der städtischen Infrastruktur einschließlich der Barrierefreiheit sowie die zusätzlichen Gewinne für die lokale Wirtschaft zu realisieren. <!--    
+ [<+]{style="color: green;"} [`<Nachteile-Debunking-Argument>`: Nachteile aus der Ausrichtung Olympischer Spiele sind vernachlässigbar](#nachteile-debunking-argument)--></p>
+<p><span style="color: green;">&lt;+</span> <a href="#a1.1-erwartungswert-argument">&lt;A1.1: Erwartungswert-Argument&gt;</a></p></li>
+<li><p><span class="text-primary-emphasis">[Optimalität der Olympia-Bewerbung]</span>: Es gibt keinen anderen Weg, mit geringeren Nachteilen als denen, die durch eine erfolgreiche Olympia-Bewerbung entstehen können, die positiven Konsequenzen für die Stadt zu realisieren, die von der Ausrichtung der Olympischen Spiele zu erwarten sind.</p>
+<p><span style="color: green;">&lt;+</span> <a href="#a1.2-finanzielle-zuschüsse">&lt;A1.2: Finanzielle Zuschüsse&gt;</a></p></li>
+</ol>
+<hr>
+<ol start="6" type="1">
+<li><span class="text-primary-emphasis">[Konklusion Pro-Olympia]</span></li>
+</ol>
+</div>
+<div id="tabset-1-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-1-2-tab">
+<iframe src="./arg-rekos/a1-pro-dialektik.html" width="100%" height="550px">
+</iframe>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#pro-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+</section>
+<section id="rekonstruktion-von-a2-argument-der-chancen-ergreifung" class="level1">
+<h1><span id="rekonstruktion-von-a2:-argument-der-chancen-ergreifung">Rekonstruktion von A2: Argument der Chancen-Ergreifung</span></h1>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#pro-argumente">zurück zu den Slides</a></p>
+</div>
+<section id="a2-pro-argument-unter-ungewissheit" class="level2" data-auto-animate="true" style="font-size: 0.8em;">
+<h2 data-auto-animate="true" style="font-size: 0.8em;" class="anchored" data-anchor-id="a2-pro-argument-unter-ungewissheit">A2: Pro-Argument unter Ungewissheit</h2>
+<div class="columns">
+<div class="column nonincremental" style="width:85%;">
+<ol type="1">
+<li><code>[Pro-Gesichtspunkte]:</code> <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München würde folgende Vorteile bringen: […]</span></li>
+<li><code>[Kontra-Gesichtspunkte]:</code> <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: […]</span></li>
+<li><code>[Abwägungsprinzip]:</code><span style="color: #969696;">[…]</span></li>
+<li><span style="color: red;"><code>[Abwägung-1 Pro-Olympia]</code>: Trotz der benötigten Investitionen für die Ausrichtung der Olympischen Spiele, der damit verbundenen Finanzrisiken und der Risiken der Einflussnahme durch das IOC ist es insgesamt besser, die einzigartigen Erlebnisse, die mittel- bis langfristigen Vorteile aus dem Ausbau der städtischen Infrastruktur einschließlich der Barrierefreiheit sowie die zusätzlichen Gewinne für die lokale Wirtschaft zu realisieren.</span></li>
+<li><code>[Optimalität der Olympia-Bewerbung]</code>: Es gibt keinen anderen Weg, mit geringeren Nachteilen als denen, die durch eine erfolgreiche Olympia-Bewerbung entstehen können, die positiven Konsequenzen für die Stadt zu realisieren, die von der Ausrichtung der Olympischen Spiele zu erwarten sind.</li>
+</ol>
+<hr>
+<ol start="6" type="1">
+<li><code>[Konklusion Pro-Olympia]:</code> München soll sich um die Ausrichtung bewerben.</li>
+</ol>
+</div><div class="column" style="width:15%;">
+<div style="position: absolute; bottom: 38%; font-size: 0.8em; text-align: center; color: red;">
+<p>Wie kann die Konklusion begründet werden, wenn die Vorteile und Nachteile der Durchführung ungewiss sind?</p>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#pro-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="a2-prinzip-der-chancen-ergreifung" class="level2" data-auto-animate="true" style="font-size: 0.8em">
+<h2 data-auto-animate="true" style="font-size: 0.8em" class="anchored" data-anchor-id="a2-prinzip-der-chancen-ergreifung">A2: Prinzip der Chancen-Ergreifung</h2>
+<div class="nonincremental">
+<div class="columns">
+<div class="column" style="width:85%;">
+<ol type="1">
+<li><p><code>[Pro-Gesichtspunkte]:</code> <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München würde folgende Vorteile bringen: […]</span></p></li>
+<li><p><code>[Kontra-Gesichtspunkte]:</code> <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: […]</span></p></li>
+<li><p><code>[Prinzip der Chancenergreifung]</code>: Wenn in einer Entscheidungssituation der erwartete Nutzen der verfügbaren Handlungsoptionen nicht bestimmbar ist, sind die möglichen Vorteile einer Handlungsoption dann insgesamt besser als ihre möglichen Nachteile, wenn gilt:</p>
+<ol type="i">
+<li><p>der potentielle Gewinn an gesamtgesellschaftlichem Nutzen aus der Realisierung der Handlungsoption ist signifikant höher als der maximal mögliche Verlust an gesamtgesellschaftlichem Nutzen aus der Realisierung und</p></li>
+<li><p>die möglichen Verluste aus der Realisierung der Handlungsoption können so aufgeteilt werden, dass niemand von den die Verluste Tragenden gewichtig benachteiligt wird.</p></li>
+<li><p>es gibt keinen anderen Weg als M, die maximal möglichen Vorteile EK mit geringeren Nachteilen als N zu realisieren.</p></li>
+</ol></li>
+</ol>
+<p>… weitere Prämissen</p>
+<hr>
+<ol start="4" type="1">
+<li><code>[Konklusion Pro-Olympia]:</code> München soll sich um die Ausrichtung bewerben.</li>
+</ol>
+</div><div class="column" style="width:15%;">
+<div style="position: absolute; bottom: 23%; text-align: center; color: red; font-size: 0.8em;">
+<div class="fragment">
+<p>Nun müssen vier weitere Prämissen ergänzt werden, die die Bedingungen im Entscheidungsprinzip spezifizieren.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#pro-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="a2:-argument-der-chancen-ergreifung" class="level2" data-auto-animate="true" style="font-size: 0.8em">
+<h2 data-auto-animate="true" style="font-size: 0.8em" class="anchored" data-anchor-id="a2:-argument-der-chancen-ergreifung">A2: Argument der Chancen-Ergreifung</h2>
+<div class="nonincremental">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true" href="">Rekonstruktion</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false" href="">Dialektik als Graphik</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-3" role="tab" aria-controls="tabset-2-3" aria-selected="false" href="">Erläuterungen</a></li></ul>
+<div class="tab-content">
+<div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
+<ol type="1">
+<li><p><code>[Pro-Gesichtspunkte]:</code> <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München würde folgende Vorteile bringen: […]</span></p></li>
+<li><p><code>[Kontra-Gesichtspunkte]:</code> <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: […]</span></p></li>
+<li><p><code>[Prinzip der Chancenergreifung]:</code> <span style="font-size: 0.8em; color: #969696;">[…]</span></p></li>
+<li><p>Der erwartete Nutzen der Ausrichtung der Olympischen Spiele (und der Nutzen ihrer Unterlassung) ist nicht bestimmbar.</p></li>
+<li><p>Maximal mögliche Gewinne an gesamtgesellschaftlichem Nutzen aus der Ausrichtung der Olympischen Spiele in München – Infrastrukturausbau, Sporterlebnisse, finanzielle Gewinne – sind höher als die maximal möglichen Verluste an gesamtgesellschaftlichen Nutzen (Kosten und Finanzrisiken, Risiken aus der Kooperation mit dem IOC).</p></li>
+<li><p>Die möglichen Verluste an gesamtgesellschaftlichem Nutzen aus der Ausrichtung der Olympischen Spiele (unerwartete finanzielle Belastungen) können, sollten sie auftreten, so aufgeteilt werden, dass dadurch niemand moralisch signifikant benachteiligt wird.</p></li>
+<li><p><code>[Optimalität der Olympia-Bewerbung]</code>: Es gibt keinen anderen Weg, mit geringeren Nachteilen als denen, die durch eine erfolgreiche Olympia-Bewerbung entstehen können, die positiven Konsequenzen für die Stadt zu realisieren, die von der Ausrichtung der Olympischen Spiele zu erwarten sind.</p>
+<p><span style="color: green;">&lt;+</span> <a href="#a1.2-finanzielle-zuschüsse"><code>&lt;A1.2: Finanzielle Zuschüsse&gt;</code></a></p></li>
+</ol>
+<hr>
+<ol start="8" type="1">
+<li><code>[Konklusion Pro-Olympia]:</code> München soll sich um die Ausrichtung bewerben.</li>
+</ol>
+</div>
+<div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
+<iframe src="./arg-rekos/a2-pro-dialektik.html" width="100%" height="400px">
+</iframe>
+</div>
+<div id="tabset-2-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-3-tab">
+<section id="zweck" class="level4">
+<h4 class="anchored" data-anchor-id="zweck">Zweck</h4>
+<p>Dieses Argument begründet die Kernthese (Pro-Olympia-Bewerbung) unter der Annahme, dass die Konsequenzen aus der Ausrichtung Olympischer Spiele unsicher sind: es ist unbekannt, wie wahrscheinlich es ist, dass die erwarteten Vorteile oder die erwarteten Nachteile eintreten. Dadurch kann der erwartete Nutzen aus der Ausrichtung nicht bestimmt werden.</p>
+</section>
+<section id="grundidee" class="level4">
+<h4 class="anchored" data-anchor-id="grundidee">Grundidee</h4>
+<ul>
+<li>Das Argument unterstellt ein Prinzip für Entscheidungen, die angesichts von solch unsicheren Konsequenzen getroffen werden müssen. Die Idee:
+<ul>
+<li>Eine Entscheidung für eine Handlung mit unsicheren, möglicherweise erstrebenswerten, möglicherweise vermeidenswerten Konsequenzen, ist dann gerechtfertigt, wenn dadurch etwas sehr Wichtiges realisiert werden kann, die möglichen Nachteile jedoch fair getragen werden können, falls sie eintreten.</li>
+</ul></li>
+</ul>
+</section>
+<section id="anmerkungen" class="level4">
+<h4 class="anchored" data-anchor-id="anmerkungen">Anmerkungen</h4>
+<ul>
+<li><p>Ich interpretiere die Empfehlungen in der Studie der MCube Consulting GmbH <a href="https://mcube-cluster.de/wp-content/uploads/2025/10/251009_MCube_Olympia_07.pdf">(Schröder und Waldner 2025)</a> dahingehend, dass ihnen dieses Argument zugrunde liegt:</p>
+<ul>
+<li>Prämisse 5: die Studie schätzt den maximal möglichen gesamtwirtschaftlichen Nutzen (rund 17 Mrd nach 65 Jahren) und schlimmstenfalls mögliche Kosten (rund 4 Mrd Euro nach 65 Jahren)</li>
+<li>Prämisse 6: die Studie macht Vorschläge, wie die möglichen Nachteile vermieden werden können: Infrastrukturvorhaben mit hohen finanziellen Risiken (Bau der U9 etc.) auslassen. Diese Überlegungen können dahingehend ergänzt werden, dass Szenarien beschrieben werden, wie die nicht vermeidbaren Nachteile fair aufgeteilt werden könnten.</li>
+</ul></li>
+</ul>
+</section>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#pro-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+</section>
+<section id="rekonstruktion-von-a3-zurückweisung-der-nachteile" class="level1">
+<h1><span id="rekonstruktion-von-a3:-zurückweisung-der-nachteile">Rekonstruktion von A3: Zurückweisung der Nachteile</span></h1>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#pro-argumente">zurück zu den Slides</a></p>
+</div>
+<section id="a3-nachteile-zurückweisung" class="level2" data-auto-animate="true" style="font-size: 0.8em;">
+<h2 data-auto-animate="true" style="font-size: 0.8em;" class="anchored" data-anchor-id="a3-nachteile-zurückweisung">A3: Nachteile-Zurückweisung</h2>
+<div class="columns">
+<div class="column nonincremental" style="width:80%;">
+<ol type="1">
+<li><span class="text-info-emphasis">[Pro-Gesichtspunkte]</span>: <span style="color: #969696;">Die Ausrichtung der Olympischen Spiele in München würde folgende Vorteile bringen: […]</span></li>
+<li><span class="text-info-emphasis">[Nachteile nicht signifikant]</span>: Die aus der Ausrichtung der Olympischen Spiele befürchteten Nachteile – Finanzrisiken, Kooperation mit dem IOC und Ausrichtungskosten – sind nicht gewichtig.</li>
+<li><span class="text-info-emphasis">[Abwägungsprinzip]</span>: <span style="color: #969696;">[…]</span></li>
+<li><span class="text-info-emphasis">[Abwägung-2 Pro-Olympia]</span>: Von der Ausrichtung der Olympischen Spiele sind signifikante Vorteile zu erwarten – die einzigartigen Erlebnisse, die mittel- bis langfristigen Vorteile aus dem Ausbau der städtischen Infrastruktur einschließlich der Barrierefreiheit sowie die zusätzlichen Gewinne für die lokale Wirtschaft – und die Nachteile sind nicht gewichtig.</li>
+<li><span class="text-info-emphasis">[Optimalität der Olympia-Bewerbung]</span>: <span style="color: #969696;">Es gibt keinen anderen Weg, mit geringeren Nachteilen als denen, die durch eine erfolgreiche Olympia-Bewerbung entstehen können, die positiven Konsequenzen für die Stadt zu realisieren, die von der Ausrichtung der Olympischen Spiele zu erwarten sind.</span></li>
+</ol>
+<hr>
+<ol start="6" type="1">
+<li><span class="text-info-emphasis">[Konklusion Pro-Olympia]</span>: München soll sich um die Ausrichtung bewerben.</li>
+</ol>
+</div><div class="column" style="width:20%; position: relative; min-height: 500px;">
+<div style="position: absolute; bottom: 28%; text-align: center;">
+<div class="fragment fade-in-then-out" style="color: red;">
+<p>Diese Abwägungsbehaup-tung dürfte unkontrovers sein (im Gegensatz zu [Abwägung-1]).</p>
+</div>
+</div>
+<div style="position: absolute; top: 12%; text-align: center;">
+<div class="fragment" style="color: red;">
+<ul>
+<li>Diese Prämisse (2) widerspricht der Prämisse [Kontra-Gesichtspunkte].</li>
+<li>Wie lässt sie sich begründen?</li>
+</ul>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#pro-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="a3-nachteile-zurückweisung-1" class="level2" data-auto-animate="true" style="font-size: 0.8em;">
+<h2 data-auto-animate="true" style="font-size: 0.8em;" class="anchored" data-anchor-id="a3-nachteile-zurückweisung-1">A3: Nachteile-Zurückweisung</h2>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-3-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-1" role="tab" aria-controls="tabset-3-1" aria-selected="true" href="">Argumentrekonstruktion</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-2" role="tab" aria-controls="tabset-3-2" aria-selected="false" href="">Dialektik als Graphik</a></li></ul>
+<div class="tab-content">
+<div id="tabset-3-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-3-1-tab">
+<div class="columns">
+<div class="column" style="width:20%; position: relative; min-height: 400px;">
+<div style="position: absolute; top: 40%; left: 0; right: 0; text-align: center; color: red;">
+<p>Befürworter*innen dieser Behauptung müssen folgende Argumente vorbringen:</p>
+</div>
+</div><div class="column nonincremental" style="width:80%;">
+<ol type="1">
+<li><p><span class="text-info-emphasis">[Pro-Gesichtspunkte]</span>: <span style="color: #969696;">Die Ausrichtung der Olympischen Spiele in München würde folgende Vorteile bringen: […]</span></p></li>
+<li><p><span class="text-info-emphasis">[Nachteile nicht signifikant]</span>: Die aus der Ausrichtung der Olympischen Spiele befürchteten Nachteile – Finanzrisiken, Kooperation mit dem IOC und Ausrichtungskosten – sind nicht gewichtig.</p>
+<p><span style="color: green;">&lt;+</span> <a href="#a3.1-3.3-nachteile-debunking-argumente">&lt;A3.1: Finanzrisiken sind überschaubar&gt;</a></p>
+<p><span style="color: green;">&lt;+</span> <a href="#a3.1-3.3-nachteile-debunking-argumente">&lt;A3.2: Ausrichtungskosten sind ohne Benachteiligungen Dritter tragbar&gt;</a></p>
+<p><span style="color: green;">&lt;+</span> <a href="#a3.1-3.3-nachteile-debunking-argumente">&lt;A3.3: IOC ist ein vertrauenswürdiger Kooperationspartner&gt;</a></p></li>
+<li><p><span class="text-info-emphasis">[Abwägungsprinzip]</span>: <span style="color: #969696;">[…]</span></p></li>
+<li><p><span class="text-info-emphasis">[Abwägung-2 Pro-Olympia]</span>: Von der Ausrichtung der Olympischen Spiele sind signifikante Vorteile zu erwarten – die einzigartigen Erlebnisse, die mittel- bis langfristigen Vorteile aus dem Ausbau der städtischen Infrastruktur einschließlich der Barrierefreiheit sowie die zusätzlichen Gewinne für die lokale Wirtschaft – und die Nachteile sind nicht gewichtig.</p></li>
+<li><p><span class="text-info-emphasis">[Optimalität der Olympia-Bewerbung]</span>: <span style="color: #969696;">Es gibt keinen anderen Weg, mit geringeren Nachteilen als denen, die durch eine erfolgreiche Olympia-Bewerbung entstehen können, die positiven Konsequenzen für die Stadt zu realisieren, die von der Ausrichtung der Olympischen Spiele zu erwarten sind.</span></p></li>
+</ol>
+<hr>
+<ol start="6" type="1">
+<li><span class="text-info-emphasis">[Konklusion Pro-Olympia]</span>: München soll sich um die Ausrichtung bewerben.</li>
+</ol>
+</div>
+</div>
+</div>
+<div id="tabset-3-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-2-tab">
+<iframe src="./arg-rekos/a3-pro-dialektik.html" width="100%" height="400px">
+</iframe>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#pro-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="graphik-der-dialektik-der-pro-argumente" class="level2">
+<h2 class="anchored" data-anchor-id="graphik-der-dialektik-der-pro-argumente">Graphik der Dialektik der Pro-Argumente</h2>
+<iframe src="./arg-rekos/dialektik-pro-argumentation.html" width="100%" height="400px">
+</iframe>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#pro-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+</section>
+<section id="schritt-2.2-rekonstruktion-von-contra-argumenten-1" class="level1">
+<h1><span id="schritt-2.2:-rekonstruktion-von-contra-argumenten">Schritt 2.2: Rekonstruktion von Contra-Argumenten</span></h1>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#contra-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="a4-abwägungsargument-gegen-die-ausrichtung-der-olympischen-spiele" class="level1">
+<h1><span id="a4-abwägungsargument-gegen-die-ausrichtung-der-olympischen-spiele">A4 Abwägungsargument gegen die Ausrichtung der Olympischen Spiele</span></h1>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#contra-argumente">zurück zu den Slides</a></p>
+</div>
+<section id="a4:-contra-abwägung:-unkontroverse-prämissen" class="level2" data-auto-animate="true">
+<h2 data-auto-animate="true" class="anchored" data-anchor-id="a4:-contra-abwägung:-unkontroverse-prämissen">A4 Contra-Abwägung: unkontroverse Prämissen</h2>
+<div class="columns">
+<div class="column nonincremental" style="width:85%;">
+<ol type="1">
+<li><span class="text-info-emphasis">[Pro-Gesichtspunkte]</span>: Die Ausrichtung der Olympischen Spiele in München kann der Stadt und ihren Bewohner*innen folgende Vorteile bringen: Einzigartige Erlebnisse; Realisierung wichtiger Stadtentwicklungsprojekte; Ausbau der Barrierefreiheit; Mehreinnahmen bei der lokalen Wirtschaft.</li>
+<li><span class="text-info-emphasis">[Kontra-Gesichtspunkte]</span>: Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: Kooperation mit dem IOC,einem unfairen Partner; Zusätzliche Belastungen des Stadthaushalts und Kostenrisiko.</li>
+</ol>
+<hr>
+<ol start="3" type="1">
+<li><span class="text-info-emphasis">[Konklusion Gegen-Olympia]</span>: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.</li>
+</ol>
+</div><div class="column" style="width:15%;">
+<div style="position: absolute; bottom: 10%; text-align: center;">
+<div class="fragment" style="font-size: 0.8em; color: red;">
+<p>aus den beiden Prämissen folgt die Konklusion nicht</p>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#contra-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="a4-contra-abwägung-ergänzung-eines-entscheidungsprinzips" class="level2" data-auto-animate="true" style="font-size: 0.8em;">
+<h2 data-auto-animate="true" style="font-size: 0.8em;" class="anchored" data-anchor-id="a4-contra-abwägung-ergänzung-eines-entscheidungsprinzips">A4 Contra-Abwägung: Ergänzung eines Entscheidungsprinzips</h2>
+<div class="columns" style="min-height: 60vh;">
+<div class="column nonincremental" style="width:85%;">
+<ol type="1">
+<li><span class="text-info-emphasis">[Pro-Gesichtspunkte]</span>: <span style="color: #969696;">Die Ausrichtung der Olympischen Spiele in München kann folgende Vorteile bringen: […]</span></li>
+<li><span class="text-info-emphasis">[Kontra-Gesichtspunkte]</span>: <span style="color: #969696;">Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: […]</span></li>
+<li><span class="text-info-emphasis">[Abwägungsprinzip]</span>: Wenn von einer Maßnahme M zu erwarten ist, dass sie sowohl erstrebenswerten Konsequenzen EK als auch zu Nachteilen N führen wird, soll die Maßnahme M genau dann durchgeführt werden, wenn gilt:
+<ol type="i">
+<li>das Herbeiführen der erwünschten Konsequenzen EK insgesamt besser ist als das Vermeiden der erwarteten Nachteile N und</li>
+<li>es gibt keinen anderen Weg als M, die Vorteile EK mit geringeren Nachteilen als N zu realisieren.</li>
+</ol></li>
+</ol>
+<hr>
+<ol start="4" type="1">
+<li><span class="text-info-emphasis">[Konklusion Gegen-Olympia]</span>: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.</li>
+</ol>
+</div><div class="column" style="width:15%; position: relative; height: 100%;">
+<div style="position: absolute; top: 30%; text-align: center;">
+<div class="fragment" style="font-size: 0.8em; color: red;">
+<p>Damit die <code>[Konklusion Gegen-Olympia]</code> folgt, muss gelten, dass die Bedingung (i) oder die Bedingung (ii) nicht erfüllt ist.</p>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#contra-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="a4-contra-abwägung" class="level2" data-auto-animate="true" style="font-size: 0.8em;">
+<h2 data-auto-animate="true" style="font-size: 0.8em;" class="anchored" data-anchor-id="a4-contra-abwägung">A4 Contra-Abwägung</h2>
+<div class="columns">
+<div class="column nonincremental" style="width:85%;">
+<ol type="1">
+<li><span class="text-info-emphasis">[Pro-Gesichtspunkte]</span>: <span style="color: #969696;">Die Ausrichtung der Olympischen Spiele in München kann folgende Vorteile bringen: […]</span></li>
+<li><span class="text-info-emphasis">[Kontra-Gesichtspunkte]</span>: <span style="color: #969696;">Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: […]</span></li>
+<li><span class="text-info-emphasis">[Abwägungsprinzip]</span>: <span style="color: #969696;">[…]</span></li>
+<li><span class="text-info-emphasis">[Abwägung Kontra-Olympia]</span>: Die erwarteten positiven Konsequenzen aus einer Ausrichtung von Olympischen Spielen in München überwiegen nicht die erwarteten Nachteile aus den Finanzrisiken und der unvermeidbaren Kooperation mit einem unfairen Partner.</li>
+</ol>
+<hr>
+<ol start="5" type="1">
+<li><span class="text-info-emphasis">[Konklusion Gegen-Olympia]</span>: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.</li>
+</ol>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#contra-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="a4-contra-abwägung-und-stützargument" class="level2" data-auto-animate="true" style="font-size: 0.8em;" data-visibility="uncounted">
+<h2 data-auto-animate="true" style="font-size: 0.8em;" data-visibility="uncounted" class="anchored" data-anchor-id="a4-contra-abwägung-und-stützargument">A4 Contra-Abwägung und Stützargument</h2>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-4-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-1" role="tab" aria-controls="tabset-4-1" aria-selected="true" href="">Argumentrekonstruktion</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-2" role="tab" aria-controls="tabset-4-2" aria-selected="false" href="">Dialektik als Graphik</a></li></ul>
+<div class="tab-content">
+<div id="tabset-4-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-4-1-tab">
+<div class="columns">
+<div class="column nonincremental" style="width:85%;">
+<ol type="1">
+<li><p><span class="text-info-emphasis">[Pro-Gesichtspunkte]</span>: <span style="color: #969696;">Die Ausrichtung der Olympischen Spiele in München kann folgende Vorteile bringen: […]</span></p></li>
+<li><p><span class="text-info-emphasis">[Kontra-Gesichtspunkte]</span>: <span style="color: #969696;">Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: […]</span></p></li>
+<li><p><span class="text-info-emphasis">[Abwägungsprinzip]</span>: <span style="color: #969696;">[…]</span></p></li>
+<li><p><span class="text-info-emphasis">[Abwägung Kontra-Olympia]</span>: Die erwarteten positiven Konsequenzen aus einer Ausrichtung von Olympischen Spielen in München überwiegen nicht die erwarteten Nachteile aus den Finanzrisiken und der unvermeidbaren Kooperation mit einem unfairen Partner.</p>
+<p><span style="color: green;">&lt;+</span> <a href="#a4.1-erwartungswert-argument-gegen-olympia">&lt;A4.1: Erwartungswertargument&gt;: Das Aggregat der erwarteten Nachteile ist höher als das Aggregat der erwarteten Vorteile</a></p></li>
+</ol>
+<hr>
+<ol start="5" type="1">
+<li><span class="text-info-emphasis">[Konklusion Gegen-Olympia]</span>: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.</li>
+</ol>
+</div>
+</div>
+</div>
+<div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
+<iframe src="./arg-rekos/a4-contra-abwaegung.html" width="100%" height="400px">
+</iframe>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#contra-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+</section>
+<section id="a5-argument-der-besseren-alternativen" class="level1">
+<h1><span id="a5-argument-der-besseren-alternativen">A5 Argument der besseren Alternativen</span></h1>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#contra-argumente">zurück zu den Slides</a></p>
+</div>
+<section id="a5-bessere-alternative-zu-olympia" class="level2" data-auto-animate="true" style="font-size: 0.8em;">
+<h2 data-auto-animate="true" style="font-size: 0.8em;" class="anchored" data-anchor-id="a5-bessere-alternative-zu-olympia">A5 Bessere Alternative zu Olympia</h2>
+<div class="columns">
+<div class="column nonincremental" style="width:85%;">
+<ol type="1">
+<li><p><span class="text-info-emphasis">[Pro-Gesichtspunkte]</span>: <span style="color: #969696;">Die Ausrichtung der Olympischen Spiele in München kann folgende Vorteile bringen: […]</span></p></li>
+<li><p><span class="text-info-emphasis">[Kontra-Gesichtspunkte]</span>: <span style="color: #969696;">Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: […]</span></p></li>
+<li><p><span class="text-info-emphasis">[Abwägungsprinzip]</span>: <span style="color: #969696;">Wenn von einer Maßnahme M zu erwarten ist, dass sie sowohl erstrebenswerten Konsequenzen EK als auch zu Nachteilen N führen wird, soll die Maßnahme M genau dann durchgeführt werden, wenn gilt:</span></p>
+<p><span style="color: #969696;">i) das Herbeiführen der erwünschten Konsequenzen EK insgesamt besser ist als das Vermeiden der erwarteten Nachteile N und</span></p>
+<ol start="2" type="i">
+<li>es gibt keinen anderen Weg als M, die Vorteile EK mit geringeren Nachteilen als N zu realisieren.</li>
+</ol></li>
+</ol>
+<hr>
+<ol start="4" type="1">
+<li><span class="text-info-emphasis">[Konklusion Gegen-Olympia]</span>: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.</li>
+</ol>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#contra-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="a5-bessere-alternative-zu-olympia-1" class="level2" data-auto-animate="true" data-visibility="uncounted" style="font-size: 0.8em;">
+<h2 data-auto-animate="true" data-visibility="uncounted" style="font-size: 0.8em;" class="anchored" data-anchor-id="a5-bessere-alternative-zu-olympia-1">A5 Bessere Alternative zu Olympia</h2>
+<div class="columns">
+<div class="column nonincremental" style="width:85%;">
+<ol type="1">
+<li><p><span class="text-info-emphasis">[Pro-Gesichtspunkte]</span>: <span style="color: #969696;">Die Ausrichtung der Olympischen Spiele in München kann folgende Vorteile bringen: […]</span></p></li>
+<li><p><span class="text-info-emphasis">[Kontra-Gesichtspunkte]</span>: <span style="color: #969696;">Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: […]</span></p></li>
+<li><p><span class="text-info-emphasis">[Abwägungsprinzip]</span>: <span style="color: #969696;">Wenn von einer Maßnahme M zu erwarten ist, dass sie sowohl erstrebenswerten Konsequenzen EK als auch zu Nachteilen N führen wird, soll die Maßnahme M genau dann durchgeführt werden, wenn gilt:</span></p>
+<p><span style="color: #969696;">i) das Herbeiführen der erwünschten Konsequenzen EK insgesamt besser ist als das Vermeiden der erwarteten Nachteile N und</span></p>
+<ol start="2" type="i">
+<li>es gibt keinen anderen Weg als M, die Vorteile EK mit geringeren Nachteilen als N zu realisieren.</li>
+</ol></li>
+<li><p><span class="text-info-emphasis">[Bessere Alternative]</span>: Wenn die Stadt München die Infrastrukturvorhaben, die sie im Zuge der Olympia-Ausrichtung realisieren will, vollständig selbst finanziert, hat sie insgesamt geringere Nachteile zu tragen als durch ihre Realisierung mittels Olympia-Ausrichtung, auch wenn dadurch auf einmalige Erlebnisse verzichtet wird.</p></li>
+</ol>
+<hr>
+<ol start="5" type="1">
+<li><span class="text-info-emphasis">[Konklusion Gegen-Olympia]</span>: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.</li>
+</ol>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#contra-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="a5:-bessere-alternative-zu-olympia" class="level2" data-auto-animate="true" data-visibility="uncounted" style="font-size: 0.8em;">
+<h2 data-auto-animate="true" data-visibility="uncounted" style="font-size: 0.8em;" class="anchored" data-anchor-id="a5:-bessere-alternative-zu-olympia">A5: Bessere Alternative zu Olympia</h2>
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-5-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-5-1" role="tab" aria-controls="tabset-5-1" aria-selected="true" href="">Rekonstruktion</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-5-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-5-2" role="tab" aria-controls="tabset-5-2" aria-selected="false" href="">Dialektik als Graphik</a></li></ul>
+<div class="tab-content">
+<div id="tabset-5-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-5-1-tab">
+<div class="columns">
+<div class="column nonincremental" style="width:85%;">
+<ol type="1">
+<li><p><span class="text-info-emphasis">[Pro-Gesichtspunkte]</span>: <span style="color: #969696;">Die Ausrichtung der Olympischen Spiele in München kann folgende Vorteile bringen: […]</span></p></li>
+<li><p><span class="text-info-emphasis">[Kontra-Gesichtspunkte]</span>: <span style="color: #969696;">Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: […]</span></p></li>
+<li><p><span class="text-info-emphasis">[Abwägungsprinzip]</span>: <span style="color: #969696;">Wenn von einer Maßnahme M zu erwarten ist, dass sie sowohl erstrebenswerten Konsequenzen EK als auch zu Nachteilen N führen wird, soll die Maßnahme M genau dann durchgeführt werden, wenn gilt:</span></p>
+<p><span style="color: #969696;">i) das Herbeiführen der erwünschten Konsequenzen EK insgesamt besser ist als das Vermeiden der erwarteten Nachteile N und</span></p>
+<ol start="2" type="i">
+<li>es gibt keinen anderen Weg als M, die Vorteile EK mit geringeren Nachteilen als N zu realisieren.</li>
+</ol></li>
+<li><p><span class="text-info-emphasis">[Bessere Alternative]</span>: Wenn die Stadt München die Infrastrukturvorhaben, die sie im Zuge der Olympia-Ausrichtung realisieren will, vollständig selbst finanziert, hat sie insgesamt geringere Nachteile zu tragen als durch ihre Realisierung mittels Olympia-Ausrichtung, auch wenn dadurch auf einmalige Erlebnisse verzichtet wird.</p>
+<p><span style="color: green;">&lt;+</span> <a href="#a5.1-infrastrukturausbau-unabhängig-von-olympia"><code>&lt;A5.1: Infrastrukturausbau unabhängig von Olympia&gt;</code>: Es ist besser für die Stadt München, ihre Infrastrukturmaßnahmen selbst zu finanzieren.</a></p></li>
+</ol>
+<hr>
+<ol start="5" type="1">
+<li><span class="text-info-emphasis">[Konklusion Gegen-Olympia]</span>: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.</li>
+</ol>
+</div>
+</div>
+</div>
+<div id="tabset-5-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-5-2-tab">
+<iframe src="./arg-rekos/A5-contra-alternativen.html" width="100%" height="400px">
+</iframe>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#contra-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+</section>
+<section id="a6-argument-der-vermeidung-unkalkulierbarer-risiken" class="level1">
+<h1><span id="a5-argument-der-vermeidung-unkalkulierbarer-risiken">A6 Argument der Vermeidung unkalkulierbarer Risiken</span></h1>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#contra-argumente">zurück zu den Slides</a></p>
+</div>
+<section id="a6:-vermeidung-unkalkulierbarer-risiken" class="level2" data-auto-animate="true" style="font-size: 0.8em;">
+<h2 data-auto-animate="true" style="font-size: 0.8em;" class="anchored" data-anchor-id="a6:-vermeidung-unkalkulierbarer-risiken">A6: Vermeidung unkalkulierbarer Risiken</h2>
+<section id="das-abwägungs-argument-gegen-die-ausrichtung-a4" class="level4">
+<h4 class="anchored" data-anchor-id="das-abwägungs-argument-gegen-die-ausrichtung-a4">Das Abwägungs-Argument gegen die Ausrichtung (A4)</h4>
+<div class="columns">
+<div class="column nonincremental" style="width:85%;">
+<ol type="1">
+<li><span class="text-info-emphasis" style="font-size: 0.8em;">[Pro-Gesichtspunkte]</span>: <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München kann folgende Vorteile bringen: […]</span></li>
+<li><span class="text-info-emphasis" style="font-size: 0.8em;">[Kontra-Gesichtspunkte]</span>: <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: […]</span></li>
+<li><span class="text-info-emphasis">[Abwägungsprinzip]</span>: <span style="color: #969696;">[…]</span></li>
+<li><span class="text-info-emphasis">[Abwägung Kontra-Olympia]</span>: <span style="color: red;">Die erwarteten positiven Konsequenzen aus einer Ausrichtung von Olympischen Spielen in München überwiegen nicht die erwarteten Nachteile aus den Finanzrisiken und der unvermeidbaren Kooperation mit einem unfairen Partner.</span></li>
+<li><span class="text-info-emphasis">[Bessere Alternative]</span>: <span style="color: red;">Wenn die Stadt München die Infrastrukturvorhaben, die sie im Zuge der Olympia-Ausrichtung realisieren will, vollständig selbst finanziert, hat sie insgesamt geringere Nachteile zu tragen als durch ihre Realisierung mittels Olympia-Ausrichtung, auch wenn dadurch auf einmalige Erlebnisse verzichtet wird.</span></li>
+</ol>
+<hr>
+<ol start="6" type="1">
+<li><span class="text-info-emphasis">[Konklusion Gegen-Olympia]</span>: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.</li>
+</ol>
+</div><div class="column" style="width:15%;">
+<div style="position: absolute; bottom: 20%; font-size: 0.8em; text-align: center; color: red;">
+<p>Wie kann die Konklusion begründet werden, wenn die Vorteile und Nachteile der Durchführung ungewiss sind, und damit die Prämissen (4) und (5) nicht begründbar?</p>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#contra-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+</section>
+<section id="a6-das-vorsorgeprinzip" class="level2" data-auto-animate="true" data-visibility="uncounted" style="font-size: 0.8em;">
+<h2 data-auto-animate="true" data-visibility="uncounted" style="font-size: 0.8em;" class="anchored" data-anchor-id="a6-das-vorsorgeprinzip">A6: das Vorsorgeprinzip</h2>
+<div class="nonincremental">
+<div class="columns">
+<div class="column" style="width:85%;">
+<ol type="1">
+<li><span class="text-info-emphasis" style="font-size: 0.8em;">[Pro-Gesichtspunkte]</span>: <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München kann folgende Vorteile bringen: […]</span></li>
+<li><span class="text-info-emphasis" style="font-size: 0.8em;">[Kontra-Gesichtspunkte]</span>: <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: […]</span></li>
+<li><span class="text-info-emphasis">[Vorsorgeprinzip]</span>: Wenn von einer Maßnahme M zu erwarten ist, dass sie sowohl erstrebenswerten Konsequenzen EK als auch zu Nachteilen N führen wird, der erwartete Nutzen bzw. Schaden aus EK oder N aber nicht bestimmbar ist, dann soll die Maßnahme unterlassen werden, wenn gilt:</li>
+</ol>
+<ol type="i">
+<li>der schlimmst mögliche Schaden kann deutlich höher werden als der bestmögliche Nutzen und</li>
+<li>der schlimmst mögliche Schaden kann derart gravierend werden, dass er nicht ohne moralisch signifikante Benachteiligungen aufgefangen werden kann.</li>
+</ol>
+<p>… weitere Prämissen</p>
+<hr>
+<ol start="4" type="1">
+<li><span class="text-info-emphasis">[Konklusion Gegen-Olympia]</span>: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.</li>
+</ol>
+</div><div class="column" style="width:15%;">
+<div class="fragment">
+<div style="position: absolute; bottom: 30%; font-size: 0.8em; text-align: center; color: red;">
+<p>Nun müssen drei weitere Prämissen ergänzt werden, die die Bedingungen im Vorsorgeprinzip spezifizieren.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#contra-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="a6:-das-vorsorgeprinzip" class="level2" data-auto-animate="true" data-visibility="uncounted" style="font-size: 0.8em;">
+<h2 data-auto-animate="true" data-visibility="uncounted" style="font-size: 0.8em;" class="anchored" data-anchor-id="a6:-das-vorsorgeprinzip">A6: das Vorsorgeprinzip</h2>
+<div class="nonincremental">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-6-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-6-1" role="tab" aria-controls="tabset-6-1" aria-selected="true" href="">Rekonstruktion</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-6-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-6-2" role="tab" aria-controls="tabset-6-2" aria-selected="false" href="">Dialektik als Graphik</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-6-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-6-3" role="tab" aria-controls="tabset-6-3" aria-selected="false" href="">Erläuterungen</a></li></ul>
+<div class="tab-content">
+<div id="tabset-6-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-6-1-tab">
+<ol type="1">
+<li><p><span class="text-info-emphasis" style="font-size: 0.8em;">[Pro-Gesichtspunkte]</span>: <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München kann folgende Vorteile bringen: […]</span></p></li>
+<li><p><span class="text-info-emphasis" style="font-size: 0.8em;">[Kontra-Gesichtspunkte]</span>: <span style="font-size: 0.8em; color: #969696;">Die Ausrichtung der Olympischen Spiele in München birgt folgende Nachteile bzw. Risiken: […]</span></p></li>
+<li><p><span class="text-info-emphasis" style="font-size: 0.8em;">[Vorsorgeprinzip]</span>: <span style="font-size: 0.8em; color: #969696;">…</span></p></li>
+<li><p>Der erwartete Nutzen der Ausrichtung der Olympischen Spiele (und der Nutzen ihrer Unterlassung) ist nicht bestimmbar.</p></li>
+<li><p>Die maximal möglichen Verluste an gesamtgesellschaftlichem Nutzen aus der Ausrichtung der Olympischen Spiele – ökologische Schäden sowie unerwartete finanzielle Belastungen – können deutlich höher ausfallen als die maximal möglichen Gewinne – Infrastrukturausbau, Sporterlebnisse, finanzielle Gewinne.</p>
+<p><span style="color: green;">&lt;+</span> <a href="#a6.1.-risiken-aus-einer-kooperation-mit-dem-ioc">&lt;A6.1: Finanzielle Risiken für die Stadt München aus einer Kooperation mit dem IOC&gt;</a></p></li>
+<li><p>Die maximal möglichen Verluste aus der Ausrichtung der Olympischen Spiele können derart gravierend werden, dass ihr Auffangen zu moralisch signifikanten Benachteiligungen führen wird.</p></li>
+</ol>
+<hr>
+<ol start="7" type="1">
+<li><span class="text-info-emphasis">[Konklusion Gegen-Olympia]</span>: München soll sich nicht um die Ausrichtung der Olympischen Spiele bewerben.</li>
+</ol>
+</div>
+<div id="tabset-6-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-6-2-tab">
+<iframe src="./arg-rekos/a6-contra-ungewissheit.html" width="100%" height="400px">
+</iframe>
+</div>
+<div id="tabset-6-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-6-3-tab">
+<section id="zweck-1" class="level4">
+<h4 class="anchored" data-anchor-id="zweck-1">Zweck</h4>
+<p>Dieses Argument begründet die Kernthese (Contra-Olympia-Bewerbung) unter der Annahme, dass die Konsequenzen aus der Ausrichtung Olympischer Spiele unsicher sind: es ist unbekannt, wie wahrscheinlich es ist, dass die erwarteten Vorteile oder die erwarteten Nachteile eintreten. Dadurch kann der erwartete Nutzen aus der Ausrichtung nicht bestimmt werden.</p>
+</section>
+<section id="grundidee-1" class="level4">
+<h4 class="anchored" data-anchor-id="grundidee-1">Grundidee</h4>
+<ul>
+<li><p>Das Argument unterstellt ein Prinzip für Entscheidungen, die angesichts von solch unsicheren Konsequenzen getroffen werden müssen. Die Idee:</p>
+<ul>
+<li>Eine Handlung mit unsicheren, möglicherweise erstrebenswerten, möglicherweise vermeidenswerten Konsequenezn, soll dann unterlassen werden, wenn die schlimstenfalls eintretenden Konsequenzen besonders schwerwiegend sind und es keine möglichkeit gibt, sie fair zwischen den Personen aufzuteilen, die sie tragen müssen.</li>
+</ul></li>
+</ul>
+</section>
+<section id="anmerkung" class="level4">
+<h4 class="anchored" data-anchor-id="anmerkung">Anmerkung</h4>
+<ul>
+<li>Dieses Argument ist ein Vorschlag, mir ist nicht bekannt, dass sich jemand in der öffentlichen Debatte darauf gestützt hätte.</li>
+</ul>
+</section>
+</div>
+</div>
+</div>
+</div>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#contra-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+<section id="graphik-der-dialektik-der-contra-argumente" class="level2">
+<h2 class="anchored" data-anchor-id="graphik-der-dialektik-der-contra-argumente">Graphik der Dialektik der Contra-Argumente</h2>
+<iframe src="./arg-rekos/dialektik-contra-argumentation.html" width="100%" height="400px">
+</iframe>
+<div class="footer">
+<p>ArgumentationsAgentur | <a href="#gliederung">zu <strong>Gliederung</strong></a> | <a href="https://argumentationsagentur.de/posts/olympia-bewerbung-mue/">zum <strong>Blogartikel</strong></a> | <a href="../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv-aa.html#contra-argumente">zurück zu den Slides</a></p>
+</div>
+</section>
+</section>
+<section id="anhang-rekonstruktionen-von-stützargumenten-1" class="level1">
+<h1>Anhang: Rekonstruktionen von Stützargumenten</h1>
+</section>
+<section id="argumentrekonstruktionen" class="level1">
+<h1>Argumentrekonstruktionen</h1>
+<section id="a1.1-erwartungswert-argument" class="level2" style="font-size: 0.8em">
+<h2 style="font-size: 0.8em" class="anchored" data-anchor-id="a1.1-erwartungswert-argument">A1.1: Erwartungswert-Argument</h2>
+<div class="nonincremental">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-7-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-1" role="tab" aria-controls="tabset-7-1" aria-selected="true" href="">Idee des Arguments</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-7-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-2" role="tab" aria-controls="tabset-7-2" aria-selected="false" href="">Rekonstruktion</a></li></ul>
+<div class="tab-content">
+<div id="tabset-7-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-7-1-tab">
+<section id="zweck-2" class="level4">
+<h4 class="anchored" data-anchor-id="zweck-2">Zweck</h4>
+<p>Dieses Argument soll begründen, wie genau die Vor- und die Nachteile aus der Ausrichtung Olympischer Spiele – die als unstrittig betrachtet werden – miteinander verrechnet wurden.</p>
+</section>
+<section id="grundidee-2" class="level4">
+<h4 class="anchored" data-anchor-id="grundidee-2">Grundidee</h4>
+<p>Das Argument greift auf ein bekanntes Prinzip für die Bewertung von Handlungsoptionen mit unsicheren Konsequenzen zurück: der Wert einer Handlungsoption entspricht dem erwarteten Nutzen ihrer Konsequenzen.</p>
+</section>
+<section id="anmerkungen-1" class="level4">
+<h4 class="anchored" data-anchor-id="anmerkungen-1">Anmerkungen</h4>
+<ul>
+<li>Das Argument ist voraussetzungsreich und dürfte kontrovers sein:
+<ul>
+<li>Prämisse 1 behauptet implizit, dass die Bewertung mit der Theorie des erwarteten Nutzens, die beste Theorie für die Bewertung darstellt.</li>
+<li>Prämisse 2 behauptet das Ergebnis der Bewertung. Ihre Begründung – die Berechnung des erwarteten Nutzens der Ausrichtung von Olympischen Spiele in einer Stadt – ist höchst komplex.
+<ul>
+<li>Eine Abschätzung der möglichen Nutzen der für die Ausrichtung der Spiele geplanten Infrastrukturmaßnahmen hat eine Studie der MCube Consulting GmbH <a href="https://mcube-cluster.de/wp-content/uploads/2025/10/251009_MCube_Olympia_07.pdf">(Schröder und Waldner 2025)</a> vorgenommen. Demnach
+<ul>
+<li>kann die Ausrichtung nach 65 Jahren im besten Fall einen gesamtwirtschaftlichen Gewinn in Höhe von 17 Mrd Euro bringen;</li>
+<li>im schlechtesten Fall bleibt nach 65 Jahren ein Verlust in Höhe von 4 Mrd Euro.</li>
+<li>eine quantitative Abschätzung dessen, wie wahrscheinlich es ist, dass das beste und das schlechteste Szenario eintreten, geben die Autor*innen nicht an.</li>
+</ul></li>
+</ul></li>
+</ul></li>
+<li>Diese Rekonstruktion macht zwei Behauptungen explizit, die Befürworter*innen der Olympischen Spiele begründen müssen, wenn sie schlüssig argumentieren wollen.</li>
+</ul>
+</section>
+</div>
+<div id="tabset-7-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-7-2-tab">
+<ol type="1">
+<li><p><code>[Normative Grundlage: Erwarteter Nutzen]</code>: Das Herbeiführen der möglichen Vorteile einer Handlungsoption ist dann besser als das Vermeiden ihrer möglichen Nachteile, wenn der erwartete gesamtgesellschaftliche Nutzen der möglichen Vorteile höher ist als der erwartete gesamtgesellschaftliche Schaden aus den möglichen Nachteilen.</p></li>
+<li><p><code>[Erwarteter Nutzen von Olympischen Spielen]</code>: Der erwartete gesamtgesellschaftliche Nutzen aus den möglichen Vorteilen der Ausrichtung Olympischer Spiele</p>
+<ul>
+<li>Infrastrukturausbau,</li>
+<li>einzigartige Erlebnisse,</li>
+<li>finanzielle Gewinne für die lokale Wirtschaft</li>
+</ul>
+<p>ist höher als der erwartete gesamtgesellschaftliche Schaden aus den möglichen Nachteilen der Ausrichtung:</p>
+<ul>
+<li>Kosten- und Finanzrisiken sowie</li>
+<li>Kooperation mit einem unfairen Partner.</li>
+</ul></li>
+</ol>
+<hr>
+<ol start="3" type="1">
+<li><code>[Abwägung-1 Pro-Olympia]</code>: Trotz der Nachteile und Risiken aus der Ausrichtung der Olympischen Spiele ist es ingesamt besser sie auszurichten, um ihre Vorteile zu realisieren.</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="a1.2-finanzielle-zuschüsse" class="level2" style="font-size: 0.8em">
+<h2 style="font-size: 0.8em" class="anchored" data-anchor-id="a1.2-finanzielle-zuschüsse">A1.2: Finanzielle Zuschüsse</h2>
+<div class="nonincremental">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-8-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-8-1" role="tab" aria-controls="tabset-8-1" aria-selected="true" href="">Idee des Arguments</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-8-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-8-2" role="tab" aria-controls="tabset-8-2" aria-selected="false" href="">Rekonstruktion</a></li></ul>
+<div class="tab-content">
+<div id="tabset-8-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-8-1-tab">
+<section id="zweck-3" class="level4">
+<h4 class="anchored" data-anchor-id="zweck-3">Zweck</h4>
+<p>Dieses Argument begründet die <code>[Optimalitäts-Behauptung]</code> in der Prämisse (5)<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a>.</p>
+</section>
+<section id="grundidee-3" class="level4">
+<h4 class="anchored" data-anchor-id="grundidee-3">Grundidee</h4>
+<ul>
+<li><p>Der Zuschlag für die Ausrichtung der Olympischen Spiele in München führt dazu, dass der Bund und der Freistaat Bayern sich an der Finanzierung der Infrastrukturvorhaben beteiligen. Das wiederum senkt die Kosten der Infrastrukturprojekte, die die Stadt München tragen muss und ermöglicht, dass sie früher realisiert werden als ohne die Zuschüsse.</p></li>
+<li><p>Der finanzielle Zuschuss ist derart bedeutend, dass es sich lohnt, dafür die Nachteile der Ausrichtung der Olympischen Spiele (Risiken aus der Kooperation mit dem IOC) in Kauf zu nehmen.</p></li>
+</ul>
+</section>
+<section id="anmerkungen-2" class="level4">
+<h4 class="anchored" data-anchor-id="anmerkungen-2">Anmerkungen</h4>
+<p>In den mir bekannten öffentlichen Debatten wurde diese Argumentation nicht vorgebracht. Diese Rekonstruktion ist als ein Vorschlag zu interpretieren, wie eine Begründung der Prämisse <code>[Optimalität der Olympia-Bewerbung]</code> aussehen kann.</p>
+<ul>
+<li><p>Auch dieses Argument dürfte sehr kontrovers sein:</p>
+<ul>
+<li>Prämisse 6 <code>[Finanzielle Zuschüsse wichtiger als Risiken IOC-Kooperation]</code> enthält eine Abwägung zwischen dem Nutzen der finanziellen Zuschüsse und dem erwarteten Schaden aus den Nachteilen der Ausrichtung der Spiele.</li>
+<li>Sie ist begründungsbedürftig, Begründungen hierfür aus der öffentlichen Debatte sind mir nicht bekannt.</li>
+</ul></li>
+</ul>
+</section>
+</div>
+<div id="tabset-8-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-8-2-tab">
+<ol type="1">
+<li><code>[Zuschüsse vom Bund und Land]</code>: Genau dann, wenn die Stadt München den Zuschlag für die Ausrichtung der Olympischen Spiele bekommt, erhält sie finanzielle Zuschüsse vom Bund und Land für die Realisierung ihrer Infrastrukturprojekte.</li>
+</ol>
+<hr>
+<ol start="2" type="1">
+<li><p>Wenn die Stadt München ihre Infrastrukturprojekte umsetzt und nicht die Olympischen Spiele ausrichtet, erhält sie keine finanziellen Zuschüsse vom Land und Bund.</p></li>
+<li><p>Realisierung von Infrastrukturprojekten der Stadt München ohne die Zuschüsse vom Land und Bund führt zu höherer Belastung von Stadthaushalt.</p></li>
+<li><p>Wenn die Stadt München ihre Infrastrukturprojekte umsetzt und nicht die Olympischen Spiele ausrichtet, geht sie keine Risiken aus der Kooperation mit dem IOC.</p></li>
+</ol>
+<hr>
+<ol start="5" type="1">
+<li><p>Wenn die Stadt München ihre Infrastrukturprojekte umsetzt und nicht die Olympischen Spiele ausrichtet, wird das Stadthaushalt höher belastet und es gibt keine Risiken aus der Kooperation mit dem IOC.</p></li>
+<li><p><code>[Finanzielle Zuschüsse wichtiger als Risiken IOC-Kooperation]</code>: Die zusätzliche Belastung des Stadthaushalts (durch den Wegfall der Zuschüsse) hat insgesamt höhere Nachteile als das Tragen der Risiken aus der Kooperation mit dem IOC.</p></li>
+</ol>
+<hr>
+<ol start="7" type="1">
+<li><p>Wenn die Stadt München ihre Infrastrukturprojekte umsetzt und nicht die Olympischen Spiele ausrichtet, hat sie größere Nachteile als wenn sie die Olympischen Spiele ausrichtet und dabei die Infrastrukturprojekte umsetzt.</p></li>
+<li><p>Entweder wird die Stadt München ihre Infrastrukturprojekte realisieren und Olympische Spiele ausrichten oder sie wird sie realisieren und keine Olympischen Spiele ausrichten.</p></li>
+</ol>
+<hr>
+<ol start="9" type="1">
+<li><code>[Optimalität der Olympia-Bewerbung]</code>: Es ist nicht möglich, die Vorteile der Ausrichtung der Olympischen Spiele zu realisieren (Infrastrukturprojekte) und geringere Nachteile als denen, die durch eine erfolgreiche Olympia-Bewerbung entstehen können (Risiken aus der Kooperation mit dem IOC), in Kauf zu nehmen.</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="a3.1-3.3-nachteile-debunking-argumente" class="level2" data-auto-animate="true" style="font-size: 0.8em;">
+<h2 data-auto-animate="true" style="font-size: 0.8em;" class="anchored" data-anchor-id="a3.1-3.3-nachteile-debunking-argumente">A3.1-3.3: Nachteile-Debunking-Argumente</h2>
+<div class="nonincremental">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-9-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-1" role="tab" aria-controls="tabset-9-1" aria-selected="true" href="">A3.1 Finanzrisiken überschaubar</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-9-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-2" role="tab" aria-controls="tabset-9-2" aria-selected="false" href="">A3.2 Ausrichtungskosten tragbar</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-9-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-3" role="tab" aria-controls="tabset-9-3" aria-selected="false" href="">A3.3 Reformiertes IOC</a></li></ul>
+<div class="tab-content">
+<div id="tabset-9-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-9-1-tab">
+<section id="zweck-4" class="level4">
+<h4 class="anchored" data-anchor-id="zweck-4">Zweck</h4>
+<p>Das Argument soll die folgende Behauptung begründen:</p>
+<ul>
+<li>Es ist nicht zu erwarten, dass die Ausrichtung der Olympischen Spiele ungeplante finanzielle Lasten für den Stadthaushalt verursacht.</li>
+</ul>
+</section>
+<section id="anmerkungen-3" class="level4">
+<h4 class="anchored" data-anchor-id="anmerkungen-3">Anmerkungen</h4>
+<p>Aus den öffentlichen Debatten ist mir keine Begründung dieser Behauptung bekannt.</p>
+<ul>
+<li>Bei der Diskussion der Kosten der Ausrichtung der Spiele verweist die Stadt München in den <a href="https://www.olympiabewerbung-muenchen.com/#faq">FAQs</a> wird nicht darauf eingangen, dass Kosten der Infrastrukturvorhaben vielfach höher ausfallen als ursprünglich geplant.</li>
+</ul>
+<p>Der Studie der MCube Consulting GmbH <a href="https://mcube-cluster.de/wp-content/uploads/2025/10/251009_MCube_Olympia_07.pdf">(Schröder und Waldner 2025)</a> lässt sich eine Idee dafür entnehmen, wie für diese Behauptung argumentiert werden könnte:</p>
+<ul>
+<li>die Studie bewertet die geplanten Infrastrukturvorhaben nach dem Höhe ihrer Risiken (Abb. 16, S.61).</li>
+<li>Die Befürworter*innen können auf dieser Basis Risiken minimierende Strategien wählen:
+<ul>
+<li>sich verpflichten, nur diejenigen Infrastrukturmaßnahmen umzusetzen, die geringe finanzielle Risiken mit sich bringen;</li>
+<li>Konzepte vorstellen, mit denen vermieden werden kann, dass die Risiken sich realisieren.</li>
+</ul></li>
+</ul>
+</section>
+</div>
+<div id="tabset-9-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-9-2-tab">
+<section id="zweck-5" class="level4">
+<h4 class="anchored" data-anchor-id="zweck-5">Zweck</h4>
+<p>Das Argument soll die folgende Behauptung begründen:</p>
+<ul>
+<li>Es ist nicht zu erwarten, dass die Finanzierung der Ausrichtung der Olympischen Spiele dazu führt, dass andere Haushaltsposten der Stadt München hierfür gekürzt werden.</li>
+</ul>
+</section>
+<section id="anmerkungen-4" class="level4">
+<h4 class="anchored" data-anchor-id="anmerkungen-4">Anmerkungen</h4>
+<p>Aus den öffentlichen Debatten ist mir keine Begründung dieser Behauptung bekannt.</p>
+<ul>
+<li><p>Bei der Diskussion der Kosten der Ausrichtung der Spiele verweist die Stadt München in den <a href="https://www.olympiabewerbung-muenchen.com/#faq">FAQs</a> darauf, dass die Durchführung der Spiele sich selbst tragen soll und dass die Infrastrukturinvestitionen durch den Bund und möglicherweise privaten Sektor bezuschusst werden.</p></li>
+<li><p>Das erklärt aber nicht, wie die dennoch verbleibenden Infrastrukturkosten, die die Stadt tragen muss, finanziert werden und wie die Gefahr vermieden werden kann, dass dadurch in anderen Bereichen des Haushalts gekürzt wird.</p></li>
+</ul>
+</section>
+</div>
+<div id="tabset-9-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-9-3-tab">
+<section id="zweck-6" class="level4">
+<h4 class="anchored" data-anchor-id="zweck-6">Zweck</h4>
+<p>Das Argument soll die folgende Behauptung begründen:</p>
+<ul>
+<li>Es ist nicht zu erwarten, dass das IOC auf eine untragbare Weise das Ausrichtungskonzept der Stadt München beeinflusst.</li>
+</ul>
+</section>
+<section id="grundidee-4" class="level4">
+<h4 class="anchored" data-anchor-id="grundidee-4">Grundidee</h4>
+<ul>
+<li>Nach der Reform der Vergabebedingungen strebt das IOC es an, dass die Spiele kostengünstig und nachhaltig ausgerichtet werden, so die Befürworter*innen der Ausrichtung (siehe <a href="https://www.olympiabewerbung-muenchen.com/wp-content/uploads/2025/09/OlympiJa-PRO-Argumente-vertieft.pdf">Argumentationssheet – Aufbruch für die Gesellschaft</a>, Seite 7).</li>
+<li>Weil Kostendeckelung und Nachhaltigkeit zu den Grundzielen des IOC gehören, ist es nicht zu erwarten, dass das IOC die Stadt München daran hindert, die Spiele kostenminimierend und nachhaltig durchzuführen.</li>
+</ul>
+</section>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="a4.1-erwartungswert-argument-gegen-olympia" class="level2" style="font-size: 0.8em;">
+<h2 style="font-size: 0.8em;" class="anchored" data-anchor-id="a4.1-erwartungswert-argument-gegen-olympia">A4.1: Erwartungswert-Argument gegen Olympia</h2>
+<div class="nonincremental">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-10-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-10-1" role="tab" aria-controls="tabset-10-1" aria-selected="true" href="">Grundidee</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-10-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-10-2" role="tab" aria-controls="tabset-10-2" aria-selected="false" href="">Rekonstruktion</a></li></ul>
+<div class="tab-content">
+<div id="tabset-10-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-10-1-tab">
+
+</div>
+<div id="tabset-10-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-10-2-tab">
+<ol type="1">
+<li><p>Das Herbeiführen der möglichen Vorteile einer Handlungsoption ist dann besser als das Vermeiden ihrer möglichen Nachteile, wenn der erwartete gesamtgesellschaftliche Nutzen der möglichen Vorteile höher ist als der erwartete gesamtgesellschaftliche Schaden aus den möglichen Nachteilen.</p></li>
+<li><p><code>[erwartete Nachteile überwiegen erwartete Vorteile]</code>: Der erwartete gesamtgesellschaftliche Nutzen aus den möglichen Vorteilen der Ausrichtung Olympischer Spiele – Infrastrukturausbau, einzigartige Erlebnisse, finanzielle Gewinne für die lokale Wirtschaft – ist geringer als der erwartete gesamtgesellschaftliche Schaden aus den möglichen Nachteilen der Ausrichtung (Kosten- und Finanzrisiken, Kooperation mit einem unfairen Partner, zusätzliche ökologische Belastungen durch die Spiele).</p></li>
+</ol>
+<hr>
+<ol start="3" type="1">
+<li><code>[Abwägung Kontra-Olympia]</code>: Die erwarteten positiven Konsequenzen aus einer Ausrichtung von Olympischen Spielen in München überwiegen nicht die erwarteten Nachteile aus den Finanzrisiken und der unvermeidbaren Kooperation mit einem unfairen Partner.</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="a5.1-infrastrukturausbau-unabhängig-von-olympia" class="level2" style="font-size: 0.8em;">
+<h2 style="font-size: 0.8em;" class="anchored" data-anchor-id="a5.1-infrastrukturausbau-unabhängig-von-olympia">A5.1: Infrastrukturausbau unabhängig von Olympia</h2>
+<div class="nonincremental">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-11-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-11-1" role="tab" aria-controls="tabset-11-1" aria-selected="true" href="">Idee des Arguments</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-11-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-11-2" role="tab" aria-controls="tabset-11-2" aria-selected="false" href="">Rekonstruktion</a></li></ul>
+<div class="tab-content">
+<div id="tabset-11-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-11-1-tab">
+
+</div>
+<div id="tabset-11-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-11-2-tab">
+<ol type="1">
+<li><p>Wenn die Stadt München ihre Infrastrukturprojekte umsetzt und nicht die Olympischen Spiele ausrichtet, wird das Stadthaushalt höher belastet und es gibt keine Risiken aus der Kooperation mit dem IOC.</p>
+<p><span style="color: green">&lt;+</span> <a href="#a5.1.1.-ohne-olympia-ausrichtung-keine-zuschüsse"><code>&lt;A5.1.1: Ohne Olympia-Ausrichtung keine Zuschüsse&gt;</code></a></p></li>
+<li><p>[Risiken der IOC-Kooperation schlimmer als Verzicht auf finanzielle Zuschüsse]: Die zusätzliche Belastung des Stadthaushalts (durch den Wegfall der Zuschüsse) für die Realisierung der Infrastrukturvorhaben ist insgesamt leichter zu bewältigen als das Tragen der Risiken aus der Kooperation mit dem IOC.</p></li>
+</ol>
+<hr>
+<ol start="3" type="1">
+<li>Wenn die Stadt München ihre Infrastrukturprojekte umsetzt und nicht die Olympischen Spiele ausrichtet, hat sie größere Nachteile als wenn sie die Olympischen Spiele ausrichtet und dabei die Infrastrukturprojekte umsetzt.</li>
+</ol>
+<hr>
+<ol start="4" type="1">
+<li><code>[Bessere Alternative]</code>: Wenn die Stadt München die Infrastrukturvorhaben, die sie im Zuge der Olympia-Ausrichtung realisieren will, vollständig selbst finanziert, hat sie insgesamt geringere Nachteile zu tragen als durch ihre Realisierung mittels Olympia-Ausrichtung, auch wenn dadurch auf einmalige Erlebnisse verzichtet wird.</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="a5.1.1.-ohne-olympia-ausrichtung-keine-zuschüsse" class="level2" style="font-size: 0.8em;">
+<h2 style="font-size: 0.8em;" class="anchored" data-anchor-id="a5.1.1.-ohne-olympia-ausrichtung-keine-zuschüsse">A5.1.1. Ohne Olympia-Ausrichtung keine Zuschüsse</h2>
+<div class="nonincremental">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-12-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-12-1" role="tab" aria-controls="tabset-12-1" aria-selected="true" href="">Idee</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-12-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-12-2" role="tab" aria-controls="tabset-12-2" aria-selected="false" href="">Rekonstruktion</a></li></ul>
+<div class="tab-content">
+<div id="tabset-12-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-12-1-tab">
+
+</div>
+<div id="tabset-12-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-12-2-tab">
+<ol type="1">
+<li><code>[Zuschüsse vom Bund und Land]</code>: Genau dann, wenn die Stadt München den Zuschlag für die Ausrichtung der Olympischen Spiele bekommt, erhält sie finanzielle Zuschüsse vom Bund und Land für die Realisierung ihrer Infrastrukturprojekte.</li>
+</ol>
+<hr>
+<ol start="2" type="1">
+<li>Wenn die Stadt München ihre Infrastrukturprojekte umsetzt und nicht die Olympischen Spiele ausrichtet, erhält sie keine finanziellen Zuschüsse vom Land und Bund.</li>
+<li>Realisierung von Infrastrukturprojekten der Stadt München ohne die Zuschüsse vom Land und Bund führt zu höherer Belastung von Stadthaushalt.</li>
+<li>Wenn die Stadt München ihre Infrastrukturprojekte umsetzt und nicht die Olympischen Spiele ausrichtet, geht sie keine Risiken aus der Kooperation mit dem IOC.</li>
+</ol>
+<hr>
+<ol start="5" type="1">
+<li>Wenn die Stadt München ihre Infrastrukturprojekte umsetzt und nicht die Olympischen Spiele ausrichtet, wird das Stadthaushalt höher belastet und es gibt keine Risiken aus der Kooperation mit dem IOC.</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="a6.1.-risiken-aus-einer-kooperation-mit-dem-ioc" class="level2" style="font-size: 0.8em;">
+<h2 style="font-size: 0.8em;" class="anchored" data-anchor-id="a6.1.-risiken-aus-einer-kooperation-mit-dem-ioc">A6.1. Risiken aus einer Kooperation mit dem IOC</h2>
+<div class="nonincremental">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-13-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-13-1" role="tab" aria-controls="tabset-13-1" aria-selected="true" href="">Idee des Arguments</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-13-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-13-2" role="tab" aria-controls="tabset-13-2" aria-selected="false" href="">Rekonstruktion</a></li></ul>
+<div class="tab-content">
+<div id="tabset-13-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-13-1-tab">
+
+</div>
+<div id="tabset-13-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-13-2-tab">
+<ol type="1">
+<li><p><code>[Risiko aus der Gewinnorientierung des IOC]</code>: Bei der Festlegung des Konzepts der Olympischen Spiele ist damit zu rechnen, dass das IOC auf zahlreichen Lösungen besteht, die die IOC-Einnahmen maximieren und die Spiele für die Stadt München teurer und weniger nachhaltig machen.</p>
+<p><span style="color: green">&lt;+</span> <a href="#a6.1.1-das-ioc-ist-ein-unfairer-kooperationspartner">&lt;A6.1.1. Das IOC ist ein unfairer Kooperationspartner&gt;</a></p></li>
+<li><p>Wenn da IOC auf zahlreichen Lösungen besteht, die die Spiele die Spiele für die Stadt München teurer und weniger nachhaltig machen, können die Verluste aus der Ausrichtung der Spiele die Gewinne deutlich übertreffen.</p></li>
+</ol>
+<hr>
+<ol start="3" type="1">
+<li>Die maximal möglichen Verluste an gesamtgesellschaftlichem Nutzen aus der Ausrichtung der Olympischen Spiele – ökologische Schäden sowie unerwartete finanzielle Belastungen – können deutlich höher ausfallen als die maximal möglichen Gewinne – Infrastrukturausbau, Sporterlebnisse, finanzielle Gewinne.</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="a6.1.1-das-ioc-ist-ein-unfairer-kooperationspartner" class="level2">
+<h2 class="anchored" data-anchor-id="a6.1.1-das-ioc-ist-ein-unfairer-kooperationspartner">A6.1.1 Das IOC ist ein unfairer Kooperationspartner</h2>
+<div class="nonincremental">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-14-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-14-1" role="tab" aria-controls="tabset-14-1" aria-selected="true" href="">Grundidee</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-14-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-14-2" role="tab" aria-controls="tabset-14-2" aria-selected="false" href="">Rekonstruktion</a></li></ul>
+<div class="tab-content">
+<div id="tabset-14-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-14-1-tab">
+
+</div>
+<div id="tabset-14-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-14-2-tab">
+<ol type="1">
+<li>Beim IOC spielt das Interesse, mit den Olympischen Spielen, möglichst hohe Einnahmen zu generieren, eine prioritäre Rolle.</li>
+<li>Wenn ein Ausrichter einer Veranstaltung das Ziel Z priorisiert, dann ist damit zu rechnen, dass der Ausrichter bei Zielkonflikten häufig für die Realisierung von Z entscheiden wird.</li>
+<li>Bei der Festlegung des Konzepts der Olympischen Spiele zwischen der Stadt München und dem IOC ist mit zahlreichen Konflikten zwischen dem Finanzinteresse des IOC und den Zielen der Stadt München (Nachhaltigkeit, Kostenreduktion) zu rechnen.</li>
+</ol>
+<hr>
+<ol start="4" type="1">
+<li><code>[Risiko aus der Gewinnorientierung des IOC]</code>: Bei der Festlegung des Konzepts der Olympischen Spiele ist damit zu rechnen, dass das IOC auf zahlreichen Lösungen besteht, die die IOC-Einnahmen maximieren und die Spiele für die Stadt München teurer und weniger nachhaltig machen.</li>
+</ol>
+</div>
+</div>
+</div>
+</div>
+
+
+</section>
+</section>
+
+
+<a onclick="window.scrollTo(0, 0); return false;" role="button" id="quarto-back-to-top"><i class="bi bi-arrow-up"></i> Zurück nach oben</a><div id="quarto-appendix" class="default"><section id="footnotes" class="footnotes footnotes-end-of-document" role="doc-endnotes"><h2 class="anchored quarto-appendix-heading">Fußnoten</h2>
+
+<ol>
+<li id="fn1"><p>Es gibt keinen anderen Weg, mit geringeren Nachteilen als denen, die durch eine erfolgreiche Olympia-Bewerbung entstehen können, die positiven Konsequenzen für die Stadt zu realisieren, die von der Ausrichtung der Olympischen Spiele zu erwarten sind.<a href="#fnref1" class="footnote-back" role="doc-backlink">↩︎</a></p></li>
+</ol>
+</section></div></main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Kopiert");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Kopiert");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+<footer class="footer">
+  <div class="nav-footer">
+    <div class="nav-footer-left">
+<p>Eugen Pissarskoi, 2024</p>
+</div>   
+    <div class="nav-footer-center">
+      <ul class="footer-items list-unstyled">
+    <li class="nav-item">
+    <a class="nav-link" href="../../about.html">
+<p>Impressum</p>
+</a>
+  </li>  
+    <li class="nav-item">
+    <a class="nav-link" href="../../datenschutz.html">
+<p>Datenschutz</p>
+</a>
+  </li>  
+</ul>
+    </div>
+    <div class="nav-footer-right">
+      &nbsp;
+    </div>
+  </div>
+</footer>
+
+
+
+
+</body></html>

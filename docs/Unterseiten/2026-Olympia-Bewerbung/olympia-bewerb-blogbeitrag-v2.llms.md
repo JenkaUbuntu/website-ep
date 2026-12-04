@@ -91,41 +91,118 @@ Angesichts dieser Gründe für und gegen eine Bewerbung ergibt sich eine **kontr
 
 [**Das argumentative Rätsel**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#das-argumentations-puzzle)
 
-## Schritt 2: Rekonstruierte Argumente
+    ## Schritt 2: Rekonstruierte Argumente {#schritt-2:-rekonstruierte-argumente}
 
-**Für die Ausrichtung** der Spiele in München lassen sich folgende Argumente rekonstruieren:
+    <!--
+    ::: {.columns}
 
-- A1: Abwägung der Vor- und Nachteile zugunsten der Durchführung
-- A2: Argument der Chancen-Ergreifung
-- A3: Argument der Zurückweisung von Nachteilen
+    ::: {.column width="48%"}
 
-[**Pro-Argumente**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#pro-argumente)
+    [**Pro-Argumente**]{style="color:green; text-align:center;"}
 
-**Gegen die Ausrichtung** der Spiele in München lassen sich folgende Argumente rekonstruieren:
+    * A1: Abwägung der Vor- und Nachteile zugunsten der Durchführung
+    * A2: Argument der Chancen-Ergreifung
+    * A3: Argument der Zurückweisung von Nachteilen
+    :::
 
-- A4: Abwägung der Vor- und Nachteile gegen die Durchführung
-- A5: Bessere Alternative zu Olympia-Durchführung
-- A6: Vermeidung unkalkulierbarer Risiken
+    ::: {.column width="2%"}
+    :::
 
-[**Contra-Argumente**](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-v4-interaktiv.llms.md#contra-argumente)
+    ::: {.column width="48%"}
 
-##### Hintergrund: Rekonstruktion von Argumenten
+    [Contra-Argumente]{style="color:red; text-align:center;"}
 
-> **NOTE:**
->
-> [Detailrekonstruktion A1: Pro-Abwägung](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#rekonstruktion-von-a1-abwägung-für-die-ausrichtung)
->
-> [Detailrekonstruktion A2: Argument der Chancen-Ergreifung](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#rekonstruktion-von-a2-argument-der-chancen-ergreifung)
->
-> [Detailrekonstruktion A3: Zurückweisung der Nachteile](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#rekonstruktion-von-a3-zurückweisung-der-nachteile)
+    * A4: Abwägung der Vor- und Nachteile gegen die Durchführung
+    * A5: Bessere Alternative zu Olympia-Durchführung
+    * A6: Vermeidung unkalkulierbarer Risiken
+    :::
+    :::
 
-> **NOTE:**
->
-> [Detailrekonstruktion A4: Contra-Abwägung](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a4-abwägungsargument-gegen-die-ausrichtung-der-olympischen-spiele)
->
-> [Detailrekonstruktion A5: Bessere Alternativen zu Olympia](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a5-argument-der-besseren-alternativen)
->
-> [Detailrekonstruktion A6: Vermeidung unkalkulierbarer Risiken](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argumentrekos.llms.md#a6-argument-der-vermeidung-unkalkulierbarer-risiken)
+    ::: {.column-margin}
+    [Pro-Argumente](){.btn .btn-outline-primary role="button"}
+    :::
+
+    ::: {.column-margin}
+    [Contra-Argumente](){.btn .btn-outline-primary role="button"}
+    :::
+    -->
+
+    [**Für die Ausrichtung**]{.text-success} der Spiele in München lassen sich folgende Argumente rekonstruieren:
+
+    * A1: Abwägung der Vor- und Nachteile zugunsten der Durchführung
+    * A2: Argument der Chancen-Ergreifung
+    * A3: Argument der Zurückweisung von Nachteilen
+
+    ::: {.column-margin}
+    [**Pro-Argumente**](./olympia-bewerbung-v4-interaktiv.qmd#pro-argumente){.btn .btn-outline-primary role="button"}
+    :::
+
+    [**Gegen die Ausrichtung**]{.text-danger} der Spiele in München lassen sich folgende Argumente rekonstruieren:
+
+    * A4: Abwägung der Vor- und Nachteile gegen die Durchführung
+    * A5: Bessere Alternative zu Olympia-Durchführung
+    * A6: Vermeidung unkalkulierbarer Risiken
+
+    ::: {.column-margin}
+    [**Contra-Argumente**](./olympia-bewerbung-v4-interaktiv.qmd#contra-argumente){.btn .btn-outline-primary role="button"}
+    :::
+
+
+    ::: {.infobox .secondary .disabled}
+    ##### Hintergrund: Rekonstruktion von Argumenten{#hintergrund:-rekonstruktion-von-argumenten}
+
+    ::: {.callout-note icon="false" collapse="true"}
+    ### [Rekonstruktion von Pro-Argumenten]{.text-primary}
+
+
+    ::: {.columns}
+
+    ::: {.column width="32%"}
+    [Detailrekonstruktion A1: Pro-Abwägung](./olympia-bewerbung-argumentrekos.qmd#rekonstruktion-von-a1-abwägung-für-die-ausrichtung){.btn .btn-outline-primary role="button"}
+    :::
+
+    ::: {.column width="2%"}
+    :::
+
+    ::: {.column width="32%"}
+    [Detailrekonstruktion A2: Argument der Chancen-Ergreifung](./olympia-bewerbung-argumentrekos.qmd#rekonstruktion-von-a2-argument-der-chancen-ergreifung){.btn .btn-outline-primary role="button"}
+    :::
+
+    ::: {.column width="2%"}
+    :::
+
+    ::: {.column width="32%"}
+    [Detailrekonstruktion A3: Zurückweisung der Nachteile](./olympia-bewerbung-argumentrekos.qmd#rekonstruktion-von-a3-zurückweisung-der-nachteile){.btn .btn-outline-primary role="button"}
+    :::
+    :::
+    :::
+
+    ::: {.callout-note icon="false" collapse="true"}
+    ### [Rekonstruktion von Contra-Argumenten]{.text-primary}
+
+    ::: {.columns}
+
+    ::: {.column width="32%"}
+    [Detailrekonstruktion A4: Contra-Abwägung](./olympia-bewerbung-argumentrekos.qmd#a4-abwägungsargument-gegen-die-ausrichtung-der-olympischen-spiele){.btn .btn-outline-primary role="button"}
+    :::
+
+    ::: {.column width="2%"}
+    :::
+
+    ::: {.column width="32%"}
+    [Detailrekonstruktion A5: Bessere Alternativen zu Olympia](./olympia-bewerbung-argumentrekos.qmd#a5-argument-der-besseren-alternativen){.btn .btn-outline-primary role="button"}
+    :::
+
+    ::: {.column width="2%"}
+    :::
+
+    ::: {.column width="32%"}
+    [Detailrekonstruktion A6: Vermeidung unkalkulierbarer Risiken](./olympia-bewerbung-argumentrekos.qmd#a6-argument-der-vermeidung-unkalkulierbarer-risiken){.btn .btn-outline-primary role="button"}
+    :::
+    :::
+
+    :::
+    :::
 
 ## Schritt 3: Diskussion der Argumente
 
@@ -192,7 +269,7 @@ Aus der [Argumentrekonstruktion](#hintergrund:-rekonstruktion-von-argumenten) er
 >
 > Maximale Verluste aus der Durchführung Olympischer Spiele sind nicht fair tragbar[^3]
 >
-> [Hinterdrund: Dialektik als Graphik](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.llms.md#weiterdiskutieren-über-die-verteilung-der-risiken)
+> [Hintergrund: Dialektik als Graphik](../../Unterseiten/2026-Olympia-Bewerbung/olympia-bewerbung-argkarten.llms.md#weiterdiskutieren-über-die-verteilung-der-risiken)
 >
 > **Wege zum Weiterdiskutieren**
 >
